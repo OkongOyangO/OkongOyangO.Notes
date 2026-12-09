@@ -39,7 +39,7 @@ categories: ["Physics Notes"]
 
 ## 1　能级排斥与能带
 
-****能级排斥**（level repulsion）.**
+<strong></strong>能级排斥<strong>（level repulsion）.</strong>
 
 $$
 \begin{pmatrix}\varepsilon&\Delta\\ \Delta&-\varepsilon\end{pmatrix}\ \longrightarrow\ \begin{pmatrix}+\sqrt{\varepsilon^2+\Delta^2}&\\ &-\sqrt{\varepsilon^2+\Delta^2}\end{pmatrix}
@@ -218,7 +218,7 @@ $$
 
 ## 6　$B_z=0$ 的来源：Dirac 点的对称性保护
 
-**(1) **空间反演对称**（inversion symmetry, IS）.** $A\leftrightarrow B$，$\vec k\to-\vec k$，Hamiltonian 不变：
+<strong>(1) </strong>空间反演对称<strong>（inversion symmetry, IS）.</strong> $A\leftrightarrow B$，$\vec k\to-\vec k$，Hamiltonian 不变：
 
 $$
 \begin{pmatrix}c_A\\ c_B\end{pmatrix}\to\begin{pmatrix}c_B\\ c_A\end{pmatrix}=\sigma_x\begin{pmatrix}c_A\\ c_B\end{pmatrix}\quad\Rightarrow\quad \sigma_x\,\mathcal H(-\vec k)\,\sigma_x=\mathcal H(\vec k).
@@ -233,7 +233,7 @@ $$
 B_x(-\vec k)=B_x(\vec k)\ \text{（偶）},\qquad B_y(-\vec k)=-B_y(\vec k)\ \text{（奇）},\qquad \boxed{B_z(-\vec k)=-B_z(\vec k)}\ \text{（奇）}.
 $$
 
-**(2) **时间反演对称**（time-reversal symmetry, TRS）.** $\vec k\to-\vec k$，$i\to-i$（$\vec S\to-\vec S$）：
+<strong>(2) </strong>时间反演对称<strong>（time-reversal symmetry, TRS）.</strong> $\vec k\to-\vec k$，$i\to-i$（$\vec S\to-\vec S$）：
 
 $$
 \mathcal T\mathcal H(-\vec k)\mathcal T^{-1}=\mathcal H(\vec k),\qquad \mathcal T\sigma_x\mathcal T^{-1}=\sigma_x,\quad \mathcal T\sigma_y\mathcal T^{-1}=-\sigma_y\ \text{（有 }i\text{）},\quad \mathcal T\sigma_z\mathcal T^{-1}=\sigma_z .
@@ -268,7 +268,7 @@ $$
 
 ## 8　拓扑回顾（2021-11-29，Review on Topology）
 
-****同伦群**（homotopy group）.** 原像 $\to M$，按连续变换分类 $\to$ Gp：
+<strong></strong>同伦群<strong>（homotopy group）.</strong> 原像 $\to M$，按连续变换分类 $\to$ Gp：
 
 $$
 S^1\to M\ \Rightarrow\ \text{Gp}\cong\pi_1(M),\qquad S^2\to M\ \Rightarrow\ \text{Gp}\cong\pi_2(M).
@@ -276,9 +276,9 @@ $$
 
 e.g. $\pi_1(S^1)\cong\mathbb Z$，$\pi_1(S^2)\cong I$（平凡），$\pi_2(S^2)\cong\mathbb Z$。
 
-****拓扑激发**（topological excitation）（多体体系，real space）.** Order parameter 在实空间的构形，也是一个 map：Real Space $\to$ Order parameter。e.g. BEC，spin。
+<strong></strong>拓扑激发<strong>（topological excitation）（多体体系，real space）.</strong> Order parameter 在实空间的构形，也是一个 map：Real Space $\to$ Order parameter。e.g. BEC，spin。
 
-分类：**(1) **拓扑缺陷**（topological defect）**：边界 $\to$ Order Parameter。关心区域 $\Omega$，边界 $\partial\Omega$ 到 order parameter 的映射。
+分类：<strong>(1) </strong>拓扑缺陷<strong>（topological defect）</strong>：边界 $\to$ Order Parameter。关心区域 $\Omega$，边界 $\partial\Omega$ 到 order parameter 的映射。
 
 - e.g. 1：2D，$\partial\Omega$ 为 1D。1D boundary $\to$ order parameter，使用 $\pi_1$：$\pi_1(S^1)\cong\mathbb Z$（order parameter 空间为 $S^1$，e.g. 赤道面），对应 vortex。
 

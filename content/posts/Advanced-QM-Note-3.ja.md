@@ -344,7 +344,7 @@ $$
 {}|V_0|\lesssim\frac{\hbar^2k^2}{2m}\ll\frac{\hbar^2}{2ma^2}.
 $$
 
-**短距離ポテンシャルでは $|V_0|\ll\frac{\hbar^2}{2mr_0^2}$ である。**だから短距離ポテンシャルを好んで議論する： $\frac{\hbar^2k^2}{2m}$ は $\simeq|V_0|$（**低エネルギー**）から $\simeq\frac{\hbar^2}{2mr_0^2}$（**高エネルギー**）までの値をとりうる。
+<strong>短距離ポテンシャルでは $|V_0|\ll\frac{\hbar^2}{2mr_0^2}$ である。</strong>だから短距離ポテンシャルを好んで議論する： $\frac{\hbar^2k^2}{2m}$ は $\simeq|V_0|$（**低エネルギー**）から $\simeq\frac{\hbar^2}{2mr_0^2}$（**高エネルギー**）までの値をとりうる。
 
 ## 5　より高次の Born 級数（逐次代入法）
 
@@ -873,7 +873,7 @@ $$
 
 統計的性質は時間変化せず、$w_\alpha$ は時間 $t$ によらない：$\rho_S(t)=\sum_\alpha w_\alpha|\alpha,t\rangle\langle\alpha,t|$。
 
-**非平衡状態から平衡状態へ向かう間は、平衡に近づいていくので $P(|\alpha\rangle)$ は変化する。**緩和時間が十分短ければすぐに平衡状態に達し、その後 $w_\alpha(t)$ は変化しない。残るのは状態 $|\alpha\rangle$ のダイナミクス（dynamics）だけである。
+<strong>非平衡状態から平衡状態へ向かう間は、平衡に近づいていくので $P(|\alpha\rangle)$ は変化する。</strong>緩和時間が十分短ければすぐに平衡状態に達し、その後 $w_\alpha(t)$ は変化しない。残るのは状態 $|\alpha\rangle$ のダイナミクス（dynamics）だけである。
 
 **Schrödinger 描像（Schrödinger Picture）**：
 

@@ -196,7 +196,7 @@ $$
 
 境界の長さ：$L$、エネルギーコスト $2JL$。
 
-**エントロピーの増加：**ランダムウォークで液滴を構成する。各ステップで 4 通りの選択 $\Rightarrow$ $4^L$ 通りの異なるランダムウォーク。さらなる制約：
+<strong>エントロピーの増加：</strong>ランダムウォークで液滴を構成する。各ステップで 4 通りの選択 $\Rightarrow$ $4^L$ 通りの異なるランダムウォーク。さらなる制約：
 
 1.  $L$ ステップ後に出発点へ戻る；
 
@@ -562,7 +562,7 @@ $$
 
 $\langle \psi|a_i$ は $\bar\psi_i$ についての微分であることに注意。目標：第二量子化形式のハミルトニアンから出発する。例えば $H_0=\sum_k\frac{\hbar^2k^2}{2m}a_k^\dagger a_k$、$H_{\text{int}}=\sum_{ij}h_{ij}a_i^\dagger a_j+\sum_{ijkl}V_{ijkl}a_i^\dagger a_j^\dagger a_ka_l$。
 
-****分配関数****：$Z=\operatorname{Tr}e^{-\beta(\hat H-\mu\hat N)}=\sum_{\{n\}}\langle n|e^{-\beta(\hat H-\mu\hat N)}|n\rangle$。
+<strong></strong>分配関数<strong></strong>：$Z=\operatorname{Tr}e^{-\beta(\hat H-\mu\hat N)}=\sum_{\{n\}}\langle n|e^{-\beta(\hat H-\mu\hat N)}|n\rangle$。
 
 $$
 \begin{aligned}

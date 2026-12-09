@@ -167,7 +167,7 @@ $$
 
 1.  結果は単純な $\mathcal L+\mu\mathcal N$ ではない：$\mu^2|\Phi|^2$ の項もある。これは conserved charge が $\dot\phi$ あるいは $\pi$ に依存するためである。
 
-2.  有限の化学ポテンシャル $\mu$ のもとでは、mass term $\to-(m^2-\mu^2)|\Phi|^2$ となる。$m^2>0$ の場合でさえ、 **SSB（自発的対称性の破れ）**は $\mu^2>m^2$ の条件で起こりうる（**Landau 理論を考えよ：2 次の項の係数の符号変化 $\Rightarrow$ SSB**） $\Rightarrow$ 場の期待値がゼロでない $\langle\Phi\rangle\neq0$ $\to$ 密度 / 化学ポテンシャルによって誘起される SSB であり、BEC / 超流動と似ている。
+2.  有限の化学ポテンシャル $\mu$ のもとでは、mass term $\to-(m^2-\mu^2)|\Phi|^2$ となる。$m^2>0$ の場合でさえ、 <strong>SSB（自発的対称性の破れ）</strong>は $\mu^2>m^2$ の条件で起こりうる（**Landau 理論を考えよ：2 次の項の係数の符号変化 $\Rightarrow$ SSB**） $\Rightarrow$ 場の期待値がゼロでない $\langle\Phi\rangle\neq0$ $\to$ 密度 / 化学ポテンシャルによって誘起される SSB であり、BEC / 超流動と似ている。
 
 3.  $\mathcal L_{\text{eff}}$ は次のように書ける：
 
@@ -193,7 +193,7 @@ $$
 \end{aligned}
 $$
 
-以下ではこの部分だけに注目する。熱力学に関係するのはこの部分である。 上の議論は noninteracting & interacting のどちらの系でも成り立ち、($m^2<0$) の場合でさえ成り立つ**（その情報は $V$ に含まれている）**。
+以下ではこの部分だけに注目する。熱力学に関係するのはこの部分である。 上の議論は noninteracting & interacting のどちらの系でも成り立ち、($m^2<0$) の場合でさえ成り立つ<strong>（その情報は $V$ に含まれている）</strong>。
 
 ## 相互作用のない複素スカラー場
 
@@ -249,7 +249,7 @@ $$
 \mathrm{Re}\,\phi_{-K}^+=\frac{1}{\sqrt2}\big(\mathrm{Re}\,\phi_{1,-K}-\mathrm{Im}\,\phi_{2,-K}\big)=\frac{1}{\sqrt2}\big(\mathrm{Re}\,\phi_{1,K}+\mathrm{Im}\,\phi_{2,K}\big)=\mathrm{Re}\,\phi_K^-,
 $$
 
-同様に $\mathrm{Im}\,\phi_{-K}^+=-\mathrm{Im}\,\phi_K^-$。 **実際、最初から最後まで独立なのは $\#(\phi_1,\phi_2)=2$ 個の実スカラー場だけである。**そして
+同様に $\mathrm{Im}\,\phi_{-K}^+=-\mathrm{Im}\,\phi_K^-$。 <strong>実際、最初から最後まで独立なのは $\#(\phi_1,\phi_2)=2$ 個の実スカラー場だけである。</strong>そして
 
 $$
 \phi_K^-\phi_{-K}^+=(\mathrm{Re}\,\phi_K^-)^2+(\mathrm{Im}\,\phi_K^-)^2,\qquad

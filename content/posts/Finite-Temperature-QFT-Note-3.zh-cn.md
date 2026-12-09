@@ -167,7 +167,7 @@ $$
 
 1.  The result is not simply $\mathcal L+\mu\mathcal N$：还有 $\mu^2|\Phi|^2$ 项，这是因为 conserved charge 与 $\dot\phi$ 或 $\pi$ 有关。
 
-2.  在有限化学势 $\mu$ 下，mass term $\to-(m^2-\mu^2)|\Phi|^2$。Even for $m^2>0$ case， **SSB（对称性自发破缺）**可在 $\mu^2>m^2$ 的条件下发生（**考虑 Landau Theory：2 次项系数的符号变化 $\Rightarrow$ SSB**） $\Rightarrow$ nonzero expectation value of the field $\langle\Phi\rangle\neq0$ $\to$ density / chemical potential induced SSB，与 BEC / superfluidity 类似。
+2.  在有限化学势 $\mu$ 下，mass term $\to-(m^2-\mu^2)|\Phi|^2$。Even for $m^2>0$ case， <strong>SSB（对称性自发破缺）</strong>可在 $\mu^2>m^2$ 的条件下发生（**考虑 Landau Theory：2 次项系数的符号变化 $\Rightarrow$ SSB**） $\Rightarrow$ nonzero expectation value of the field $\langle\Phi\rangle\neq0$ $\to$ density / chemical potential induced SSB，与 BEC / superfluidity 类似。
 
 3.  $\mathcal L_{\text{eff}}$ 可写为
 
@@ -249,7 +249,7 @@ $$
 \mathrm{Re}\,\phi_{-K}^+=\frac{1}{\sqrt2}\big(\mathrm{Re}\,\phi_{1,-K}-\mathrm{Im}\,\phi_{2,-K}\big)=\frac{1}{\sqrt2}\big(\mathrm{Re}\,\phi_{1,K}+\mathrm{Im}\,\phi_{2,K}\big)=\mathrm{Re}\,\phi_K^-,
 $$
 
-类似地 $\mathrm{Im}\,\phi_{-K}^+=-\mathrm{Im}\,\phi_K^-$。 **事实上自始至终仅有 $\#(\phi_1,\phi_2)=2$ 个实标量场独立。**而
+类似地 $\mathrm{Im}\,\phi_{-K}^+=-\mathrm{Im}\,\phi_K^-$。 <strong>事实上自始至终仅有 $\#(\phi_1,\phi_2)=2$ 个实标量场独立。</strong>而
 
 $$
 \phi_K^-\phi_{-K}^+=(\mathrm{Re}\,\phi_K^-)^2+(\mathrm{Im}\,\phi_K^-)^2,\qquad
@@ -420,7 +420,7 @@ $$
 n_{\text{ex}}(T,\mu)=\int\frac{d^3\vec k}{(2\pi)^3}\Big[\frac{1}{e^{(E_{\vec k}-\mu)/T}-1}-\frac{1}{e^{(E_{\vec k}+\mu)/T}-1}\Big]\qquad\text{{（2 个 Bose 分布）}}.
 $$
 
-**BEC 与 particle（而非 antiparticle）有关：**at $\mu=m$，particle occupation at $\vec k=0\Rightarrow$ divergent。
+<strong>BEC 与 particle（而非 antiparticle）有关：</strong>at $\mu=m$，particle occupation at $\vec k=0\Rightarrow$ divergent。
 
 ## $\zeta$ 的确定
 

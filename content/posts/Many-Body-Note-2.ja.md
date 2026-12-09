@@ -172,7 +172,7 @@ $$
 \end{aligned}
 $$
 
-**重要な点：**右辺（RHS）は観測量の積の期待値であり有限なので、左辺（LHS）は収束しなければならない！
+<strong>重要な点：</strong>右辺（RHS）は観測量の積の期待値であり有限なので、左辺（LHS）は収束しなければならない！
 
 $$
 \lim_{E\to\infty}G^\alpha_{AB}(E)\approx\frac\hbar E\langle [A,B]_{-\varepsilon}\rangle,

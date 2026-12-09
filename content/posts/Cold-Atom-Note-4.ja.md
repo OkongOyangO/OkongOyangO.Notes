@@ -39,7 +39,7 @@ categories: ["Physics Notes"]
 
 ## 1　準位反発とバンド
 
-****準位反発**（level repulsion）.**
+<strong></strong>準位反発<strong>（level repulsion）.</strong>
 
 $$
 \begin{pmatrix}\varepsilon&\Delta\\ \Delta&-\varepsilon\end{pmatrix}\ \longrightarrow\ \begin{pmatrix}+\sqrt{\varepsilon^2+\Delta^2}&\\ &-\sqrt{\varepsilon^2+\Delta^2}\end{pmatrix}
@@ -224,7 +224,7 @@ $B_z$ がある $\Rightarrow$ $\pi_1(S^2)\cong$ trivial。Weyl 半金属：$\pi_
 
 ## 6　$B_z=0$ の起源：Dirac 点の対称性による保護
 
-**(1) **空間反転対称性**（inversion symmetry, IS）.** $A\leftrightarrow B$、$\vec k\to-\vec k$ のもとで Hamiltonian は不変：
+<strong>(1) </strong>空間反転対称性<strong>（inversion symmetry, IS）.</strong> $A\leftrightarrow B$、$\vec k\to-\vec k$ のもとで Hamiltonian は不変：
 
 $$
 \begin{pmatrix}c_A\\ c_B\end{pmatrix}\to\begin{pmatrix}c_B\\ c_A\end{pmatrix}=\sigma_x\begin{pmatrix}c_A\\ c_B\end{pmatrix}\quad\Rightarrow\quad \sigma_x\,\mathcal H(-\vec k)\,\sigma_x=\mathcal H(\vec k).
@@ -239,7 +239,7 @@ $$
 B_x(-\vec k)=B_x(\vec k)\ \text{（偶）},\qquad B_y(-\vec k)=-B_y(\vec k)\ \text{（奇）},\qquad \boxed{B_z(-\vec k)=-B_z(\vec k)}\ \text{（奇）}.
 $$
 
-**(2) **時間反転対称性**（time-reversal symmetry, TRS）.** $\vec k\to-\vec k$、$i\to-i$（$\vec S\to-\vec S$）：
+<strong>(2) </strong>時間反転対称性<strong>（time-reversal symmetry, TRS）.</strong> $\vec k\to-\vec k$、$i\to-i$（$\vec S\to-\vec S$）：
 
 $$
 \mathcal T\mathcal H(-\vec k)\mathcal T^{-1}=\mathcal H(\vec k),\qquad \mathcal T\sigma_x\mathcal T^{-1}=\sigma_x,\quad \mathcal T\sigma_y\mathcal T^{-1}=-\sigma_y\ \text{（ }i\text{ を含む）},\quad \mathcal T\sigma_z\mathcal T^{-1}=\sigma_z .
@@ -274,7 +274,7 @@ $$
 
 ## 8　トポロジーの復習（2021-11-29，Review on Topology）
 
-****ホモトピー群**（homotopy group）.** 原像 $\to M$ を連続変形で分類する $\to$ Gp（群）：
+<strong></strong>ホモトピー群<strong>（homotopy group）.</strong> 原像 $\to M$ を連続変形で分類する $\to$ Gp（群）：
 
 $$
 S^1\to M\ \Rightarrow\ \text{Gp}\cong\pi_1(M),\qquad S^2\to M\ \Rightarrow\ \text{Gp}\cong\pi_2(M).
@@ -282,9 +282,9 @@ $$
 
 e.g. $\pi_1(S^1)\cong\mathbb Z$、$\pi_1(S^2)\cong I$（自明）、$\pi_2(S^2)\cong\mathbb Z$。
 
-****トポロジカル励起**（topological excitation）（多体系、real space）.** Order parameter（秩序変数）の実空間での配置も 1 つの map である：Real Space $\to$ Order parameter。e.g. BEC、spin。
+<strong></strong>トポロジカル励起<strong>（topological excitation）（多体系、real space）.</strong> Order parameter（秩序変数）の実空間での配置も 1 つの map である：Real Space $\to$ Order parameter。e.g. BEC、spin。
 
-分類：**(1) **トポロジカル欠陥**（topological defect）**：境界 $\to$ Order Parameter。注目する領域 $\Omega$ の境界 $\partial\Omega$ から order parameter への写像。
+分類：<strong>(1) </strong>トポロジカル欠陥<strong>（topological defect）</strong>：境界 $\to$ Order Parameter。注目する領域 $\Omega$ の境界 $\partial\Omega$ から order parameter への写像。
 
 - e.g. 1：2D では $\partial\Omega$ は 1D。1D boundary $\to$ order parameter なので $\pi_1$ を使う：$\pi_1(S^1)\cong\mathbb Z$（order parameter 空間は $S^1$、e.g. 赤道面）、vortex に対応する。
 

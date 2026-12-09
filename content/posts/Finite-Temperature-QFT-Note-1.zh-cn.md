@@ -75,7 +75,7 @@ $$
 (E,\ N)\ \text{守恒}\ \xrightarrow{\ \text{Relativistic QFT}\ }\ (E,\ \text{场对称性对应的守恒荷 }\{N_i\})\ \text{守恒}.
 $$
 
-**$N$ 来自 Global Phase $U(1)$ 对称性；**电荷：电磁 $U(1)$ 对称性。
+<strong>$N$ 来自 Global Phase $U(1)$ 对称性；</strong>电荷：电磁 $U(1)$ 对称性。
 
 ## 热一律
 
@@ -219,7 +219,7 @@ $$
 
 开放系统，$T,V,\{\mu_i\}$ 固定。
 
-此时的 thermodynamically complete EoS 为 Grand potential**（巨势）**：
+此时的 thermodynamically complete EoS 为 Grand potential<strong>（巨势）</strong>：
 
 $$
 \Omega=F-\sum_iN_i\frac{\partial F}{\partial N_i}=F-\sum_i\mu_iN_i .

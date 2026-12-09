@@ -7,7 +7,7 @@ tags: ["Cold Atoms", "AMO Physics", "Condensed Matter", "Handwritten Notes"]
 categories: ["Physics Notes"]
 ---
 
-オワタ。**翟荟（Zhai Hui）**先生の**冷却原子物理**講義ノートを、まだまだまだ更新し続ける。今回はノートの第六部：Hubbard 模型のうちのフェルミ・ハバード模型（Fermi-Hubbard Model）と、熱化およびエンタングルメントに関するいくつかの議論である。
+オワタ。<strong>翟荟（Zhai Hui）</strong>先生の**冷却原子物理**講義ノートを、まだまだまだ更新し続ける。今回はノートの第六部：Hubbard 模型のうちのフェルミ・ハバード模型（Fermi-Hubbard Model）と、熱化およびエンタングルメントに関するいくつかの議論である。
 
 <!--more-->
 
@@ -125,7 +125,7 @@ $$
 
 $H$ の性質がわかれば $\to$ $H'$ の性質もほぼわかる：一つの系 $H$ の情報から $\xrightarrow{\text{infer}}$ 別の系 $H'$ の情報を得る。
 
-****粒子–正孔変換**（particle-hole symmetry, PHS）.** スピン $\downarrow$ についてのみ入れ替える：
+<strong></strong>粒子–正孔変換<strong>（particle-hole symmetry, PHS）.</strong> スピン $\downarrow$ についてのみ入れ替える：
 
 $$
 \begin{cases}\hat c_{i\uparrow}\to\hat c_{i\uparrow}\\ \hat c_{i\uparrow}^\dagger\to\hat c_{i\uparrow}^\dagger\end{cases}\qquad \begin{cases}\hat c_{i\downarrow}\to\hat c_{i\downarrow}^\dagger\\ \hat c_{i\downarrow}^\dagger\to\hat c_{i\downarrow}\end{cases}
@@ -155,7 +155,7 @@ $$
 
 これは $J$ の符号を反転させることに相当する。
 
-****二部格子**（bipartite lattice）.**
+<strong></strong>二部格子<strong>（bipartite lattice）.</strong>
 
 ![図 2](/posts/cold-atom-note-6/fig_2.png)
 
@@ -405,7 +405,7 @@ $$
 
 $T$ と $|\alpha\rangle$ の関係：$E_\alpha=\langle\rho_{\text{eq}}(T)\hat H\rangle$。系全体の任意の多体純粋状態 $|\alpha\rangle$ について、$B$ を熱浴とみなすことができ、熱的に見える。
 
-****エンタングルメント・エントロピー**（entanglement entropy）.** 上記のより強い ETH $\Rightarrow$ エンタングルメント・エントロピーの体積則。 熱力学的エントロピー：示量変数 $\Rightarrow$ 体積に比例する（$\rho_A^{\text{eq}}$ から求める：$\rho_A^{\text{eq}}=\operatorname{Tr}_B\rho_{\text{eq}}(T)$、$\rho_{\text{eq}}(T)=\frac1Ze^{-\hat H/k_BT}$）。 （strong ETH $\Leftrightarrow\rho_A^{\text{eq}}=\rho_A^\alpha$）なので、エンタングルメント・エントロピーについて $|\alpha\rangle\propto$ 体積、つまり体積則が成り立つ。ETH の帰結：多体純粋状態のエンタングルメント・エントロピーは $\propto V$。 ETH は多くの模型の数値計算である程度検証されている。
+<strong></strong>エンタングルメント・エントロピー<strong>（entanglement entropy）.</strong> 上記のより強い ETH $\Rightarrow$ エンタングルメント・エントロピーの体積則。 熱力学的エントロピー：示量変数 $\Rightarrow$ 体積に比例する（$\rho_A^{\text{eq}}$ から求める：$\rho_A^{\text{eq}}=\operatorname{Tr}_B\rho_{\text{eq}}(T)$、$\rho_{\text{eq}}(T)=\frac1Ze^{-\hat H/k_BT}$）。 （strong ETH $\Leftrightarrow\rho_A^{\text{eq}}=\rho_A^\alpha$）なので、エンタングルメント・エントロピーについて $|\alpha\rangle\propto$ 体積、つまり体積則が成り立つ。ETH の帰結：多体純粋状態のエンタングルメント・エントロピーは $\propto V$。 ETH は多くの模型の数値計算である程度検証されている。
 
 ## 4.1　ETH が破れる場合
 

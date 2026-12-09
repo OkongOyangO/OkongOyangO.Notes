@@ -89,7 +89,7 @@ $$
 
 其中 $v(E)$：velocity；$g(E)$：DOS；$T(E)$：transmission（进入 tunnel 不被弹回的概率，$T\le1$）。
 
-> **【**Landauer–Büttiker 公式**（Landauer–Büttiker formula）】**
+> <strong>【</strong>Landauer–Büttiker 公式<strong>（Landauer–Büttiker formula）】</strong>
 > 
 > $$I=\int dE\,\big(f(E,\mu_L)-f(E,\mu_R)\big)\,v(E)\,g(E)\,T(E)$$
 >
@@ -170,7 +170,7 @@ $$
 
 Total momentum 仍为 $p$，故 $\mathcal E\to\mathcal E_p$（with interaction），$\varepsilon_p$（without）。在 Fermi sea（$\uparrow$）中加入一个（$\downarrow$）：
 
-> **【**自能**（self energy）】**
+> <strong>【</strong>自能<strong>（self energy）】</strong>
 > 
 > $$\mathcal E_p-\varepsilon_p-\Sigma(\mathcal E_p,p)=0 .$$
 >
@@ -346,7 +346,7 @@ $$
 
 摘录大意：在 $k_F$ 处激发能为 $\Delta$；$\Delta\to0$ 时，$k< k_F$ 对应 hole 激发、$k>k_F$ 对应 particle 激发，回到填满的 Fermi sea；$\Delta$ 有限时存在最小能隙 $\Delta$，$n_k$ 光滑，故不是 FL，而是有序相。（旁注：$E_F$ 以下。）
 
-**Ordered state：**Gap $\Delta$；continuous momentum distribution。与 FL 相似（在 $\Delta\ll|\varepsilon_k-\mu|$ 时过渡到 FL）。
+<strong>Ordered state：</strong>Gap $\Delta$；continuous momentum distribution。与 FL 相似（在 $\Delta\ll|\varepsilon_k-\mu|$ 时过渡到 FL）。
 
 ![图 10](/posts/cold-atom-note-3/fig_10.png)
 
@@ -527,7 +527,7 @@ $$
 
 进一步考虑 4 体问题可得 $a_m=0.6a_s$，但 $a_m\sim a_s$ is captured。
 
-**解释：**Pair w.f. 尺寸 $a_s$；距离 $\sim a_s$ 时，Pauli repulsion 开始作用；$a_{\rm molecule}\sim a_s$。 以上为 BCS ground state $\to$ BEC。
+<strong>解释：</strong>Pair w.f. 尺寸 $a_s$；距离 $\sim a_s$ 时，Pauli repulsion 开始作用；$a_{\rm molecule}\sim a_s$。 以上为 BCS ground state $\to$ BEC。
 
 Interacting boson $\to$ 声速 $c=\sqrt{\dfrac{Un}{m}}$ （现在为 excited modes）；now $\to$ BEC molecule。
 
@@ -539,7 +539,7 @@ BCS 中也有 phonon mode，但 $\varepsilon_{\rm phonon}\sim\Delta$ 时会发�
 
 ## 4　Superfluidity & Critical Velocity
 
-****Landau 判据**（Landau criteria）**
+<strong></strong>Landau 判据<strong>（Landau criteria）</strong>
 
 ![图 23](/posts/cold-atom-note-3/fig_23.png)
 
@@ -602,7 +602,7 @@ $$
 
 对角元：自由电子能量；非对角元：耦合。
 
-> **【**Bloch 波函数**（Bloch wave function）】**
+> <strong>【</strong>Bloch 波函数<strong>（Bloch wave function）】</strong>
 > 
 > $$\psi_k^m(x)=\frac{1}{\sqrt L}\sum_nu_n^m(k)\,e^{i(k+n2k_0)x}\qquad\text{（新的本征态）}.$$
 >

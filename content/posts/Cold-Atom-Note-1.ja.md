@@ -105,7 +105,7 @@ $$
 
 ![図 4](/posts/cold-atom-note-1/fig_4.png)
 
-> **【**フントの規則**（Hund’s rule）】**
+> <strong>【</strong>フントの規則<strong>（Hund’s rule）】</strong>
 >
 > 2 つの軌道に 2 個の電子：$E_{\rm triplet}$ のほうが小さい（スピン平行、空間反対称）。
 
@@ -141,7 +141,7 @@ $$
 
 ## 2　アルカリ金属とアルカリ土類金属
 
-****アルカリ金属**（alkali metal）**（H, Li, Na, K, Rb, Cs）。
+<strong></strong>アルカリ金属<strong>（alkali metal）</strong>（H, Li, Na, K, Rb, Cs）。
 
 - 基底状態：$2s^1$、$S=\tfrac12$、$L=0$、${}^2S_{1/2}$。
 
@@ -149,7 +149,7 @@ $$
 
 ![図 5](/posts/cold-atom-note-1/fig_5.png)
 
-****アルカリ土類金属**（alkaline-earth metal）**：$ns^2$、$S=0$、$L=0$（$\uparrow\downarrow$）、球対称な波動関数で、基底状態は ${}^1S_0$。 第一励起状態：電子の 1 つが $s$ から $p$ へ励起される（$S=0$ または $1$、$L=1$）。
+<strong></strong>アルカリ土類金属<strong>（alkaline-earth metal）</strong>：$ns^2$、$S=0$、$L=0$（$\uparrow\downarrow$）、球対称な波動関数で、基底状態は ${}^1S_0$。 第一励起状態：電子の 1 つが $s$ から $p$ へ励起される（$S=0$ または $1$、$L=1$）。
 
 ![図 6](/posts/cold-atom-note-1/fig_6.png)
 
@@ -234,7 +234,7 @@ $$
 
 ## 3.1　回転波近似
 
-****回転波近似**（rotating wave approximation, RWA）。** 次をとる
+<strong></strong>回転波近似<strong>（rotating wave approximation, RWA）。</strong> 次をとる
 
 $$
 \begin{aligned}
@@ -270,7 +270,7 @@ $$
 
 ユニタリー変換の後、時間依存性は $U$ の中に移された。
 
-****離調**（detuning）。** $\Delta=E_{\rm ex}-\hbar\omega$。量子光学の観点からは、2 次過程には 2 つの経路がある：
+<strong></strong>離調<strong>（detuning）。</strong> $\Delta=E_{\rm ex}-\hbar\omega$。量子光学の観点からは、2 次過程には 2 つの経路がある：
 
 ![図 7](/posts/cold-atom-note-1/fig_7.png)
 
@@ -435,7 +435,7 @@ $$
 \frac{\chi'(r< r_0)}{\chi(r< r_0)}\Big|_{r=r_0}=\text{Const}\equiv-\frac1{a_s}.
 $$
 
-> **【**散乱長**（scattering length） $a_s$】**
+> <strong>【</strong>散乱長<strong>（scattering length） $a_s$】</strong>
 >
 > 散乱を特徴づける重要なパラメータ。普遍性の現れ：少数のパラメータ $\to$ 一大クラスの現象、短距離ポテンシャルの詳細を気にする必要はない。
 > 
@@ -534,7 +534,7 @@ $$
 
 ![図 14](/posts/cold-atom-note-1/fig_14.png)
 
-> **【**散乱共鳴**（scattering resonance）】**
+> <strong>【</strong>散乱共鳴<strong>（scattering resonance）】</strong>
 >
 > $a_s\to\pm\infty$：ゼロエネルギー束縛状態の出現。
 
@@ -642,7 +642,7 @@ $$
 \Big[-\frac{\hbar^2\nabla^2}{2\bar m}+V(r)\Big]\psi=E\psi .
 $$
 
-> **【**擬ポテンシャル**（pseudo-potential）】**
+> <strong>【</strong>擬ポテンシャル<strong>（pseudo-potential）】</strong>
 >
 > 実際のポテンシャルを擬ポテンシャルで置き換えるが、$\delta_k$ は同じ（低エネルギー）で、しかも局所性をもつ。 （固体物理では、バンド $E(k)$ が同じであることが要求される。）
 

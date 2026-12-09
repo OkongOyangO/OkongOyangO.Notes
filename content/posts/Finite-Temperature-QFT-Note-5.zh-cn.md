@@ -264,7 +264,7 @@ $$
 
 ## 2　两种 identity 的关系
 
-**Q：**为何“两种方法”插入的 identity 那么不同？**A：**是相通的。
+<strong>Q：</strong>为何“两种方法”插入的 identity 那么不同？<strong>A：</strong>是相通的。
 
 ![图 1](/posts/finite-temperature-qft-note-5/fig_1.png)
 
@@ -1291,7 +1291,7 @@ $$
 \det\frac{\delta(\nabla\cdot\vec\Pi(X))}{\delta(\Pi_3(Y))}=\det\big[-\partial_3\delta^{(4)}(X-Y)\big]=\det M_{XY}.
 $$
 
-**此为 **Faddeev–Popov 行列式**（Faddeev–Popov determinant），会引入与温度 $T$ 相关的贡献。** 此处也有 $A_3=0$，不妨引入 $\mathbb 1=\int\mathcal DA^3\,\delta[A^3]$，从而
+<strong>此为 </strong>Faddeev–Popov 行列式<strong>（Faddeev–Popov determinant），会引入与温度 $T$ 相关的贡献。</strong> 此处也有 $A_3=0$，不妨引入 $\mathbb 1=\int\mathcal DA^3\,\delta[A^3]$，从而
 
 $$
 Z_0=\mathcal N\int\mathcal D\vec\Pi\,\mathcal D\vec A\,\delta[\nabla\cdot\vec\Pi]\,\delta[A^3]\,\det M_{XY}\,\exp\Big\{\int_X-\vec\Pi\cdot\dot{\vec A}-\mathcal H_0\Big\}.

@@ -51,11 +51,11 @@ $$
 
 ## 2.1　原子电负性
 
-- **2.1.1 原子**电离能**（ionization energy）**：基态原子失去一个价电子所需能量。
+- **2.1.1 原子**电离能<strong>（ionization energy）</strong>：基态原子失去一个价电子所需能量。
 
-- **2.1.2 原子**亲和能**（electron affinity）**：基态原子获得一个电子所放出的能量。一般非金属 $>$ 金属。
+- **2.1.2 原子**亲和能<strong>（electron affinity）</strong>：基态原子获得一个电子所放出的能量。一般非金属 $>$ 金属。
 
-- **2.1.3 原子**负电性**（electronegativity）**：描述组成化合物分子的原子吸引电子强弱的物理量，与电离能、亲和能、价态有关。 也可大致描述原子结合为晶体时，外层价电子重新排布的规律。
+- **2.1.3 原子**负电性<strong>（electronegativity）</strong>：描述组成化合物分子的原子吸引电子强弱的物理量，与电离能、亲和能、价态有关。 也可大致描述原子结合为晶体时，外层价电子重新排布的规律。
 
 ## 2.2　晶体结合的类型
 
@@ -312,7 +312,7 @@ Chap. 2 $\to$ 作用力 & 原子间距（零温）（基态）。但有限温�
 
 1907；Einstein（Planck）；量子理论。
 
-1912；Debye；。
+1912；Debye；量子理论修正。
 
 1913；Born, von Kármán。
 
@@ -700,7 +700,7 @@ $\vec{q}\in$ 1BZ，则 $-\frac{N_i}2< h_i\le\frac{N_i}2$，从而 $h_i$ 可取 $
 >
 > 独立波矢数 $N_1N_2N_3=N$；而一个 $\vec{q}$ 对应 $3n$ 个 $\omega_s$，从而有 $3nN$ 个振动模式： 独立格波模式数 $=$ 总自由度数 $=3nN$。
 
-**3.4.2 格波量子——**声子**（phonon）.** 一个独立的 $\vec{q}$ 和 $\omega_s(\vec{q})$ 等价于一个简正坐标 $Q_{\vec{q}}$ 描述的谐振子，能量本征值
+<strong>3.4.2 格波量子——</strong>声子<strong>（phonon）.</strong> 一个独立的 $\vec{q}$ 和 $\omega_s(\vec{q})$ 等价于一个简正坐标 $Q_{\vec{q}}$ 描述的谐振子，能量本征值
 
 $$
 \varepsilon_{\vec{q}s}=\Big(n_{\vec{q}s}+\frac12\Big)\hbar\omega_s(\vec{q}).
@@ -886,7 +886,7 @@ $$
 
 - 对于非离子晶体，晶格移动（$\vec{W}$）不产生位移极化（$\vec{P}$）（无贡献）$\to$ $\omega_{LO}=\omega_{TO}$。
 
-**3.5.4 **极化激元**（polariton）.** 现在来讨论横光学模 & 电磁波相互作用：共振条件 $\to$ 声子–光子耦合 $\to$ 电磁波的传播特性改变。
+<strong>3.5.4 </strong>极化激元<strong>（polariton）.</strong> 现在来讨论横光学模 & 电磁波相互作用：共振条件 $\to$ 声子–光子耦合 $\to$ 电磁波的传播特性改变。
 
 ![图 17](/posts/solid-state-physics-note-2/fig_17.png)
 
@@ -1200,7 +1200,7 @@ $$
 
 ### 3.7　晶格比热容
 
-**3.7.1 **声子态密度**（phonon density of states）.** 一个简正模对应一个声子。
+<strong>3.7.1 </strong>声子态密度<strong>（phonon density of states）.</strong> 一个简正模对应一个声子。
 
 $$
 U^V(T,V)=\sum_{\vec{q},s}\Big[n_{\vec{q}s}(T)+\frac12\Big]\hbar\omega_s(\vec{q}),\qquad n_{\vec{q}s}(T)=\big[e^{\hbar\omega_s(\vec{q})/k_BT}-1\big]^{-1}\ \text{为平均声子数}.

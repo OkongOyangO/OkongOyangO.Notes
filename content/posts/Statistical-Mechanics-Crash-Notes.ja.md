@@ -150,7 +150,7 @@ $$
 \Lambda=|\vec{v}-\vec{v}_1|\,\frac{\mathrm{d}\Sigma}{\mathrm{d}\Omega}\qquad\text{（{微分散乱断面積}（differential cross section））}.
 $$
 
-**分子カオス仮説：2 粒子の速度は独立に分布し、相関をもたない。**相関がある場合：
+<strong>分子カオス仮説：2 粒子の速度は独立に分布し、相関をもたない。</strong>相関がある場合：
 
 $$
 \frac{\mathrm{d}f}{\mathrm{d}t}=\iint\mathrm{d}\Omega\,\mathrm{d}\vec{v}_1\,\big[F(\vec{r},\vec{v}',\vec{v}_1',t)-F(\vec{r},\vec{v},\vec{v}_1,t)\big]\,|\vec{v}-\vec{v}_1|\,\frac{\mathrm{d}\Sigma}{\mathrm{d}\Omega},
@@ -328,7 +328,7 @@ $$
 > $$Z=\sum_s\exp(-\beta E_s)$$
 >
 
-**$s$ についての和：さまざまな微視的状態を寄せ集める $\to$ 同種粒子性が現れる。**部分系の分配関数：
+<strong>$s$ についての和：さまざまな微視的状態を寄せ集める $\to$ 同種粒子性が現れる。</strong>部分系の分配関数：
 
 ### カノニカル分布の熱力学公式
 
@@ -471,7 +471,7 @@ $$
 \begin{aligned} (1-x)^{-\omega}&=1+(-\omega)(-x)+\frac1{2!}(-\omega)(-\omega-1)(-x)^2+\cdots =1+\omega x+\frac1{2!}\omega(\omega+1)x^2+\cdots\\ &=\sum_{n=0}^\infty\frac{(\omega+n-1)!}{(\omega-1)!\,n!}x^n . \end{aligned}
 $$
 
-**この公式を用いており、厳密な導出である。**したがって
+<strong>この公式を用いており、厳密な導出である。</strong>したがって
 
 $$
 \ln\Xi_i=-g_i\ln\big(1-e^{-\alpha-\beta\varepsilon_i}\big),\qquad \bar a_i=-\frac{\partial}{\partial\alpha}\ln\Xi_i=\frac{g_ie^{-\alpha-\beta\varepsilon_i}}{1-e^{-\alpha-\beta\varepsilon_i}}=\frac{g_i}{e^{\alpha+\beta\varepsilon_i}-1}.

@@ -437,7 +437,7 @@ $V_0$ 为该 model 的参数。
 
 ![图 7](/posts/cold-atom-course-notes-1/fig_7.png)
 
-**Universality of Low-Energy Phys in toy model：**已知 $a_s$，即确定了 Low-Energy Phys 中的 $\delta_k\sim k$ 关系；而一个 $a_s$ 可对应多个可以让 toy model 很不同的 $V_0$ 参数（上图水平虚线与各分支的交点）。取这些 $V_0$，$a_s$ 相同，从而 Low-Energy Phys 相同。
+<strong>Universality of Low-Energy Phys in toy model：</strong>已知 $a_s$，即确定了 Low-Energy Phys 中的 $\delta_k\sim k$ 关系；而一个 $a_s$ 可对应多个可以让 toy model 很不同的 $V_0$ 参数（上图水平虚线与各分支的交点）。取这些 $V_0$，$a_s$ 相同，从而 Low-Energy Phys 相同。
 
 用第一个 node 来认知 $a_s\sim V_0$ 变化：$r_0$ 不变，$V_0$ 变大，则 $\chi(r< r_0)$ 中 $\sin\big(\sqrt{2\bar mV_0/\hbar^2}\,r_0\big)$ 相位变大，$\chi'(r< r_0)$ 中 $\sqrt{\frac{2\bar mV_0}{\hbar^2}}\cos\big(\sqrt{\frac{2\bar mV_0}{\hbar^2}}\,r_0\big)$。 从而 $a_s$ 作为 $r_0$ 处切线延长线与 $r$ 轴交点有向距离的意义很明显，从而 $a_s\sim V_0$ 有周期变化。
 
@@ -1505,7 +1505,7 @@ $$
 n(\vec r)=\langle \hat\Psi^\dagger(\vec r)\hat\Psi(\vec r)\rangle=\Big\langle\big(\Psi_1^*(\vec r)a_1^\dagger+\Psi_2^*(\vec r)a_2^\dagger\big)\big(\Psi_1(\vec r)a_1+\Psi_2(\vec r)a_2\big)\Big\rangle
 $$
 
-**由于 Fock state $\langle a_1^\dagger a_2\rangle=\langle a_2^\dagger a_1\rangle=0$，**从而
+<strong>由于 Fock state $\langle a_1^\dagger a_2\rangle=\langle a_2^\dagger a_1\rangle=0$，</strong>从而
 
 $$
 n(\vec r)=\langle a_1^\dagger a_1\rangle|\Psi_1(\vec r)|^2+\langle a_2^\dagger a_2\rangle|\Psi_2(\vec r)|^2:\qquad\text{no interference!}

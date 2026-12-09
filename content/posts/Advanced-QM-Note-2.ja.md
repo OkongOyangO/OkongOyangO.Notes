@@ -227,7 +227,7 @@ $$
 > $$i\hbar\frac{\partial}{\partial t}\hat\psi_\sigma(\vec{r},t)=\hat H_0(\vec{r},-i\hbar\nabla)\hat\psi_\sigma(\vec{r},t) +\int d^3\vec{r}'\sum_{\sigma'}V(\vec{r},\vec{r}')\,\hat\psi^\dagger_{\sigma'}(\vec{r}',t)\hat\psi_{\sigma'}(\vec{r}',t)\hat\psi_\sigma(\vec{r},t)$$
 >
 
-**Schrödinger 方程式に似ているが、場が演算子化されている。**ここで $\langle\vec{r},\sigma|\hat H_0|\vec{r}',\sigma'\rangle=H_0(\vec{r},-i\hbar\nabla)\delta(\vec{r}-\vec{r}')\delta_{\sigma\sigma'}$。
+<strong>Schrödinger 方程式に似ているが、場が演算子化されている。</strong>ここで $\langle\vec{r},\sigma|\hat H_0|\vec{r}',\sigma'\rangle=H_0(\vec{r},-i\hbar\nabla)\delta(\vec{r}-\vec{r}')\delta_{\sigma\sigma'}$。
 
 ## 5　力学量の平均値
 
@@ -340,7 +340,7 @@ $$
 \begin{aligned} a_i^\dagger a_j^\dagger a_ma_n&=a_i^\dagger\big({\{a_j^\dagger,a_m\}-a_ma_j^\dagger}\big)a_n=\delta_{jm}a_i^\dagger a_n-a_i^\dagger a_ma_j^\dagger a_n =-a_i^\dagger\big(\{a_j^\dagger,a_n\}-a_na_j^\dagger\big)a_m\\ &=\frac12\Big[(a_i^\dagger a_n)(a_j^\dagger a_m)-(a_i^\dagger a_m)(a_j^\dagger a_n)+\underbrace{\delta_{mj}(a_i^\dagger a_n)-\delta_{nj}(a_i^\dagger a_m)}_{\text{一体部分}}\Big] \end{aligned}
 $$
 
-**（こう書いた方が対称的？）**可能な一粒子相関の積に分解する：
+<strong>（こう書いた方が対称的？）</strong>可能な一粒子相関の積に分解する：
 
 $$
 \hat a_i^\dagger\hat a_j=\underbrace{\langle\hat a_i^\dagger\hat a_j\rangle}_{\text{平均}}+\underbrace{\delta(a_i^\dagger a_j)}_{\text{揺らぎ}}.

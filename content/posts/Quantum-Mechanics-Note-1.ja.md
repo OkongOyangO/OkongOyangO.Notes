@@ -444,7 +444,7 @@ $$
 
 最終結果は上と一致する。
 
-**物理的意味：**初期時刻 $t'$ に点 $\vec r_0\,{}'$ にいる粒子については、$\Psi(\vec r\,{}',t')=\delta(\vec r\,{}'-\vec r_0\,{}')$，
+<strong>物理的意味：</strong>初期時刻 $t'$ に点 $\vec r_0\,{}'$ にいる粒子については、$\Psi(\vec r\,{}',t')=\delta(\vec r\,{}'-\vec r_0\,{}')$，
 
 $$
 \begin{aligned}
@@ -2561,6 +2561,8 @@ $$
 
 一方、左辺 $=(\psi_m,\hat A\psi_n)=A_n(\psi_m,\psi_n)$。したがって $(A_m-A_n)(\psi_m,\psi_n)=0$ であり、$A_m\ne A_n$ なので $(\psi_m,\psi_n)=0$。 $\square$
 
+**例：角運動量の $z$ 成分**
+
 $\hat l_z=-i\hbar\,\partial/\partial\varphi$，固有方程式
 
 $$
@@ -2589,6 +2591,8 @@ $$
 
 直交規格性 $(\psi_m,\psi_n)=\delta_{mn}$ は容易に証明できる。
 
+**例：平面回転子：エネルギー固有値と固有状態**
+
 $z$ 軸のまわりを回転する平面回転子を考えると、Hamilton 演算子は
 
 $$
@@ -2615,6 +2619,8 @@ $\hat H\psi=E\psi$ の解は $\sin m\varphi$、$\cos m\varphi$ でもよい。�
 
 しかし $\sin m\varphi$、$\cos m\varphi$ は $\hat l_z$ の固有状態ではない！$\Rightarrow$ **他の物理量**を使ってエネルギー固有状態を**分類**できる！
 
+**例：運動量 $\hat p_x=-i\hbar\,\partial/\partial x$**
+
 固有方程式 $\hat p_x\psi=p_x'\psi$：
 
 $$
@@ -2632,6 +2638,8 @@ $\psi=C\,e^{ip_x'x/\hbar}$ は平面波であり、規格化できない。し�
 $$
 \psi_{p_x'}(x)=\frac{1}{\sqrt{2\pi\hbar}}e^{ip_x'x/\hbar},\qquad\text{s.t.}\quad \int_{-\infty}^{+\infty}\psi_{p_x'}^*\,\psi_{p_x''}\,dx=\delta(p_x'-p_x'') .
 $$
+
+**例：1 次元自由粒子：エネルギー固有状態**
 
 $$
 \hat H\psi=E\psi\ \Rightarrow\ -\frac{\hbar^2}{2m}\frac{\partial^2}{\partial x^2}\psi=E\psi\ \Rightarrow\ \psi_E(x)\sim e^{\pm ikx},\qquad k=\sqrt{2mE}/\hbar,
@@ -2745,6 +2753,8 @@ $$
 
 $[\hat A,\hat B]=0$ ならば、$\exists\,\psi$：$\Delta A=0$ かつ $\Delta B=0$ を同時に満たす。すなわち両者の**同時固有状態**を見つけることができる。
 
+**例：運動量 $\hat{\vec p}(\hat p_x,\hat p_y,\hat p_z)$ の同時固有状態**
+
 $[\hat p_\alpha,\hat p_\beta]=0$ なので、$(\hat p_x,\hat p_y,\hat p_z)$ は同時固有状態をもちうる。それが平面波
 
 $$
@@ -2752,6 +2762,8 @@ $$
 $$
 
 であり、固有値 $\vec p(p_x,p_y,p_z)$ に対応する。
+
+**例：$\vec r(x,y,z)$ の同時固有状態**
 
 $[x_\alpha,x_\beta]=0$ なので、
 

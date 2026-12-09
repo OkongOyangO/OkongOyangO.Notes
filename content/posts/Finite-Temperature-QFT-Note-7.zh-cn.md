@@ -297,7 +297,7 @@ $$
 > $$\Delta^{-1}_{0,\mu\nu}(Q)=Q^2g_{\mu\nu}-\Big(1-\frac1\xi\Big)Q_\mu Q_\nu=Q^2\Big(P_{\mu\nu}+\frac1\xi E_{\mu\nu}\Big),\qquad E_{\mu\nu}=\frac{Q_\mu Q_\nu}{Q^2},\quad P_{\mu\nu}=g_{\mu\nu}-E_{\mu\nu}.$$
 >
 
-发现 $E_{\mu\nu}$**（Longitudinal）**，$P_{\mu\nu}$**（transverse）**为 Projector：
+发现 $E_{\mu\nu}$**（Longitudinal）**，$P_{\mu\nu}$<strong>（transverse）</strong>为 Projector：
 
 $$
 E^{\mu\nu}Q_\nu=Q^\mu,\qquad E^\mu{}_\mu=\frac{Q^\mu Q_\mu}{Q^2}=1\ \ \text{{（1 个维度）}}.
@@ -750,7 +750,7 @@ $\downarrow$ Solution
 
 ## Hard Thermal Loop
 
-QED，QCD 的自能 $\Pi^{\mu\nu}$ 和 two point GF $\Delta^{\mu\nu}$ 计算**（quite involved even at one loop）**，在高温/高密度情形下可作近似。
+QED，QCD 的自能 $\Pi^{\mu\nu}$ 和 two point GF $\Delta^{\mu\nu}$ 计算<strong>（quite involved even at one loop）</strong>，在高温/高密度情形下可作近似。
 
 步骤：
 
@@ -807,7 +807,7 @@ $$
 \Pi^{\mu\nu}(Q)=e^2\frac TV\sum_K\operatorname{Tr}_D\big[\gamma^\mu S_0(K)\gamma^\nu S_0(K-Q)\big].
 $$
 
-**考虑 thermal part，**高温条件下 $T\gg M$。
+<strong>考虑 thermal part，</strong>高温条件下 $T\gg M$。
 
 $\bigstar$：$\sum_K$ 中的主导项为 Hard momentum $\sim O(T)$，  
 **因为 $n_F(k)\times d^3k\approx\frac1{e^{k/T}+1}\times k^2dk$ 在 $T$ 附近有极大，**  
@@ -851,7 +851,7 @@ $$
 \end{aligned}
 $$
 
-再按不同指标求解 (I) 的 Matsubara sum**（Fermionic，因为 $K$ 为费米子动量）**：
+再按不同指标求解 (I) 的 Matsubara sum<strong>（Fermionic，因为 $K$ 为费米子动量）</strong>：
 
 $$
 \begin{aligned}
@@ -957,7 +957,7 @@ $$
 \underbrace{-e^{-\eta_1k/T}-1}_{\text{(a)}}+\eta_1k\underbrace{\int_0^\beta d\tau_1\,e^{(-i\omega_n-\eta_1k)\tau_1}}_{\text{与 $\mathcal I_1$ 类似，但多一个 $\eta_1$}},
 $$
 
-**(a)：$\displaystyle\sum_{\eta_1}\eta_1\big(-e^{-\eta_1k/T}-1\big)\big[1-n_F(\eta_1k)\big]=\sum_{\eta_1}\eta_1=0$。**从而
+<strong>(a)：$\displaystyle\sum_{\eta_1}\eta_1\big(-e^{-\eta_1k/T}-1\big)\big[1-n_F(\eta_1k)\big]=\sum_{\eta_1}\eta_1=0$。</strong>从而
 
 $$
 \begin{aligned}
@@ -972,7 +972,7 @@ $$
 > $$\mathcal I_2\simeq-\frac1{4k}\frac{dn_F(k)}{dk}\Big(\frac{\hat k\cdot\vec q}{q_0+\hat k\cdot\vec q}+\frac{\hat k\cdot\vec q}{q_0-\hat k\cdot\vec q}\Big).$$
 >
 
-**Summary：**关注 Soft Momentum $Q\sim O(eT)$ Self energy $\Pi_{\mu\nu}(Q)$ 表达式中 Hard Momentum $K\sim O(T)$ 的求和，利用其量级特点，对 $\Pi_{\mu\nu}$ 作近似。
+<strong>Summary：</strong>关注 Soft Momentum $Q\sim O(eT)$ Self energy $\Pi_{\mu\nu}(Q)$ 表达式中 Hard Momentum $K\sim O(T)$ 的求和，利用其量级特点，对 $\Pi_{\mu\nu}$ 作近似。
 
 #### 下面来求自能 $\Pi_{\mu\nu}$
 
@@ -1216,9 +1216,9 @@ $$
 \underbrace{Df(\vec x,\vec k,t)}_{\text{{Diffusion}}}\equiv\frac{\partial f}{\partial t}+\vec v\cdot\frac{\partial f}{\partial\vec x}+\vec F\cdot\frac{\partial f}{\partial\vec k}=\underbrace{C[f]}_{\text{{Collision}}}.
 $$
 
-weak coupling $\Rightarrow$ 碰撞很弱 $\Rightarrow$
+weak coupling $\Rightarrow$ 碰撞很弱 $\Rightarrow$ **$Df(\vec x,\vec k,t)=0$**
 
-**本例中 $T\gg e^2/\bar r$，$\bar r\sim1/T$ 为平均粒子间距，**从而动能 $\gg$ 相互作用能。
+<strong>本例中 $T\gg e^2/\bar r$，$\bar r\sim1/T$ 为平均粒子间距，</strong>从而动能 $\gg$ 相互作用能。
 
 假设近平衡态
 
@@ -1322,7 +1322,7 @@ $$
 f^{(1)}(\vec x,\vec k,t)=-e\frac{df^{(0)}}{dk}\int_{-\infty}^tdt'\,\hat k\cdot\vec E\big(\vec x-\vec v(t-t'),t'\big)e^{\eta t'},
 $$
 
-$\eta=0^+$ $\Rightarrow$ 。
+$\eta=0^+$ $\Rightarrow$ **外场 adiabatically switched on**。
 
 **由** $j^\mu_{\rm ind}(\vec x,t)=e\displaystyle\int\frac{d^3\vec k}{(2\pi)^3}v^\mu f^{(1)}(\vec x,\vec k,t)$，$\tau=t-t'$：
 
@@ -1335,7 +1335,7 @@ $$
 
 ------------------------------------------------------------------------
 
-考虑 ultrarelativistic plasma**$M=0$**  
+考虑 ultrarelativistic plasma<strong>$M=0$</strong>  
 作 Fourier 变换，并将 $\vec k$ 积分的角向 & 径向 decouple
 
 $$

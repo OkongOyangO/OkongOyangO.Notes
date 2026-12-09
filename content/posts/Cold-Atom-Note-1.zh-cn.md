@@ -29,7 +29,7 @@ categories: ["Physics Notes"]
 
 ## 课程概览
 
-冷原子 $\to$ 量子多体 $\to$ **How to use QM?**Prerequisite：量子 / 统计，二次量子化。
+冷原子 $\to$ 量子多体 $\to$ <strong>How to use QM?</strong>Prerequisite：量子 / 统计，二次量子化。
 
 1.  Atomic Physics Basics（原子物理基础）
 
@@ -103,7 +103,7 @@ $$
 
 ![图 4](/posts/cold-atom-note-1/fig_4.png)
 
-> **【**洪特规则**（Hund’s rule）】**
+> <strong>【</strong>洪特规则<strong>（Hund’s rule）】</strong>
 >
 > 2 个轨道、2 个电子：$E_{\rm triplet}$ 更小（自旋平行、空间反对称）。
 
@@ -139,7 +139,7 @@ $$
 
 ## 2　碱金属与碱土金属
 
-****碱金属**（alkali metal）**（H, Li, Na, K, Rb, Cs）。
+<strong></strong>碱金属<strong>（alkali metal）</strong>（H, Li, Na, K, Rb, Cs）。
 
 - Ground state：$2s^1$，$S=\tfrac12$，$L=0$，${}^2S_{1/2}$。
 
@@ -147,7 +147,7 @@ $$
 
 ![图 5](/posts/cold-atom-note-1/fig_5.png)
 
-****碱土金属**（alkaline-earth metal）**：$ns^2$，$S=0$，$L=0$（$\uparrow\downarrow$），球形波函数，基态为 ${}^1S_0$， 1st excited state：一个电子从 $s$ 激发到 $p$（$S=0$ 或 $1$，$L=1$）。
+<strong></strong>碱土金属<strong>（alkaline-earth metal）</strong>：$ns^2$，$S=0$，$L=0$（$\uparrow\downarrow$），球形波函数，基态为 ${}^1S_0$， 1st excited state：一个电子从 $s$ 激发到 $p$（$S=0$ 或 $1$，$L=1$）。
 
 ![图 6](/posts/cold-atom-note-1/fig_6.png)
 
@@ -230,7 +230,7 @@ $$
 
 ## 3.1　旋转波近似
 
-****旋转波近似**（rotating wave approximation, RWA）.** 取
+<strong></strong>旋转波近似<strong>（rotating wave approximation, RWA）.</strong> 取
 
 $$
 \begin{aligned}
@@ -266,7 +266,7 @@ $$
 
 作幺正变换后，时间依赖被放到了 $U$ 中。
 
-****失谐**（detuning）.** $\Delta=E_{\rm ex}-\hbar\omega$。从量子光学看，二阶过程有两条路径：
+<strong></strong>失谐<strong>（detuning）.</strong> $\Delta=E_{\rm ex}-\hbar\omega$。从量子光学看，二阶过程有两条路径：
 
 ![图 7](/posts/cold-atom-note-1/fig_7.png)
 
@@ -427,7 +427,7 @@ $$
 \frac{\chi'(r< r_0)}{\chi(r< r_0)}\Big|_{r=r_0}=\text{Const}\equiv-\frac1{a_s}.
 $$
 
-> **【**散射长度**（scattering length） $a_s$】**
+> <strong>【</strong>散射长度<strong>（scattering length） $a_s$】</strong>
 >
 > 刻画散射的重要参量。Universality 的体现：少数 parameter $\to$ 一大类现象，无需关注短程势的细节。
 > 
@@ -522,7 +522,7 @@ $$
 
 ![图 14](/posts/cold-atom-note-1/fig_14.png)
 
-> **【**散射共振**（scattering resonance）】**
+> <strong>【</strong>散射共振<strong>（scattering resonance）】</strong>
 >
 > $a_s\to\pm\infty$：emergence of zero-energy bound state。
 
@@ -628,7 +628,7 @@ $$
 \Big[-\frac{\hbar^2\nabla^2}{2\bar m}+V(r)\Big]\psi=E\psi .
 $$
 
-> **【**赝势**（pseudo-potential）】**
+> <strong>【</strong>赝势<strong>（pseudo-potential）】</strong>
 >
 > 用 pseudo-potential 代替 real potential，但 $\delta_k$ 相同（低能），同时具有 locality。 （固体物理中要求能带 $E(k)$ 相同。）
 

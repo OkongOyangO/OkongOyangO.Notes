@@ -161,7 +161,7 @@ $$
 H=\frac1{2\mathcal A}\sum_{\vec q}v_q\big(\hat n_{\vec q}^\dagger\hat n_{\vec q}-N\big) \ \Longrightarrow\ \bar H=\frac1{2\mathcal A}\sum_{\vec q}v_q\Big(\overline{\hat n_{\vec q}^\dagger\hat n_{\vec q}}-N\Big) =\frac1{2\mathcal A}\sum_{\vec q}v_q\Big(\bar{\hat n}_{\vec q}^\dagger\bar{\hat n}_{\vec q}-Ne^{-q^2\ell^2/2}\Big).
 $$
 
-**射影構造因子。**通常の構造因子は
+<strong>射影構造因子。</strong>通常の構造因子は
 
 $$
 S(q)\equiv\frac1N\big\langle\psi_0\big|\hat n_{\vec q}^\dagger\hat n_{\vec q}\big|\psi_0\big\rangle =\frac1N\big\langle\psi_0\big|\mathcal P_{LLL}\hat n_{\vec q}^\dagger\hat n_{\vec q}\mathcal P_{LLL}\big|\psi_0\big\rangle =\frac1N\Big\langle\psi_0\Big|\overline{\hat n_{\vec q}^\dagger\hat n_{\vec q}}\Big|\psi_0\Big\rangle .
@@ -341,7 +341,7 @@ $$
 u_k(r)=e^{-ik\cdot r}\psi_k(r),\qquad u_k(r)=u_k(r+R).
 $$
 
-**磁気 Bloch の定理。**磁場があると $[H,\mathcal T(R)]\neq0$ なので、代わりに**磁気並進演算子**（magnetic translation）を用いる
+<strong>磁気 Bloch の定理。</strong>磁場があると $[H,\mathcal T(R)]\neq0$ なので、代わりに**磁気並進演算子**（magnetic translation）を用いる
 
 $$
 \mathcal M(\mathbf R)\equiv e^{-i\xi_{\mathbf R}(\mathbf r)}\mathcal T(\mathbf R),\qquad \nabla\xi_{\mathbf R}(\mathbf r)=\mathbf A(\mathbf r+\mathbf R)-\mathbf A(\mathbf r),
@@ -357,7 +357,7 @@ $$
 u_k(r)=e^{-ik\cdot r}\psi_k(r),\qquad u_{m,\mathbf k}(\mathbf r+\mathbf R)=e^{i\xi_{\mathbf R}(\mathbf r)}u_{m,\mathbf k}(\mathbf r).
 $$
 
-**並進演算子の可換性。**磁場がないとき $[\mathcal T(R_1),\mathcal T(R_2)]=0$：
+<strong>並進演算子の可換性。</strong>磁場がないとき $[\mathcal T(R_1),\mathcal T(R_2)]=0$：
 
 $$
 \mathcal T(R_1)\mathcal T(R_2)\psi_k(r)=\mathcal T(R_1)e^{ik\cdot R_2}\psi_k(r)=e^{ik\cdot(R_1+R_2)}\psi_k(r)=\mathcal T(R_2)\mathcal T(R_1)\psi_k(r).
@@ -381,7 +381,7 @@ $$
 u_{m,\mathbf k}(\mathbf r+\mathbf R)=e^{i\xi_{\mathbf R}(\mathbf r)}u_{m,\mathbf k}(\mathbf r) \quad\text{（Twisted BC）}.
 $$
 
-**Landau 準位 $\to$ バンド。**Landau ゲージでは
+<strong>Landau 準位 $\to$ バンド。</strong>Landau ゲージでは
 
 $$
 \mathbf A(\mathbf r)=(0,\,Bx),\qquad \xi_{\mathbf a_x}(\mathbf r)=Ba_xy,\qquad \xi_{\mathbf a_y}(\mathbf r)=0,
@@ -540,7 +540,7 @@ $N_{\mathbf k}$ から Gauss 部分を分離する：
 
 **渦付与可能性**（vortexability）、トレース条件、$k$-正則性の三者は互いに等価である。
 
-**等方的な場合：トレース条件 $\Longleftrightarrow$ 渦付与可能性。**次を定義する
+<strong>等方的な場合：トレース条件 $\Longleftrightarrow$ 渦付与可能性。</strong>次を定義する
 
 $$
 {}|u_{\mathbf ka}\rangle:=e^{-i\mathbf k\cdot\mathbf r}|\psi_{\mathbf ka}\rangle,\qquad \mathcal Q:=1-\mathcal P=1-\sum_{\mathbf ka}|\psi_{\mathbf ka}\rangle\langle\psi_{\mathbf ka}| .

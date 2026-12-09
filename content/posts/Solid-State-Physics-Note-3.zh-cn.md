@@ -1753,11 +1753,11 @@ $$
 
 Note：
 
-1.  $\Delta\rho$ 总是取，仅当 $\mu_1=\mu_2$ 有 $\Delta\rho=0$；
+1.  $\Delta\rho$ 总是取**正值**，仅当 $\mu_1=\mu_2$ 有 $\Delta\rho=0$；
 
-2.  低场：$\dfrac{\Delta\rho}{\rho_0}\approx\dfrac{\sigma_1\sigma_2(\mu_1-\mu_2)^2}{(\sigma_1+\sigma_2)^2}B^2$；
+2.  低场：$\dfrac{\Delta\rho}{\rho_0}\approx\dfrac{\sigma_1\sigma_2(\mu_1-\mu_2)^2}{(\sigma_1+\sigma_2)^2}B^2$**$\propto B^2$**；
 
-3.  高场：$\dfrac{\Delta\rho}{\rho_0}\approx\dfrac{\sigma_1\sigma_2(\mu_1-\mu_2)^2}{(\mu_1\sigma_1+\mu_2\sigma_2)^2}\ \to$ 。
+3.  高场：$\dfrac{\Delta\rho}{\rho_0}\approx\dfrac{\sigma_1\sigma_2(\mu_1-\mu_2)^2}{(\mu_1\sigma_1+\mu_2\sigma_2)^2}\ \to$ **饱和**。
 
 ![图 35](/posts/solid-state-physics-note-3/fig_35.png)
 
@@ -1837,7 +1837,7 @@ $$
 
 - 第二项：仅在占据同一轨道、自旋相反时存在 $U$，使 $E\uparrow$。
 
-二者共同作用，决定电子还是。
+二者共同作用，决定电子**局域**还是**巡游**。
 
 ![图 37](/posts/solid-state-physics-note-3/fig_37.png)
 
@@ -1891,7 +1891,7 @@ $$
 H=\sum_i\varepsilon_i|i\rangle\langle i|+\sum_{i\neq j}t_{ij}\,|i\rangle\langle j|,\qquad t_{ij}\ \text{：}i,j\ \text{格位交叠积分}.
 $$
 
-假定近邻格位之间距离大致相等 $\to$ 令 $t_{ij}=\begin{cases}t,&\langle i,j\rangle\ \text{最近邻}\\0\end{cases}$，这给出系统的。 假设电子能量 $\varepsilon_i$ 在 $\pm\dfrac\Delta2$ 内等概率随机分布，这破坏了<u>平移对称性</u> & <u>长程序</u>。
+假定近邻格位之间距离大致相等 $\to$ 令 $t_{ij}=\begin{cases}t,&\langle i,j\rangle\ \text{最近邻}\\0\end{cases}$，这给出系统的**短程序**。 假设电子能量 $\varepsilon_i$ 在 $\pm\dfrac\Delta2$ 内等概率随机分布，这破坏了<u>平移对称性</u> & <u>长程序</u>。
 
 TB 波函数 $|\psi\rangle=\sum_ia_i|i\rangle$，$|i\rangle$ 为 $i$ 格位原子波函数。由 $H|\psi\rangle=E|\psi\rangle$ 得到 $a_i$ 满足的方程：
 
@@ -2032,7 +2032,7 @@ $\chi_2(\mathbf r),\chi_3(\mathbf r),\chi_4(\mathbf r)$：$(x,y,z)$ 前的符号
 
 ![图 49](/posts/solid-state-physics-note-3/fig_49.png)
 
-§4.10 还提到（相位相消，仅极值附近相长）$\to$ 观测到的共振几乎是极值贡献的。
+§4.10 还提到**仅极值轨道稳定**（相位相消，仅极值附近相长）$\to$ 观测到的共振几乎是极值贡献的。
 
 e.g. Cu：$[100]$ 仅有 1 个共振，因为仅有一个极值轨道；$[111]$ 有 2 个极值轨道；$[110]$“狗骨”形轨道。 改变 $\mathbf B$ 方向，大致得费米面信息。
 
@@ -2137,9 +2137,9 @@ $$
 
 电导过程：
 
-- $\to$ 纯粹动力学过程，<u>无不可逆因素</u>：撤去电场，分布函数也不会自动趋于平衡；
+- **外场加速** $\to$ 纯粹动力学过程，<u>无不可逆因素</u>：撤去电场，分布函数也不会自动趋于平衡；
 
-- $\to$ 不可逆：能量耗散，系统趋于平衡。
+- **无规散射** $\to$ 不可逆：能量耗散，系统趋于平衡。
 
 综上，漂移 $+$ 碰撞 $\to$ 使体系趋于定态 $\to$ 非平衡定态分布函数。
 
@@ -2167,7 +2167,7 @@ $$
 
 ② **碰撞.** 碰撞对应不可逆过程，迫使系统趋于平衡。声子 or 杂质散射 $\to$ 可使粒子从 $\mathbf k$ 态跃迁到 $\mathbf k'$ 态。 令 $\theta(\mathbf k,\mathbf k')$、$\theta(\mathbf k',\mathbf k)$ 为单位时间 $\mathbf k\to\mathbf k'$、$\mathbf k'\to\mathbf k$ 的散射概率，并假定自旋不变。
 
-1.  单位时间从 $\mathbf k$ 散射到所有自旋相同 $\mathbf k'$ 态，：
+1.  单位时间从 $\mathbf k$ 散射到所有自旋相同 $\mathbf k'$ 态，**净减概率**：
 
 $$
 a=\frac{1}{(2\pi)^3}\int\underbrace{f(\mathbf k,\mathbf r,t)}_{\text{有电子处于 }\mathbf k\text{ 态}}\big[1-\underbrace{f(\mathbf k',\mathbf r,t)}_{\text{有电子处于 }\mathbf k'\text{ 态}}\big]\theta(\mathbf k,\mathbf k')\,d\mathbf k' ,
@@ -2273,7 +2273,7 @@ $$
 \theta(\mathbf k',\mathbf k)f_0(\mathbf k')[1-f_0(\mathbf k)]=\theta(\mathbf k,\mathbf k')f_0(\mathbf k)[1-f_0(\mathbf k')], \qquad\text{从而}\quad \theta(\mathbf k',\mathbf k)\,e^{\frac{E(\mathbf k)-E(\mathbf k')}{k_BT}}=\theta(\mathbf k,\mathbf k').
 $$
 
-对于弹性散射 $E(\mathbf k)=E(\mathbf k')$，有 $\theta(\mathbf k',\mathbf k)=\theta(\mathbf k,\mathbf k')$： ，在 QM 中体现为<u>跃迁矩阵元平方值相同</u>。
+对于弹性散射 $E(\mathbf k)=E(\mathbf k')$，有 $\theta(\mathbf k',\mathbf k)=\theta(\mathbf k,\mathbf k')$： **弹性散射情况下系综的细致平衡原理**，在 QM 中体现为<u>跃迁矩阵元平方值相同</u>。
 
 进一步假设晶格各向同性，则 $\theta(\mathbf k',\mathbf k)$ 与 $\mathbf k'$、$\mathbf k$ 方向无关，仅与 $\mathbf k'$ 与 $\mathbf k$ 的夹角 $\eta$ 有关，从而 $\theta(\mathbf k',\mathbf k)=\theta(k,k',\eta)\,\delta_{k,k'}$，
 
@@ -2339,7 +2339,7 @@ $$
 
 但 $\tau(k_F)$ 为唯象的参数。
 
-5.6 $\to$ $\dfrac{1}{\tau(\mathbf k)}=\dfrac{2\pi}{(2\pi)^3}\int\theta(k,k,\eta)(1-\cos\eta)k_F^2\sin\eta\,d\eta$：进一步从微观机制上说明 $\tau(\mathbf k)$， 用各向同性假设 $\theta(\mathbf k',\mathbf k)=\theta(k',k,\eta)$ 让积分更好计算，：？
+5.6 $\to$ $\dfrac{1}{\tau(\mathbf k)}=\dfrac{2\pi}{(2\pi)^3}\int\theta(k,k,\eta)(1-\cos\eta)k_F^2\sin\eta\,d\eta$：进一步从微观机制上说明 $\tau(\mathbf k)$， 用各向同性假设 $\theta(\mathbf k',\mathbf k)=\theta(k',k,\eta)$ 让积分更好计算，**但还留下了 $\theta$**：**如何进一步解 $\theta(\mathbf k',\mathbf k)$**？
 
 电阻起源 $\left\{\begin{aligned}&\text{声子散射}\ \to\ \text{与温度有关}\\&\text{杂质散射}\ \to\ \text{与温度无关的剩余电阻}\end{aligned}\right.$ （Cu 室温电阻率外推）
 
@@ -2429,7 +2429,7 @@ $$
 
 简单晶格 $\to$ 1 元胞 1 原子，3D $\Rightarrow$ $3N$ 声学波声子（2 横 1 纵）。由于振动模式正交，可分别计算各振动模式影响。
 
-：振幅 $|A_q|^2$ 与温度有关，由简正模平均能量来估计：
+**对任一个振动模式**：振幅 $|A_q|^2$ 与温度有关，由简正模平均能量来估计：
 
 $$
 T=\sum_l\frac12m\dot u_l^2=\sum_l\frac m2A_q^2\omega^2(q)\sin^2[\mathbf q\cdot\mathbf R_l-\omega(q)t],\qquad \langle T\rangle=\frac N4m|A_q|^2\omega^2(q)=\frac12\langle n(q)\rangle\hbar\omega(q),
@@ -2447,7 +2447,7 @@ $$
 \theta(\mathbf k,\mathbf k',\mathbf q)=\frac{\pi^2}{Nm\bar c^2}\Big|\hat{\mathbf e}\cdot\frac{\mathbf I_{\mathbf k\mathbf k'}}{|\mathbf q|}\Big|^2\langle n(q)\rangle\,\omega(q)\,\delta_{\mathbf k_F'-\mathbf k_F,\pm\mathbf q}\,\delta[E(\mathbf k')-E(\mathbf k)] .
 $$
 
-（2 横 1 纵，按 $\mathbf q$ 空间来积分，各声子模式均匀分布）：
+**现在把所有格波振动模式加以考虑**（2 横 1 纵，按 $\mathbf q$ 空间来积分，各声子模式均匀分布）：
 
 $$
 \theta(\mathbf k,\mathbf k')=\frac{3}{(2\pi)^3}\frac{\pi^2}{Nm\bar c^2}\int\Big|\hat{\mathbf e}\cdot\frac{\mathbf I_{\mathbf k\mathbf k'}}{|\mathbf q|}\Big|^2\langle n(q)\rangle\,\omega(q)\,\delta_{\mathbf k_F'-\mathbf k_F,\pm\mathbf q}\,\delta[E(\mathbf k')-E(\mathbf k)]\,d^3q .
@@ -2459,7 +2459,7 @@ $$
 \begin{aligned} \frac{1}{\tau(\mathbf k)}&=\frac{1}{(2\pi)^2}\frac{3}{(2\pi)^3}\frac{\pi^2}{Nm\bar c^2}\int d\mathbf k'\int d\mathbf q\,\Big|\hat{\mathbf e}\cdot\frac{\mathbf I_{\mathbf k\mathbf k'}}{|\mathbf q|}\Big|^2\langle n(q)\rangle\,\omega(q)(1-\cos\eta)\,\delta_{\mathbf k_F'-\mathbf k_F,\pm\mathbf q}\,\delta[E(\mathbf k')-E(\mathbf k)]\\ &\overset{\text{$k'$ 积分换为 $E'$ 积分}}{=}\frac{1}{(2\pi)^2}\frac{3}{(2\pi)^3}\frac{\pi^2}{Nm\bar c^2} \iiint\Big|\hat{\mathbf e}\cdot\frac{\mathbf I_{\mathbf k\mathbf k'}}{|\mathbf q|}\Big|^2\langle n(q)\rangle\,\omega(q)(1-\cos\eta)\,\delta_{\mathbf k_F'-\mathbf k_F,\pm\mathbf q}\,\delta[E'-E]\\ &\hspace{14em}\times\underbrace{2\pi\sin\eta\,k'^2\Big(\frac{dE'}{dk'}\Big)^{-1}d\eta\,dE'}\,dq\\ &=\frac{3}{(2\pi)^4}\frac{\pi^2}{Nm\bar c^2}k_F^2\Big(\frac{dE'}{dk'}\Big)^{-1}_{k_F}\int\Big|\hat{\mathbf e}\cdot\frac{\mathbf I_{\mathbf k\mathbf k'}}{|\mathbf k_F'-\mathbf k_F|}\Big|^2\langle n(\mathbf k_F'-\mathbf k_F)\rangle\,\omega(\mathbf k_F'-\mathbf k_F)(1-\cos\eta)\sin\eta\,d\eta . \end{aligned}
 $$
 
-下面来讨论高温、低温极限：$\mathbf I_{\mathbf k\mathbf k'}\sim\nabla U$，$|\mathbf k_F'-\mathbf k_F|\approx\dfrac1a$（$a$ 为元胞尺度），则 $\dfrac{\mathbf I_{\mathbf k\mathbf k'}}{|\mathbf k_F'-\mathbf k_F|}\approx a\nabla U$，大约为 eV 数量级，与散射角关系不大。
+下面来讨论高温、低温极限：$\mathbf I_{\mathbf k\mathbf k'}\sim\nabla U$，$|\mathbf k_F'-\mathbf k_F|\approx\dfrac1a$（$a$ 为元胞尺度），则 $\dfrac{\mathbf I_{\mathbf k\mathbf k'}}{|\mathbf k_F'-\mathbf k_F|}\approx a\nabla U$，大约为 eV 数量级，**粗略认为**与散射角关系不大。
 
 ① **高温极限.** $\langle n(\mathbf k_F'-\mathbf k_F)\rangle=\dfrac{1}{e^{\hbar\omega(\mathbf k_F'-\mathbf k_F)/k_BT}-1}\approx\dfrac{k_BT}{\hbar\omega(\mathbf k_F'-\mathbf k_F)}$，代入得
 
@@ -2513,7 +2513,7 @@ $$
 
 ### 5.8.1　等离激元
 
-$e^-$–$e^-$ 间作用 $\to$ Coulomb $\to$ 作用，即电子并非仅与近邻有相互作用。 宏观尺度上，力的长程性可借晶体<u>非电中性引起的电场</u>表现出来（在整个晶体中都有）， 从而长程相互作用 $\to$ 近似用<u>宏观方法</u>处理。
+$e^-$–$e^-$ 间作用 $\to$ Coulomb $\to$ **长程**作用，即电子并非仅与近邻有相互作用。 宏观尺度上，力的长程性可借晶体**局部**<u>非电中性引起的电场</u>表现出来（在整个晶体中都有）， 从而长程相互作用 $\to$ 近似用<u>宏观方法</u>处理。
 
 自由电子气 Model：分散正离子 $\to$ 均匀不动的阳电荷背景（电中性可令 e–e 不会因 Coulomb 排斥而爆炸式分离） $\to$ 金属的自由电子气凝胶 Model：<u>等离子体</u>，2 种电荷至少有一种可以迁移。 正电荷密度 $=$ 平均电子电荷密度 $\rho_0=-ne$；电子可动 $\to$ 密度写为 $\rho(\mathbf r,t)$。 从而局部非电中性电场 $\mathbf E$ 满足 $\nabla\cdot\mathbf E=(\rho-\rho_0)/\varepsilon_0$。
 
@@ -2667,9 +2667,9 @@ $$
 
 $E_g=E_--E_+$：禁带 $\sim1$ eV。
 
-：价带满、导带空，此时为绝缘体 $\big(\frac{dR}{dT}<0\big)$——纯净半导体。
+**$T=0$**：价带满、导带空，此时为绝缘体 $\big(\frac{dR}{dT}<0\big)$——纯净半导体。
 
-：热激发、杂质、点阵缺陷、化学组分偏离 $\to$ 价带激发至导带 $\to$ 导电。
+**$T$ 有限**：热激发、杂质、点阵缺陷、化学组分偏离 $\to$ 价带激发至导带 $\to$ 导电。
 
 2 种载流子：电子、空穴。
 
@@ -2687,7 +2687,7 @@ $E_g=E_--E_+$：禁带 $\sim1$ eV。
 
 ![图 59](/posts/solid-state-physics-note-3/fig_59.png)
 
-在靠近导带边提供（可能是多出的电子）局域能级 $E_D$：施主杂质； 在靠近价带顶提供（少电子，则多出空穴）局域能级 $E_A$。
+在靠近导带边提供**带有电子**（可能是多出的电子）局域能级 $E_D$：施主杂质； 在靠近价带顶提供**带有空穴**（少电子，则多出空穴）局域能级 $E_A$。
 
 施主电离能 $E_i^D=E_--E_D$，受主电离能 $E_i^A=E_A-E_+$，$\ll E_g$：更容易激发。 含施主杂质 $\to$ n 型半导体：导带电子浓度 $n>$ 价带空穴浓度 $p$；含受主杂质 $\to$ p 型半导体：$n< p$。
 
@@ -2743,7 +2743,7 @@ $$
 
 ![图 62](/posts/solid-state-physics-note-3/fig_62.png)
 
-$n=1$，得 between <u>导带底</u> & <u>激子束缚态</u>。 估算量级：对 Si，$a_{\text{Bohr}}\gg a_{\text{Lattice}}$，$\Delta E\sim$ meV：这样的激子看成在多个晶格格点中运动并相互束缚。 弱束缚，很容易吸收光子能量，变为自由电子 & 空穴：**Wannier–Mott 激子**（Wannier–Mott exciton）。
+$n=1$，得**最大能量差** between <u>导带底</u> & <u>激子束缚态</u>。 估算量级：对 Si，$a_{\text{Bohr}}\gg a_{\text{Lattice}}$，$\Delta E\sim$ meV：这样的激子看成在多个晶格格点中运动并相互束缚。 弱束缚，很容易吸收光子能量，变为自由电子 & 空穴：**Wannier–Mott 激子**（Wannier–Mott exciton）。
 
 ![图 63](/posts/solid-state-physics-note-3/fig_63.png)
 
@@ -2771,7 +2771,7 @@ $$
 
 若完全求解，可将一般方程中多出的项视为微扰；<u>$u_0^n(\mathbf r)$ 的解构成正交完备集</u>。 微扰项 $\propto k$，则适合求 $k$ 较小的能谱。原则上只要 $\mathbf k_0$ 的解被完全解出，则 $\mathbf k_0+\Delta\mathbf k$ 也可用微扰。
 
-① **非简并极值点附近的有效质量.** 若 $\mathbf k_0=0$ 为（能量一阶项为 0）、非简并，则
+① **非简并极值点附近的有效质量.** 若 $\mathbf k_0=0$ 为**极值点**（能量一阶项为 0）、非简并，则
 
 $$
 \begin{aligned} u_{\mathbf k}^n(\mathbf r)&=u_0^n(\mathbf r)+\frac\hbar m\sum_{n'\neq n}\frac{\langle u_0^n|\mathbf k\cdot\mathbf p|u_0^{n'}\rangle}{E_n(0)-E_{n'}(0)}u_0^{n'}(\mathbf r),\\ E_n(\mathbf k)&=E_n(0)+\frac{\hbar^2k^2}{2m}+\frac{\hbar^2}{m^2}\sum_{n'\neq n}\frac{\langle u_0^n|\mathbf k\cdot\mathbf p|u_0^{n'}\rangle\langle u_0^{n'}|\mathbf k\cdot\mathbf p|u_0^n\rangle}{E_n(0)-E_{n'}(0)}\\ &=E_n(0)+\frac{\hbar^2k^2}{2m}+\frac{\hbar^2}{m^2}\sum_{n'\neq n}\sum_{\alpha,\beta}\frac{\langle u_0^n|p_\alpha|u_0^{n'}\rangle\langle u_0^{n'}|p_\beta|u_0^n\rangle}{E_n(0)-E_{n'}(0)}k_\alpha k_\beta,\qquad \alpha,\beta=x,y,z. \end{aligned}
@@ -2795,7 +2795,7 @@ $$
 > 
 > $$\frac{1}{m_\alpha^*}=\frac1m+\underbrace{\frac{2}{m^2}\sum_{n'\neq n}\frac{|\langle u_0^n|p_\alpha|u_0^{n'}\rangle|^2}{E_n(0)-E_{n'}(0)}}_{\mathbf k\cdot\mathbf p\ \text{耦合项}} .$$
 >
-> 说明<u>不同能带</u>电子态之间借助 $\mathbf k\cdot\mathbf p$ 耦合导致晶体中电子有效质量改变，是耦合的结果！
+> 说明<u>不同能带</u>电子态之间借助 $\mathbf k\cdot\mathbf p$ 耦合导致晶体中电子有效质量改变，是**不同能带之间**耦合的结果！
 >
 
 耦合项 $\dfrac{|\langle u_0^n|\mathbf k\cdot\mathbf p|u_0^{n'}\rangle|^2}{E_n(0)-E_{n'}(0)}$：分子为矩阵元（非零才有耦合），分母为能量差（$\Delta E$ 越大贡献越小 $\to$ 可取近邻的几个能带）。

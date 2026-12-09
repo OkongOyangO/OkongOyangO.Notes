@@ -392,7 +392,7 @@ $$
 
 从而 $V(\vec r+\vec R_l)=\sum_h V(\vec K_h)e^{i\vec K_h\cdot\vec r}=V(\vec r)$，满足周期性质！
 
-**（系数）**由 $V(\vec r)=\sum_h V(\vec K_h)e^{i\vec K_h\cdot\vec r}$，
+<strong>（系数）</strong>由 $V(\vec r)=\sum_h V(\vec K_h)e^{i\vec K_h\cdot\vec r}$，
 
 $$
 \int_\Omega V(\vec r)\,e^{-i\vec K_{h'}\cdot\vec r}\,d\vec r=\sum_h V(\vec K_h)\int_\Omega e^{i(\vec K_h-\vec K_{h'})\cdot\vec r}\,d\vec r,

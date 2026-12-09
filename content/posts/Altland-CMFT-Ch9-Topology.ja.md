@@ -351,7 +351,7 @@ $$
 d\omega\equiv\partial_j\,\omega_{I_1,\dots,I_p}\,dz^j\wedge dz^{I_1}\wedge\cdots\wedge dz^{I_p},
 $$
 
-- **成分と基底：**座標表示
+- <strong>成分と基底：</strong>座標表示
 
 $$
 \omega=\frac{1}{p!}\,\omega_{i_1,\dots,i_p}\,dz^{i_1}\wedge\cdots\wedge dz^{i_p},
@@ -363,7 +363,7 @@ $$
 (\omega\wedge\xi)(\mathbf v_1,\dots,\mathbf v_{p+q})\equiv\frac{1}{p!\,q!}\sum_S\operatorname{sgn}(S)\, \omega(\mathbf v_{S(1)},\dots,\mathbf v_{S(p)})\,\xi(\mathbf v_{S(p+1)},\dots,\mathbf v_{S(p+q)}).
 $$
 
-- **体積要素：**最高次の形式 $\omega\in\Lambda^n(T)$。
+- <strong>体積要素：</strong>最高次の形式 $\omega\in\Lambda^n(T)$。
 
 ![図 14](/posts/altland-cmft-ch9-topology/fig_14.png)
 

@@ -342,7 +342,7 @@ $$
 {}|V_0|\lesssim\frac{\hbar^2k^2}{2m}\ll\frac{\hbar^2}{2ma^2}.
 $$
 
-**对于短程势有 $|V_0|\ll\frac{\hbar^2}{2mr_0^2}$。**所以乐于讨论短程势： $\frac{\hbar^2k^2}{2m}$ 可在 $\simeq|V_0|$（**低能**）和 $\simeq\frac{\hbar^2}{2mr_0^2}$（**高能**）之间取值。
+<strong>对于短程势有 $|V_0|\ll\frac{\hbar^2}{2mr_0^2}$。</strong>所以乐于讨论短程势： $\frac{\hbar^2k^2}{2m}$ 可在 $\simeq|V_0|$（**低能**）和 $\simeq\frac{\hbar^2}{2mr_0^2}$（**高能**）之间取值。
 
 ## 5　更高阶的 Born 级数（迭代法）
 
@@ -871,7 +871,7 @@ $$
 
 统计性质不随时间变化，$w_\alpha$ 与时间 $t$ 无关：$\rho_S(t)=\sum_\alpha w_\alpha|\alpha,t\rangle\langle\alpha,t|$。
 
-**非平衡态到平衡态，$P(|\alpha\rangle)$ 会改变，因为在趋于平衡。**若弛豫时间很短，则很快达到平衡态，之后 $w_\alpha(t)$ 不变。仅剩下态 $|\alpha\rangle$ 的 dynamics。
+<strong>非平衡态到平衡态，$P(|\alpha\rangle)$ 会改变，因为在趋于平衡。</strong>若弛豫时间很短，则很快达到平衡态，之后 $w_\alpha(t)$ 不变。仅剩下态 $|\alpha\rangle$ 的 dynamics。
 
 **Schrödinger Picture**：
 

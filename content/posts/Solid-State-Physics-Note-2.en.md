@@ -322,7 +322,7 @@ Chap. 2 $\to$ forces & interatomic distances (zero temperature) (ground state). 
 
 1907; Einstein (Planck); quantum theory.
 
-1912; Debye.
+1912; Debye; quantum-theory correction.
 
 1913; Born, von Kármán.
 

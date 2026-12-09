@@ -668,7 +668,7 @@ $$
 a_j\sigma_jb_k\sigma_k=a_jb_k(\sigma_j\sigma_k)=a_jb_k(\delta_{jk}I+i\varepsilon_{jkl}\sigma_l)=a_jb_jI+i\varepsilon_{jkl}a_jb_k\sigma_l
 $$
 
-**（$a_jb_k$ 不可以对易，因为 $a$、$b$ 不同。）**利用 $[V,p_j]=i(\nabla V)_j$：
+<strong>（$a_jb_k$ 不可以对易，因为 $a$、$b$ 不同。）</strong>利用 $[V,p_j]=i(\nabla V)_j$：
 
 $$
 \begin{aligned} &p_j\sigma_j\Big[\Big(1-\frac{E'-V}{2m}\Big)p_k\Big]\sigma_k =p_j\Big(1-\frac{E'-V}{2m}\Big)p_j+i\varepsilon_{jkl}\,p_j\Big(1-\frac{E'-V}{2m}\Big)p_k\sigma_l\\ &=p_jp_j\Big(1-\frac{E'}{2m}\Big)+\frac{p_jVp_j}{2m}+i\varepsilon_{jkl}\,p_j\Big(1-\frac{E'-V}{2m}\Big)p_k\sigma_l\\ &=\vec{p}^{\,2}\Big(1-\frac{E'-V}{2m}\Big)+\frac i{2m}p_j(\partial_jV)+\frac i{2m}\varepsilon_{jkl}\,p_jVp_k\sigma_l\\ &=\vec{p}^{\,2}\Big(1-\frac{E'-V}{2m}\Big)+\frac1{2m}\big(\nabla^2V+i(\nabla V)\cdot\vec{p}\big)-\frac1{2m}\varepsilon_{jkl}\,p_j(\partial_kV)\sigma_l\\ &=\vec{p}^{\,2}\Big(1-\frac{E'-V}{2m}\Big)+\frac1{2m}\big(\nabla^2V+i(\nabla V)\cdot\vec{p}\big)-\frac1{2m}\vec{\sigma}\cdot\big(\vec{p}\times(\nabla V)\big). \end{aligned}

@@ -58,7 +58,7 @@ $$
 
 散射振幅 $f=-\frac{m}{4\pi\hbar^2}T_2$。
 
-> **【**重整化**（renormalization）】**
+> <strong>【</strong>重整化<strong>（renormalization）】</strong>
 >
 > then we need
 > 
@@ -258,7 +258,7 @@ $$
 
 When $|\vec v_i|< c$，LHS $<0$，故 $|\vec v_i|< c$ 时上式不成立，不会散射。
 
-> **【**Landau 超流判据**（Landau criterion of superfluidity）】**
+> <strong>【</strong>Landau 超流判据<strong>（Landau criterion of superfluidity）】</strong>
 > 
 > $$v_c=\min_q\frac{\varepsilon(q)}{q};\qquad \varepsilon(q)\propto q^2\ \to\ v_c=0 .$$
 >
@@ -413,7 +413,7 @@ $$
 \sum_{k\neq0}\langle G|\hat a_k^\dagger\hat a_k|G\rangle=\sum_{k\neq0}\langle G|(u_k\hat\alpha_k^\dagger-v_k\hat\alpha_{-k})(u_k\hat\alpha_k-v_k\hat\alpha_{-k}^\dagger)|G\rangle=\sum_{k\neq0}v_k^2 .
 $$
 
-****量子耗尽**（quantum depletion）**：perturbation（interaction）turned on，粒子跑到 $k\neq0$ 的态。
+<strong></strong>量子耗尽<strong>（quantum depletion）</strong>：perturbation（interaction）turned on，粒子跑到 $k\neq0$ 的态。
 
 由于 Bogoliubov theory is perturbative $\Rightarrow$ 要求 self-consistent：
 
@@ -522,7 +522,7 @@ $$
 \frac{df_k}{dt}=\frac{2\pi}\hbar\sum|K_{kq}|^2(1+f_k)(1+f_q)f_{k+q}\,\delta(E_{k+q}-E_k-E_q).
 $$
 
-> **【**细致平衡条件**（detailed balance condition）】**
+> <strong>【</strong>细致平衡条件<strong>（detailed balance condition）】</strong>
 > 
 > $$f_kf_q(1+f_{k+q})=(1+f_k)(1+f_q)f_{k+q},\qquad f_k=f_k^0\ \text{（Bose 分布）}.$$
 >

@@ -91,7 +91,7 @@ $$
 
 ここで $v(E)$：速度；$g(E)$：状態密度（DOS）；$T(E)$：透過率（トンネルに入って跳ね返されない確率、$T\le1$）。
 
-> **【**Landauer–Büttiker 公式**（Landauer–Büttiker formula）】**
+> <strong>【</strong>Landauer–Büttiker 公式<strong>（Landauer–Büttiker formula）】</strong>
 > 
 > $$I=\int dE\,\big(f(E,\mu_L)-f(E,\mu_R)\big)\,v(E)\,g(E)\,T(E)$$
 >
@@ -172,7 +172,7 @@ $$
 
 全運動量は依然として $p$ なので、$\mathcal E\to\mathcal E_p$（相互作用あり）、$\varepsilon_p$（相互作用なし）と書く。Fermi sea（$\uparrow$）の中に一つ（$\downarrow$）を加えると：
 
-> **【**自己エネルギー**（self energy）】**
+> <strong>【</strong>自己エネルギー<strong>（self energy）】</strong>
 > 
 > $$\mathcal E_p-\varepsilon_p-\Sigma(\mathcal E_p,p)=0 .$$
 >
@@ -350,7 +350,7 @@ $$
 
 要旨（抜粋）：$k_F$ での励起エネルギーは $\Delta$ である；$\Delta\to0$ のとき、$k< k_F$ はホール励起、$k>k_F$ は粒子励起に対応し、満たされた Fermi sea に戻る；$\Delta$ が有限のときは最小のエネルギーギャップ $\Delta$ が存在し、$n_k$ はなめらかなので、FL ではなく秩序相である。（傍注：$E_F$ 以下。）
 
-**秩序状態：**ギャップ $\Delta$；連続な運動量分布。FL に似ている（$\Delta\ll|\varepsilon_k-\mu|$ のところで FL に移行する）。
+<strong>秩序状態：</strong>ギャップ $\Delta$；連続な運動量分布。FL に似ている（$\Delta\ll|\varepsilon_k-\mu|$ のところで FL に移行する）。
 
 ![図 10](/posts/cold-atom-note-3/fig_10.png)
 
@@ -535,7 +535,7 @@ $$
 
 さらに 4 体問題を考えると $a_m=0.6a_s$ が得られるが、$a_m\sim a_s$ という点はすでに捉えられている。
 
-**説明：**ペアの波動関数のサイズは $a_s$；距離が $\sim a_s$ になると Pauli 斥力が働き始める；$a_{\rm molecule}\sim a_s$。 以上が BCS 基底状態 $\to$ BEC である。
+<strong>説明：</strong>ペアの波動関数のサイズは $a_s$；距離が $\sim a_s$ になると Pauli 斥力が働き始める；$a_{\rm molecule}\sim a_s$。 以上が BCS 基底状態 $\to$ BEC である。
 
 相互作用するボース粒子 $\to$ 音速 $c=\sqrt{\dfrac{Un}{m}}$ （今は励起モード）；ここでは $\to$ BEC 分子。
 
@@ -549,7 +549,7 @@ BCS にもフォノンモードはあるが、$\varepsilon_{\rm phonon}\sim\Delt
 
 ## 4　超流動と臨界速度
 
-****Landau の判定条件**（Landau criteria）**
+<strong></strong>Landau の判定条件<strong>（Landau criteria）</strong>
 
 ![図 23](/posts/cold-atom-note-3/fig_23.png)
 
@@ -616,7 +616,7 @@ $$
 
 対角要素：自由電子のエネルギー；非対角要素：結合。
 
-> **【**Bloch 波動関数**（Bloch wave function）】**
+> <strong>【</strong>Bloch 波動関数<strong>（Bloch wave function）】</strong>
 > 
 > $$\psi_k^m(x)=\frac{1}{\sqrt L}\sum_nu_n^m(k)\,e^{i(k+n2k_0)x}\qquad\text{（新しい固有状態）}.$$
 >

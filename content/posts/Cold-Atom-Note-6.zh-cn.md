@@ -125,7 +125,7 @@ $$
 
 已知 $H$ 性质 $\to$ 基本已知 $H'$ 性质：用一个系统 $H$ 信息 $\xrightarrow{\text{infer}}$ 另一系统 $H'$ 信息。
 
-****粒子–空穴变换**（particle-hole symmetry, PHS）.** 仅对 spin $\downarrow$ 对换：
+<strong></strong>粒子–空穴变换<strong>（particle-hole symmetry, PHS）.</strong> 仅对 spin $\downarrow$ 对换：
 
 $$
 \begin{cases}\hat c_{i\uparrow}\to\hat c_{i\uparrow}\\ \hat c_{i\uparrow}^\dagger\to\hat c_{i\uparrow}^\dagger\end{cases}\qquad \begin{cases}\hat c_{i\downarrow}\to\hat c_{i\downarrow}^\dagger\\ \hat c_{i\downarrow}^\dagger\to\hat c_{i\downarrow}\end{cases}
@@ -153,7 +153,7 @@ $$
 
 相当于 $J$ 反号。
 
-****二分格子**（bipartite lattice）.**
+<strong></strong>二分格子<strong>（bipartite lattice）.</strong>
 
 ![图 2](/posts/cold-atom-note-6/fig_2.png)
 
@@ -399,7 +399,7 @@ $$
 
 $T$ 与 $|\alpha\rangle$ 的关系：$E_\alpha=\langle\rho_{\text{eq}}(T)\hat H\rangle$。对任一个 entire system 多体纯态 $|\alpha\rangle$，$B$ 可视为 heat bath，looks like thermal。
 
-****纠缠熵**（entanglement entropy）.** 上述 stronger version of ETH $\Rightarrow$ volume law of the entanglement entropy。 Thermal entropy：广延量 $\Rightarrow$ proportional to volume（由 $\rho_A^{\text{eq}}$ 求出：$\rho_A^{\text{eq}}=\operatorname{Tr}_B\rho_{\text{eq}}(T)$，$\rho_{\text{eq}}(T)=\frac1Ze^{-\hat H/k_BT}$）。 由于（strong ETH $\Leftrightarrow\rho_A^{\text{eq}}=\rho_A^\alpha$），then entanglement entropy of $|\alpha\rangle\propto$ volume。ETH 的推论：一个多体纯态的纠缠熵 $\propto V$。 ETH 已在许多 model 数值计算中得到一定验证。
+<strong></strong>纠缠熵<strong>（entanglement entropy）.</strong> 上述 stronger version of ETH $\Rightarrow$ volume law of the entanglement entropy。 Thermal entropy：广延量 $\Rightarrow$ proportional to volume（由 $\rho_A^{\text{eq}}$ 求出：$\rho_A^{\text{eq}}=\operatorname{Tr}_B\rho_{\text{eq}}(T)$，$\rho_{\text{eq}}(T)=\frac1Ze^{-\hat H/k_BT}$）。 由于（strong ETH $\Leftrightarrow\rho_A^{\text{eq}}=\rho_A^\alpha$），then entanglement entropy of $|\alpha\rangle\propto$ volume。ETH 的推论：一个多体纯态的纠缠熵 $\propto V$。 ETH 已在许多 model 数值计算中得到一定验证。
 
 ## 4.1　ETH violation cases
 

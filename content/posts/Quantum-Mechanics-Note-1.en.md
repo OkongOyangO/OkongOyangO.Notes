@@ -2561,6 +2561,8 @@ $$
 
 while the left-hand side $=(\psi_m,\hat A\psi_n)=A_n(\psi_m,\psi_n)$. Therefore $(A_m-A_n)(\psi_m,\psi_n)=0$, and since $A_m\ne A_n$, $(\psi_m,\psi_n)=0$. $\square$
 
+**Example: the $z$ component of angular momentum**
+
 $\hat l_z=-i\hbar\,\partial/\partial\varphi$, eigenvalue equation
 
 $$
@@ -2589,6 +2591,8 @@ $$
 
 Orthonormality $(\psi_m,\psi_n)=\delta_{mn}$ is easy to verify.
 
+**Example: planar rotor: energy eigenvalues and eigenstates**
+
 Consider a planar rotor rotating about the $z$ axis; its Hamiltonian is
 
 $$
@@ -2615,6 +2619,8 @@ The solutions of $\hat H\psi=E\psi$ can also be taken as $\sin m\varphi$, $\cos 
 
 But $\sin m\varphi$, $\cos m\varphi$ are not eigenstates of $\hat l_z$! $\Rightarrow$ We can use **other observables** to **classify** the energy eigenstates!
 
+**Example: momentum $\hat p_x=-i\hbar\,\partial/\partial x$**
+
 Eigenvalue equation $\hat p_x\psi=p_x'\psi$:
 
 $$
@@ -2632,6 +2638,8 @@ $\psi=C\,e^{ip_x'x/\hbar}$ is a plane wave and cannot be normalized. But by conv
 $$
 \psi_{p_x'}(x)=\frac{1}{\sqrt{2\pi\hbar}}e^{ip_x'x/\hbar},\qquad\text{s.t.}\quad \int_{-\infty}^{+\infty}\psi_{p_x'}^*\,\psi_{p_x''}\,dx=\delta(p_x'-p_x'') .
 $$
+
+**Example: 1D free particle: energy eigenstates**
 
 $$
 \hat H\psi=E\psi\ \Rightarrow\ -\frac{\hbar^2}{2m}\frac{\partial^2}{\partial x^2}\psi=E\psi\ \Rightarrow\ \psi_E(x)\sim e^{\pm ikx},\qquad k=\sqrt{2mE}/\hbar,
@@ -2745,6 +2753,8 @@ Hence if $A$, $B$ do not commute, then $\Delta A$, $\Delta B$ cannot both vanish
 
 If $[\hat A,\hat B]=0$, then $\exists\,\psi$ s.t. $\Delta A=0$ & $\Delta B=0$ hold simultaneously, i.e. their **simultaneous eigenstates** can be found.
 
+**Example: common eigenstates of the momentum $\hat{\vec p}(\hat p_x,\hat p_y,\hat p_z)$**
+
 $[\hat p_\alpha,\hat p_\beta]=0$, so $(\hat p_x,\hat p_y,\hat p_z)$ can have simultaneous eigenstates, namely plane waves
 
 $$
@@ -2752,6 +2762,8 @@ $$
 $$
 
 corresponding to the eigenvalue $\vec p(p_x,p_y,p_z)$.
+
+**Example: common eigenstates of $\vec r(x,y,z)$**
 
 Since $[x_\alpha,x_\beta]=0$,
 

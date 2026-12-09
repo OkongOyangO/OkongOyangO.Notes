@@ -1777,11 +1777,11 @@ $$
 
 Note:
 
-1.  $\Delta\rho$ is always positive; only for $\mu_1=\mu_2$ do we have $\Delta\rho=0$;
+1.  $\Delta\rho$ is always **positive**; only for $\mu_1=\mu_2$ do we have $\Delta\rho=0$;
 
-2.  Low field: $\dfrac{\Delta\rho}{\rho_0}\approx\dfrac{\sigma_1\sigma_2(\mu_1-\mu_2)^2}{(\sigma_1+\sigma_2)^2}B^2$;
+2.  Low field: $\dfrac{\Delta\rho}{\rho_0}\approx\dfrac{\sigma_1\sigma_2(\mu_1-\mu_2)^2}{(\sigma_1+\sigma_2)^2}B^2$**$\propto B^2$**;
 
-3.  High field: $\dfrac{\Delta\rho}{\rho_0}\approx\dfrac{\sigma_1\sigma_2(\mu_1-\mu_2)^2}{(\mu_1\sigma_1+\mu_2\sigma_2)^2}\ \to$ .
+3.  High field: $\dfrac{\Delta\rho}{\rho_0}\approx\dfrac{\sigma_1\sigma_2(\mu_1-\mu_2)^2}{(\mu_1\sigma_1+\mu_2\sigma_2)^2}\ \to$ **saturation**.
 
 ![Figure 35](/posts/solid-state-physics-note-3/fig_35.png)
 
@@ -1863,7 +1863,7 @@ $$
 
 - Second term: $U$ is present only when two electrons occupy the same orbital with opposite spins, so $E\uparrow$.
 
-The interplay of the two decides whether the electrons are localized or itinerant.
+The interplay of the two decides whether the electrons are **localized** or **itinerant**.
 
 ![Figure 37](/posts/solid-state-physics-note-3/fig_37.png)
 
@@ -1925,7 +1925,7 @@ $$
 H=\sum_i\varepsilon_i|i\rangle\langle i|+\sum_{i\neq j}t_{ij}\,|i\rangle\langle j|,\qquad t_{ij}\ \text{: }i,j\ \text{site overlap integral}.
 $$
 
-Assume the distances between neighboring sites are roughly equal $\to$ let $t_{ij}=\begin{cases}t,&\langle i,j\rangle\ \text{nearest neighbors}\\0\end{cases}$, which gives the system's (hopping structure). Assume the electron energies $\varepsilon_i$ are randomly distributed with equal probability within $\pm\dfrac\Delta2$; this destroys the <u>translational symmetry</u> & <u>long-range order</u>.
+Assume the distances between neighboring sites are roughly equal $\to$ let $t_{ij}=\begin{cases}t,&\langle i,j\rangle\ \text{nearest neighbors}\\0\end{cases}$, which gives the system's **short-range order**. Assume the electron energies $\varepsilon_i$ are randomly distributed with equal probability within $\pm\dfrac\Delta2$; this destroys the <u>translational symmetry</u> & <u>long-range order</u>.
 
 TB wave function $|\psi\rangle=\sum_ia_i|i\rangle$, where $|i\rangle$ is the atomic wave function on site $i$. From $H|\psi\rangle=E|\psi\rangle$ we get the equation for $a_i$:
 
@@ -2074,7 +2074,7 @@ Even if an electron is far from the surface, if its trajectory passes through th
 
 *Labels: 表面电阻 = surface resistance.*
 
-§4.10 also mentioned (phases cancel, only near extrema do they add up) $\to$ the observed resonances come almost entirely from extremal contributions.
+§4.10 also mentioned that **only extremal orbits are stable** (phases cancel, only near extrema do they add up) $\to$ the observed resonances come almost entirely from extremal contributions.
 
 E.g. Cu: for $[100]$ there is only 1 resonance, because there is only one extremal orbit; for $[111]$ there are 2 extremal orbits; for $[110]$ there is the "dog's bone" orbit. Varying the direction of $\mathbf B$ roughly yields information about the Fermi surface.
 
@@ -2181,9 +2181,9 @@ Strictly periodic potential $\to$ $\dot{\mathbf k}=-e\mathbf E/\hbar$ $\to$ only
 
 The conduction process:
 
-- $\to$ a purely dynamical process, <u>no irreversible element</u>: if the field is removed, the distribution function does not relax to equilibrium by itself;
+- **Acceleration by the external field** $\to$ a purely dynamical process, <u>no irreversible element</u>: if the field is removed, the distribution function does not relax to equilibrium by itself;
 
-- $\to$ irreversible: energy dissipation, the system relaxes toward equilibrium.
+- **Random scattering** $\to$ irreversible: energy dissipation, the system relaxes toward equilibrium.
 
 In summary, drift $+$ collisions $\to$ drive the system to a steady state $\to$ a non-equilibrium steady-state distribution function.
 
@@ -2211,7 +2211,7 @@ which describes the purely dynamical behavior between two collisions, with no ir
 
 ② **Collisions.** Collisions correspond to irreversible processes that force the system toward equilibrium. Phonon or impurity scattering $\to$ can make a particle jump from state $\mathbf k$ to state $\mathbf k'$. Let $\theta(\mathbf k,\mathbf k')$, $\theta(\mathbf k',\mathbf k)$ be the scattering probabilities per unit time for $\mathbf k\to\mathbf k'$, $\mathbf k'\to\mathbf k$, and assume the spin is unchanged.
 
-1.  Per unit time, scattering out of $\mathbf k$ into all $\mathbf k'$ states with the same spin:
+1.  Per unit time, scattering out of $\mathbf k$ into all $\mathbf k'$ states with the same spin, the **net probability loss**:
 
 $$
 a=\frac{1}{(2\pi)^3}\int\underbrace{f(\mathbf k,\mathbf r,t)}_{\text{electron in state }\mathbf k\text{}}\big[1-\underbrace{f(\mathbf k',\mathbf r,t)}_{\text{electron in state }\mathbf k'\text{}}\big]\theta(\mathbf k,\mathbf k')\,d\mathbf k' ,
@@ -2317,7 +2317,7 @@ $$
 \theta(\mathbf k',\mathbf k)f_0(\mathbf k')[1-f_0(\mathbf k)]=\theta(\mathbf k,\mathbf k')f_0(\mathbf k)[1-f_0(\mathbf k')], \qquad\text{hence}\quad \theta(\mathbf k',\mathbf k)\,e^{\frac{E(\mathbf k)-E(\mathbf k')}{k_BT}}=\theta(\mathbf k,\mathbf k').
 $$
 
-For elastic scattering $E(\mathbf k)=E(\mathbf k')$, we have $\theta(\mathbf k',\mathbf k)=\theta(\mathbf k,\mathbf k')$: in QM this shows up as the <u>squared transition matrix elements being equal</u>.
+For elastic scattering $E(\mathbf k)=E(\mathbf k')$, we have $\theta(\mathbf k',\mathbf k)=\theta(\mathbf k,\mathbf k')$: **the ensemble detailed-balance principle for elastic scattering**, which in QM shows up as the <u>squared transition matrix elements being equal</u>.
 
 Further assume the lattice is isotropic; then $\theta(\mathbf k',\mathbf k)$ does not depend on the directions of $\mathbf k'$, $\mathbf k$, only on the angle between $\mathbf k'$ and $\mathbf k$, $\eta$, so $\theta(\mathbf k',\mathbf k)=\theta(k,k',\eta)\,\delta_{k,k'}$,
 
@@ -2383,7 +2383,7 @@ $$
 
 but $\tau(k_F)$ is a phenomenological parameter.
 
-5.6 $\to$ $\dfrac{1}{\tau(\mathbf k)}=\dfrac{2\pi}{(2\pi)^3}\int\theta(k,k,\eta)(1-\cos\eta)k_F^2\sin\eta\,d\eta$: explains $\tau(\mathbf k)$ further from the microscopic mechanism, using the isotropy assumption $\theta(\mathbf k',\mathbf k)=\theta(k',k,\eta)$ to make the integral easier to compute: ?
+5.6 $\to$ $\dfrac{1}{\tau(\mathbf k)}=\dfrac{2\pi}{(2\pi)^3}\int\theta(k,k,\eta)(1-\cos\eta)k_F^2\sin\eta\,d\eta$: explains $\tau(\mathbf k)$ further from the microscopic mechanism, using the isotropy assumption $\theta(\mathbf k',\mathbf k)=\theta(k',k,\eta)$ to make the integral easier to compute, **but $\theta$ still remains**: **how do we further solve for $\theta(\mathbf k',\mathbf k)$**?
 
 Origins of resistance $\left\{\begin{aligned}&\text{phonon scattering}\ \to\ \text{temperature dependent}\\&\text{impurity scattering}\ \to\ \text{temperature-independent residual resistance}\end{aligned}\right.$ (extrapolating the room-temperature resistivity of Cu)
 
@@ -2475,7 +2475,7 @@ The following discussion is restricted to isotropic, approximately elastic scatt
 
 Simple lattice $\to$ 1 atom per unit cell; in 3D $\Rightarrow$ $3N$ acoustic phonons (2 transverse, 1 longitudinal). Since the vibrational modes are orthogonal, the effect of each mode can be computed separately.
 
-The amplitude $|A_q|^2$ depends on temperature, and can be estimated from the average energy of a normal mode:
+**For any single vibrational mode**: the amplitude $|A_q|^2$ depends on temperature, and can be estimated from the average energy of a normal mode:
 
 $$
 T=\sum_l\frac12m\dot u_l^2=\sum_l\frac m2A_q^2\omega^2(q)\sin^2[\mathbf q\cdot\mathbf R_l-\omega(q)t],\qquad \langle T\rangle=\frac N4m|A_q|^2\omega^2(q)=\frac12\langle n(q)\rangle\hbar\omega(q),
@@ -2493,7 +2493,7 @@ $$
 \theta(\mathbf k,\mathbf k',\mathbf q)=\frac{\pi^2}{Nm\bar c^2}\Big|\hat{\mathbf e}\cdot\frac{\mathbf I_{\mathbf k\mathbf k'}}{|\mathbf q|}\Big|^2\langle n(q)\rangle\,\omega(q)\,\delta_{\mathbf k_F'-\mathbf k_F,\pm\mathbf q}\,\delta[E(\mathbf k')-E(\mathbf k)] .
 $$
 
-(2 transverse and 1 longitudinal; integrate over $\mathbf q$ space, with all phonon modes uniformly distributed):
+**Now take all lattice-wave vibrational modes into account** (2 transverse and 1 longitudinal; integrate over $\mathbf q$ space, with all phonon modes uniformly distributed):
 
 $$
 \theta(\mathbf k,\mathbf k')=\frac{3}{(2\pi)^3}\frac{\pi^2}{Nm\bar c^2}\int\Big|\hat{\mathbf e}\cdot\frac{\mathbf I_{\mathbf k\mathbf k'}}{|\mathbf q|}\Big|^2\langle n(q)\rangle\,\omega(q)\,\delta_{\mathbf k_F'-\mathbf k_F,\pm\mathbf q}\,\delta[E(\mathbf k')-E(\mathbf k)]\,d^3q .
@@ -2505,7 +2505,7 @@ $$
 \begin{aligned} \frac{1}{\tau(\mathbf k)}&=\frac{1}{(2\pi)^2}\frac{3}{(2\pi)^3}\frac{\pi^2}{Nm\bar c^2}\int d\mathbf k'\int d\mathbf q\,\Big|\hat{\mathbf e}\cdot\frac{\mathbf I_{\mathbf k\mathbf k'}}{|\mathbf q|}\Big|^2\langle n(q)\rangle\,\omega(q)(1-\cos\eta)\,\delta_{\mathbf k_F'-\mathbf k_F,\pm\mathbf q}\,\delta[E(\mathbf k')-E(\mathbf k)]\\ &\overset{\text{turning the $k'$ integral into an $E'$ integral}}{=}\frac{1}{(2\pi)^2}\frac{3}{(2\pi)^3}\frac{\pi^2}{Nm\bar c^2} \iiint\Big|\hat{\mathbf e}\cdot\frac{\mathbf I_{\mathbf k\mathbf k'}}{|\mathbf q|}\Big|^2\langle n(q)\rangle\,\omega(q)(1-\cos\eta)\,\delta_{\mathbf k_F'-\mathbf k_F,\pm\mathbf q}\,\delta[E'-E]\\ &\hspace{14em}\times\underbrace{2\pi\sin\eta\,k'^2\Big(\frac{dE'}{dk'}\Big)^{-1}d\eta\,dE'}\,dq\\ &=\frac{3}{(2\pi)^4}\frac{\pi^2}{Nm\bar c^2}k_F^2\Big(\frac{dE'}{dk'}\Big)^{-1}_{k_F}\int\Big|\hat{\mathbf e}\cdot\frac{\mathbf I_{\mathbf k\mathbf k'}}{|\mathbf k_F'-\mathbf k_F|}\Big|^2\langle n(\mathbf k_F'-\mathbf k_F)\rangle\,\omega(\mathbf k_F'-\mathbf k_F)(1-\cos\eta)\sin\eta\,d\eta . \end{aligned}
 $$
 
-Now consider the high- and low-temperature limits: $\mathbf I_{\mathbf k\mathbf k'}\sim\nabla U$, $|\mathbf k_F'-\mathbf k_F|\approx\dfrac1a$ ($a$ is the unit-cell size), so $\dfrac{\mathbf I_{\mathbf k\mathbf k'}}{|\mathbf k_F'-\mathbf k_F|}\approx a\nabla U$, roughly of order eV and nearly independent of the scattering angle.
+Now consider the high- and low-temperature limits: $\mathbf I_{\mathbf k\mathbf k'}\sim\nabla U$, $|\mathbf k_F'-\mathbf k_F|\approx\dfrac1a$ ($a$ is the unit-cell size), so $\dfrac{\mathbf I_{\mathbf k\mathbf k'}}{|\mathbf k_F'-\mathbf k_F|}\approx a\nabla U$, roughly of order eV and **roughly taken to be** independent of the scattering angle.
 
 ① **High-temperature limit.** $\langle n(\mathbf k_F'-\mathbf k_F)\rangle=\dfrac{1}{e^{\hbar\omega(\mathbf k_F'-\mathbf k_F)/k_BT}-1}\approx\dfrac{k_BT}{\hbar\omega(\mathbf k_F'-\mathbf k_F)}$; substituting gives
 
@@ -2561,7 +2561,7 @@ The electron theory of metals is built on independent electrons, treating the e�
 
 ### 5.8.1　Plasmons
 
-The interaction between $e^-$–$e^-$ $\to$ Coulomb $\to$ (long-range) interaction, i.e. an electron does not interact only with its neighbors. On macroscopic scales, the long-range nature of the force shows up through the <u>electric field caused by deviations from charge neutrality</u> in the crystal (present throughout the whole crystal), so the long-range interaction $\to$ can be treated approximately with <u>macroscopic methods</u>.
+The interaction between $e^-$–$e^-$ $\to$ Coulomb $\to$ **long-range** interaction, i.e. an electron does not interact only with its neighbors. On macroscopic scales, the long-range nature of the force shows up through the <u>electric field caused by deviations from charge neutrality</u> **in local regions** of the crystal (present throughout the whole crystal), so the long-range interaction $\to$ can be treated approximately with <u>macroscopic methods</u>.
 
 Free-electron-gas model: the discrete positive ions $\to$ a uniform, immobile positive-charge background (charge neutrality keeps the electrons from flying apart explosively under Coulomb repulsion) $\to$ the jellium model of the free electron gas in metals: a <u>plasma</u>, in which at least one of the 2 kinds of charge can move. Positive charge density $=$ average electron charge density $\rho_0=-ne$; the electrons are mobile $\to$ their density is written $\rho(\mathbf r,t)$. The electric field $\mathbf E$ from local deviations from neutrality satisfies $\nabla\cdot\mathbf E=(\rho-\rho_0)/\varepsilon_0$.
 
@@ -2717,9 +2717,9 @@ Elemental semiconductors: diamond structure; compound semiconductors: ZnS struct
 
 $E_g=E_--E_+$: band gap $\sim1$ eV.
 
-Valence band full, conduction band empty: then it is an insulator $\big(\frac{dR}{dT}<0\big)$, i.e. a pure semiconductor.
+**$T=0$**: valence band full, conduction band empty: then it is an insulator $\big(\frac{dR}{dT}<0\big)$, i.e. a pure semiconductor.
 
-Thermal excitation, impurities, lattice defects, deviations from stoichiometry $\to$ excitation from the valence band to the conduction band $\to$ conduction.
+**$T$ finite**: thermal excitation, impurities, lattice defects, deviations from stoichiometry $\to$ excitation from the valence band to the conduction band $\to$ conduction.
 
 2 kinds of carriers: electrons and holes.
 
@@ -2739,7 +2739,7 @@ Intrinsic excitation: valence band $\to$ conduction band, carrier concentration 
 
 *Labels: 导带 = conduction band, 价带 = valence band, 激发更容易 = easier to excite.*
 
-Providing a localized level $E_D$ near the conduction-band edge (possibly from an extra electron): donor impurity; providing a localized level $E_A$ near the valence-band top (one electron short, i.e. an extra hole): acceptor impurity.
+Providing, near the conduction-band edge, a localized level $E_D$ **carrying an electron** (possibly an extra electron): donor impurity; providing, near the valence-band top, a localized level $E_A$ **carrying a hole** (one electron short, i.e. an extra hole): acceptor impurity.
 
 Donor ionization energy $E_i^D=E_--E_D$, acceptor ionization energy $E_i^A=E_A-E_+$, $\ll E_g$: easier to excite. With donor impurities $\to$ n-type semiconductor: conduction-electron concentration $n>$ valence-hole concentration $p$; with acceptor impurities $\to$ p-type semiconductor: $n< p$.
 
@@ -2801,7 +2801,7 @@ $$
 
 *Labels: 类氢原子能级 = hydrogen-like levels, 激子能量） = exciton energy).*
 
-$n=1$ gives the energy difference between the <u>conduction-band bottom</u> & the <u>exciton bound state</u>. Order-of-magnitude estimate: for Si, $a_{\text{Bohr}}\gg a_{\text{Lattice}}$, $\Delta E\sim$ meV: such an exciton can be pictured as an electron and hole moving over many lattice sites while bound to each other. Weakly bound, it easily absorbs photon energy and turns into a free electron & hole: the **Wannier–Mott exciton**.
+$n=1$ gives the **maximum energy difference** between the <u>conduction-band bottom</u> & the <u>exciton bound state</u>. Order-of-magnitude estimate: for Si, $a_{\text{Bohr}}\gg a_{\text{Lattice}}$, $\Delta E\sim$ meV: such an exciton can be pictured as an electron and hole moving over many lattice sites while bound to each other. Weakly bound, it easily absorbs photon energy and turns into a free electron & hole: the **Wannier–Mott exciton**.
 
 ![Figure 63](/posts/solid-state-physics-note-3/fig_63.png)
 
@@ -2831,7 +2831,7 @@ $$
 
 If this is solved completely, the extra terms in the general equation can be treated as a perturbation; <u>the solutions $u_0^n(\mathbf r)$ form a complete orthonormal set</u>. The perturbation $\propto k$, so this suits the spectrum at small $k$. In principle, as long as the problem at $\mathbf k_0$ is solved completely, $\mathbf k_0+\Delta\mathbf k$ can also be handled perturbatively.
 
-① **Effective mass near a non-degenerate extremum.** If $\mathbf k_0=0$ is an extremum (first-order energy term vanishes) and non-degenerate, then
+① **Effective mass near a non-degenerate extremum.** If $\mathbf k_0=0$ is an **extremum** (first-order energy term vanishes) and non-degenerate, then
 
 $$
 \begin{aligned} u_{\mathbf k}^n(\mathbf r)&=u_0^n(\mathbf r)+\frac\hbar m\sum_{n'\neq n}\frac{\langle u_0^n|\mathbf k\cdot\mathbf p|u_0^{n'}\rangle}{E_n(0)-E_{n'}(0)}u_0^{n'}(\mathbf r),\\ E_n(\mathbf k)&=E_n(0)+\frac{\hbar^2k^2}{2m}+\frac{\hbar^2}{m^2}\sum_{n'\neq n}\frac{\langle u_0^n|\mathbf k\cdot\mathbf p|u_0^{n'}\rangle\langle u_0^{n'}|\mathbf k\cdot\mathbf p|u_0^n\rangle}{E_n(0)-E_{n'}(0)}\\ &=E_n(0)+\frac{\hbar^2k^2}{2m}+\frac{\hbar^2}{m^2}\sum_{n'\neq n}\sum_{\alpha,\beta}\frac{\langle u_0^n|p_\alpha|u_0^{n'}\rangle\langle u_0^{n'}|p_\beta|u_0^n\rangle}{E_n(0)-E_{n'}(0)}k_\alpha k_\beta,\qquad \alpha,\beta=x,y,z. \end{aligned}
@@ -2855,7 +2855,7 @@ so $m_\alpha^{*-1}=\dfrac{1}{\hbar^2}\Big[\dfrac{\partial^2E_n(\mathbf k)}{\part
 > 
 > $$\frac{1}{m_\alpha^*}=\frac1m+\underbrace{\frac{2}{m^2}\sum_{n'\neq n}\frac{|\langle u_0^n|p_\alpha|u_0^{n'}\rangle|^2}{E_n(0)-E_{n'}(0)}}_{\mathbf k\cdot\mathbf p\ \text{coupling term}} .$$
 >
-> This shows that the $\mathbf k\cdot\mathbf p$ coupling between electron states of <u>different bands</u> changes the effective mass of electrons in a crystal: it is a result of the coupling!
+> This shows that the $\mathbf k\cdot\mathbf p$ coupling between electron states of <u>different bands</u> changes the effective mass of electrons in a crystal: it is a result of the coupling **between different bands**!
 >
 
 Coupling term $\dfrac{|\langle u_0^n|\mathbf k\cdot\mathbf p|u_0^{n'}\rangle|^2}{E_n(0)-E_{n'}(0)}$: the numerator is a matrix element (coupling only if it is nonzero), and the denominator is an energy difference (the larger $\Delta E$, the smaller the contribution $\to$ one can keep just a few nearby bands).

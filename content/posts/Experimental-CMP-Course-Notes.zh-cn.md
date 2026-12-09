@@ -363,7 +363,7 @@ Charge-transfer： $\boxed{d\text{-}p\ \text{close}\to\text{hybridized}}$weak on
 O–Ni–O 键角趋近 $\pi$，overlap $\nearrow$，$W\nearrow$；  
 $E_g\searrow$，$T_c\searrow$。
 
-**Sharp transition：**不是由于 $E_g$ 变小（$E_g>0$）使热激发变强导致的，而是 $T$ 变大使 O–Ni–O 更直，overlap 更大，$E_g<0$ 导致进入金属态。
+<strong>Sharp transition：</strong>不是由于 $E_g$ 变小（$E_g>0$）使热激发变强导致的，而是 $T$ 变大使 O–Ni–O 更直，overlap 更大，$E_g<0$ 导致进入金属态。
 
 ## 3.4　Filling controlled Mott MIT
 
@@ -525,7 +525,7 @@ $$
 
 **电-声耦合的新准粒子的色散关系。**
 
-**CDW：**1⃝ 1D；2⃝ metal before transition；3⃝ strong el-ph coupling，soft lattice。
+<strong>CDW：</strong>1⃝ 1D；2⃝ metal before transition；3⃝ strong el-ph coupling，soft lattice。
 
 ------------------------------------------------------------------------
 

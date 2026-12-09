@@ -149,7 +149,7 @@ $$
 > $$E_{\vec q}=E_0+\frac{\bar f(\vec q)}{\bar S(\vec q)} .$$
 >
 
-**GMP enters!**因为 $\mathcal P_{LLL}|\psi_0\rangle=|\psi_0\rangle$，$\mathcal P_{LLL}^2=\mathcal P_{LLL}$，$\bar f$ 中的 $\hat H$ 可换成投影后的 $\bar{\hat H}$：
+<strong>GMP enters!</strong>因为 $\mathcal P_{LLL}|\psi_0\rangle=|\psi_0\rangle$，$\mathcal P_{LLL}^2=\mathcal P_{LLL}$，$\bar f$ 中的 $\hat H$ 可换成投影后的 $\bar{\hat H}$：
 
 $$
 \bar f(q)\equiv\frac1{2N}\Big\langle\psi_0\Big|\Big[\bar{\hat n}_{\vec q}^\dagger,\big[\bar{\hat H},\bar{\hat n}_{\vec q}\big]\Big]\Big|\psi_0\Big\rangle ,
@@ -161,7 +161,7 @@ $$
 H=\frac1{2\mathcal A}\sum_{\vec q}v_q\big(\hat n_{\vec q}^\dagger\hat n_{\vec q}-N\big) \ \Longrightarrow\ \bar H=\frac1{2\mathcal A}\sum_{\vec q}v_q\Big(\overline{\hat n_{\vec q}^\dagger\hat n_{\vec q}}-N\Big) =\frac1{2\mathcal A}\sum_{\vec q}v_q\Big(\bar{\hat n}_{\vec q}^\dagger\bar{\hat n}_{\vec q}-Ne^{-q^2\ell^2/2}\Big).
 $$
 
-**投影结构因子.**普通结构因子
+<strong>投影结构因子.</strong>普通结构因子
 
 $$
 S(q)\equiv\frac1N\big\langle\psi_0\big|\hat n_{\vec q}^\dagger\hat n_{\vec q}\big|\psi_0\big\rangle =\frac1N\big\langle\psi_0\big|\mathcal P_{LLL}\hat n_{\vec q}^\dagger\hat n_{\vec q}\mathcal P_{LLL}\big|\psi_0\big\rangle =\frac1N\Big\langle\psi_0\Big|\overline{\hat n_{\vec q}^\dagger\hat n_{\vec q}}\Big|\psi_0\Big\rangle .
@@ -341,7 +341,7 @@ $$
 u_k(r)=e^{-ik\cdot r}\psi_k(r),\qquad u_k(r)=u_k(r+R).
 $$
 
-**Magnetic Bloch Thm.**有磁场时 $[H,\mathcal T(R)]\neq0$，改用**磁平移算符**（magnetic translation）
+<strong>Magnetic Bloch Thm.</strong>有磁场时 $[H,\mathcal T(R)]\neq0$，改用**磁平移算符**（magnetic translation）
 
 $$
 \mathcal M(\mathbf R)\equiv e^{-i\xi_{\mathbf R}(\mathbf r)}\mathcal T(\mathbf R),\qquad \nabla\xi_{\mathbf R}(\mathbf r)=\mathbf A(\mathbf r+\mathbf R)-\mathbf A(\mathbf r),
@@ -357,7 +357,7 @@ $$
 u_k(r)=e^{-ik\cdot r}\psi_k(r),\qquad u_{m,\mathbf k}(\mathbf r+\mathbf R)=e^{i\xi_{\mathbf R}(\mathbf r)}u_{m,\mathbf k}(\mathbf r).
 $$
 
-**平移算符的对易性.**无磁场时 $[\mathcal T(R_1),\mathcal T(R_2)]=0$：
+<strong>平移算符的对易性.</strong>无磁场时 $[\mathcal T(R_1),\mathcal T(R_2)]=0$：
 
 $$
 \mathcal T(R_1)\mathcal T(R_2)\psi_k(r)=\mathcal T(R_1)e^{ik\cdot R_2}\psi_k(r)=e^{ik\cdot(R_1+R_2)}\psi_k(r)=\mathcal T(R_2)\mathcal T(R_1)\psi_k(r).
@@ -381,7 +381,7 @@ $$
 u_{m,\mathbf k}(\mathbf r+\mathbf R)=e^{i\xi_{\mathbf R}(\mathbf r)}u_{m,\mathbf k}(\mathbf r) \quad\text{（Twisted BC）}.
 $$
 
-**Landau Level $\to$ Band.**Landau 规范下
+<strong>Landau Level $\to$ Band.</strong>Landau 规范下
 
 $$
 \mathbf A(\mathbf r)=(0,\,Bx),\qquad \xi_{\mathbf a_x}(\mathbf r)=Ba_xy,\qquad \xi_{\mathbf a_y}(\mathbf r)=0,
@@ -540,7 +540,7 @@ $$
 
 **涡旋性**（vortexability）与迹条件、$k$-全纯性三者相互等价。
 
-**Isotropic case：Trace condition $\Longleftrightarrow$ Vortexability.**定义
+<strong>Isotropic case：Trace condition $\Longleftrightarrow$ Vortexability.</strong>定义
 
 $$
 {}|u_{\mathbf ka}\rangle:=e^{-i\mathbf k\cdot\mathbf r}|\psi_{\mathbf ka}\rangle,\qquad \mathcal Q:=1-\mathcal P=1-\sum_{\mathbf ka}|\psi_{\mathbf ka}\rangle\langle\psi_{\mathbf ka}| .

@@ -195,7 +195,7 @@ $$
 
 2.  **Phase.** 熱力学極限 $N\to\infty$、$V\to\infty$（$n$ 固定）で議論する。このときにのみ singularity（特異性）が現れる。何らかの「universal quantity（普遍量）」によって定義される。e.g. order parameter、e.g. topological invariant。
 
-3.  ****量子臨界点**（quantum critical point, QCP）.**
+3.  <strong></strong>量子臨界点<strong>（quantum critical point, QCP）.</strong>
 
 **Q：熱力学第三法則によれば $T=0$ K には到達できないのに、なぜ $T=0$ K で定義するのか？** A：$T=0$ K でのみ QCP が存在するからである。
 
@@ -220,7 +220,7 @@ QCP に近づくと、energy scale $\to0$、length scale $\to\infty$ となる�
 
 $z=2$ のとき $\Delta\sim1/\xi^2$：非相対論的；$z=1$：相対論的な場合。
 
-**Q：なぜ critical exponent は細部によらず、**普遍性**（universality）をもつのか？** $g\to g_c$ のとき $\xi\to\infty$ となり、このとき特性長は観測できる「最小」の範囲を表すので、微視的な細部（e.g. lattice の形）はもはや重要でなくなる。
+<strong>Q：なぜ critical exponent は細部によらず、</strong>普遍性<strong>（universality）をもつのか？</strong> $g\to g_c$ のとき $\xi\to\infty$ となり、このとき特性長は観測できる「最小」の範囲を表すので、微視的な細部（e.g. lattice の形）はもはや重要でなくなる。
 
 QCP の存在が特性長の発散を enforce する。有限温度では、低エネルギー物理の普遍性がありうるし、その feature はごく少数の parameter で capture される。
 

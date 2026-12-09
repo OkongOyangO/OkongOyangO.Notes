@@ -363,7 +363,7 @@ $$
 (\omega\wedge\xi)(\mathbf v_1,\dots,\mathbf v_{p+q})\equiv\frac{1}{p!\,q!}\sum_S\operatorname{sgn}(S)\, \omega(\mathbf v_{S(1)},\dots,\mathbf v_{S(p)})\,\xi(\mathbf v_{S(p+1)},\dots,\mathbf v_{S(p+q)}).
 $$
 
-- **Volume Element:**top-dimensional form $\omega\in\Lambda^n(T)$.
+- <strong>Volume Element:</strong>top-dimensional form $\omega\in\Lambda^n(T)$.
 
 ![图 14](/posts/altland-cmft-ch9-topology/fig_14.png)
 

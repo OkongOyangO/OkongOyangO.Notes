@@ -242,7 +242,7 @@ $$
 
 $\epsilon^\nu$ は任意に取れる $\Rightarrow$
 
-> **【**エネルギー運動量テンソル**（energy-momentum tensor）】**
+> <strong>【</strong>エネルギー運動量テンソル<strong>（energy-momentum tensor）】</strong>
 > 
 > $$\begin{gathered} (j^\mu)_\nu=\frac{\partial\mathcal L}{\partial(\partial_\mu\phi_a)}(\partial_\nu\phi_a)-\delta^\mu{}_\nu\mathcal L\equiv T^\mu{}_\nu,\qquad \\ E=\int d^3x\,T^{00}\ \ \text{（全エネルギー）},\quad P^i=\int d^3x\,T^{0i}\ \ \text{（全運動量）}. \end{gathered}$$
 >
@@ -340,7 +340,7 @@ $\delta\psi=\alpha\psi$ で、$\alpha$ は $x$ によらない定数である。
 
 ## 3　自由場の量子化
 
-****正準量子化**（canonical quantization）**：
+<strong></strong>正準量子化<strong>（canonical quantization）</strong>：
 
 $$
 [q_a,q_b]=[p^a,p^b]=0,\qquad [q_a,p^b]=i\delta_a^b
@@ -408,7 +408,7 @@ $$
 
 エネルギー密度：$\displaystyle\mathcal E_0=\frac{E_0}{V}=\int\frac{d^3p}{(2\pi)^3}\frac12\omega_{\vec p}$。 これはまだ発散しているので、高エネルギーカットオフを導入すべきである。場の理論は短距離の情報を無視しているからである。
 
-****正規順序**（normal ordering）**：$:\phi_1(\vec x_1)\cdots\phi_n(\vec x_n):$ は消滅演算子を右へ、生成演算子を左へ移す。
+<strong></strong>正規順序<strong>（normal ordering）</strong>：$:\phi_1(\vec x_1)\cdots\phi_n(\vec x_n):$ は消滅演算子を右へ、生成演算子を左へ移す。
 
 ## 3.2　Casimir 効果
 
@@ -613,7 +613,7 @@ $$
 
 （$x\to y$ の伝播があれば、同じ確率振幅をもつ $y\to x$ の伝播があって打ち消し合う）
 
-**因果律は交換子によって反映されるべきである！**複素場でも $[\psi(x),\psi^\dagger(y)]=0$ となる（ただし $(x-y)^2<0$）。
+<strong>因果律は交換子によって反映されるべきである！</strong>複素場でも $[\psi(x),\psi^\dagger(y)]=0$ となる（ただし $(x-y)^2<0$）。
 
 ## 光円錐から見る
 
@@ -876,7 +876,7 @@ $$
 S^{0i}=\frac i4[\gamma^0,\gamma^i]=-\frac i2\begin{pmatrix}\sigma^i&\\&-\sigma^i\end{pmatrix},\qquad S^{ij}=\frac12\epsilon^{ijk}\begin{pmatrix}\sigma^k&\\&\sigma^k\end{pmatrix}.
 $$
 
-> **【**Weyl スピノル**（Weyl spinor）】**
+> <strong>【</strong>Weyl スピノル<strong>（Weyl spinor）】</strong>
 > 
 > $$\psi=\begin{pmatrix}\psi_L\\ \psi_R\end{pmatrix}:\qquad \psi_L\xrightarrow{\text{L.T.}}\Big(1-i\vec\theta\cdot\frac{\vec\sigma}{2}-\vec\beta\cdot\frac{\vec\sigma}{2}\Big)\psi_L,\qquad \psi_R\xrightarrow{\text{L.T.}}\Big(1-i\vec\theta\cdot\frac{\vec\sigma}{2}+\vec\beta\cdot\frac{\vec\sigma}{2}\Big)\psi_R\quad\text{（2 次元表現）}$$
 >

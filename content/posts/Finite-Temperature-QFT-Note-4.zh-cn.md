@@ -458,7 +458,7 @@ $$
 
 ## $\ln\mathcal Z_0$ 中的 Matsubara sum
 
-先来求 $K$ 与 $-K$ 项的乘积**（整理成 $\pm\mu$ 的 (anti-)particle 形式）**：
+先来求 $K$ 与 $-K$ 项的乘积<strong>（整理成 $\pm\mu$ 的 (anti-)particle 形式）</strong>：
 
 $$
 \begin{aligned}
@@ -504,7 +504,7 @@ $$
 \sum_{n=-\infty}^{+\infty}\frac{1}{(2n+1)^2\pi^2+x^2}.
 $$
 
-**Method 1：直接写出求和 $\sum$ 解析表达式。**由
+<strong>Method 1：直接写出求和 $\sum$ 解析表达式。</strong>由
 
 $$
 \sum_{n=1}^{\infty}\frac{1}{(2n-1)^2+x^2}=\frac{\pi}{4x}\tanh\frac{\pi x}{2}

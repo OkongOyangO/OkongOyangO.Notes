@@ -717,7 +717,7 @@ $$
 
 Physically, if the disconnected diagrams did not vanish, the free energy would not be proportional to $L^d$（volume）but some higher power （unphysical，$F$ 是广延量）。
 
-**Correlation functions：**we can also develop a perturbation theory（P.T.）：
+<strong>Correlation functions：</strong>we can also develop a perturbation theory（P.T.）：
 
 $$
 \langle\mathcal O\rangle=\frac1{\mathcal Z}\int D[\phi]\,\mathcal O\,e^{-S_0}e^{-S_I}=\frac{\mathcal Z_0}{\mathcal Z}\langle\mathcal Oe^{-S_I}\rangle_0=\frac{\langle\mathcal Oe^{-S_I}\rangle_0}{\langle e^{-S_I}\rangle_0},

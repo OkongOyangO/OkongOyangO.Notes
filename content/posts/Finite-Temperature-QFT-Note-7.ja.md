@@ -299,7 +299,7 @@ $$
 > $$\Delta^{-1}_{0,\mu\nu}(Q)=Q^2g_{\mu\nu}-\Big(1-\frac1\xi\Big)Q_\mu Q_\nu=Q^2\Big(P_{\mu\nu}+\frac1\xi E_{\mu\nu}\Big),\qquad E_{\mu\nu}=\frac{Q_\mu Q_\nu}{Q^2},\quad P_{\mu\nu}=g_{\mu\nu}-E_{\mu\nu}.$$
 >
 
-$E_{\mu\nu}$**（縦、Longitudinal）**、$P_{\mu\nu}$**（横、transverse）**は射影演算子（Projector）であることがわかる：
+$E_{\mu\nu}$**（縦、Longitudinal）**、$P_{\mu\nu}$<strong>（横、transverse）</strong>は射影演算子（Projector）であることがわかる：
 
 $$
 E^{\mu\nu}Q_\nu=Q^\mu,\qquad E^\mu{}_\mu=\frac{Q^\mu Q_\mu}{Q^2}=1\ \ \text{{（1 次元分）}}.
@@ -559,7 +559,7 @@ $$
 
 QED で $m_E$ を定義すると、$m_E\sim$ 熱力学的状態方程式（thermodynamic equation of states）が得られる。
 
-**光子自己エネルギーの厳密な表式（Exact Expression for photon self-energy）**は **Dyson–Schwinger 方程式**（Dyson–Schwinger Equation）を満たす：
+<strong>光子自己エネルギーの厳密な表式（Exact Expression for photon self-energy）</strong>は **Dyson–Schwinger 方程式**（Dyson–Schwinger Equation）を満たす：
 
 $$
 \Pi^{\mu\nu}(Q)=e^2\frac TV\sum_K\operatorname{Tr}_D\big[\gamma^\mu S(K)\Gamma^\nu(K,K-Q)S(K-Q)\big].
@@ -756,7 +756,7 @@ one-loop レベルで自己エネルギー $\Pi,\Sigma$ を求める必要があ
 
 ## Hard Thermal Loop
 
-QED、QCD の自己エネルギー $\Pi^{\mu\nu}$ と 2 点 GF $\Delta^{\mu\nu}$ の計算は**（one loop でさえかなり込み入っている）**が、高温/高密度の場合には近似ができる。
+QED、QCD の自己エネルギー $\Pi^{\mu\nu}$ と 2 点 GF $\Delta^{\mu\nu}$ の計算は<strong>（one loop でさえかなり込み入っている）</strong>が、高温/高密度の場合には近似ができる。
 
 手順：
 
@@ -813,7 +813,7 @@ $$
 \Pi^{\mu\nu}(Q)=e^2\frac TV\sum_K\operatorname{Tr}_D\big[\gamma^\mu S_0(K)\gamma^\nu S_0(K-Q)\big].
 $$
 
-**thermal part を考える。**高温条件 $T\gg M$ とする。
+<strong>thermal part を考える。</strong>高温条件 $T\gg M$ とする。
 
 $\bigstar$：$\sum_K$ の主要な項は Hard momentum $\sim O(T)$ である。
 **$n_F(k)\times d^3k\approx\frac1{e^{k/T}+1}\times k^2dk$ は $T$ 付近で極大をとるからである。**
@@ -857,7 +857,7 @@ $$
 \end{aligned}
 $$
 
-次に、添字ごとに (I) の Matsubara sum を求める**（$K$ はフェルミオンの運動量なので Fermionic）**：
+次に、添字ごとに (I) の Matsubara sum を求める<strong>（$K$ はフェルミオンの運動量なので Fermionic）</strong>：
 
 $$
 \begin{aligned}
@@ -963,7 +963,7 @@ $$
 \underbrace{-e^{-\eta_1k/T}-1}_{\text{(a)}}+\eta_1k\underbrace{\int_0^\beta d\tau_1\,e^{(-i\omega_n-\eta_1k)\tau_1}}_{\text{$\mathcal I_1$ と同様だが、$\eta_1$ が 1 つ余分}},
 $$
 
-**(a)：$\displaystyle\sum_{\eta_1}\eta_1\big(-e^{-\eta_1k/T}-1\big)\big[1-n_F(\eta_1k)\big]=\sum_{\eta_1}\eta_1=0$。**したがって
+<strong>(a)：$\displaystyle\sum_{\eta_1}\eta_1\big(-e^{-\eta_1k/T}-1\big)\big[1-n_F(\eta_1k)\big]=\sum_{\eta_1}\eta_1=0$。</strong>したがって
 
 $$
 \begin{aligned}
@@ -978,7 +978,7 @@ $$
 > $$\mathcal I_2\simeq-\frac1{4k}\frac{dn_F(k)}{dk}\Big(\frac{\hat k\cdot\vec q}{q_0+\hat k\cdot\vec q}+\frac{\hat k\cdot\vec q}{q_0-\hat k\cdot\vec q}\Big).$$
 >
 
-**まとめ：**Soft Momentum $Q\sim O(eT)$ の Self energy $\Pi_{\mu\nu}(Q)$ の表式に現れる Hard Momentum $K\sim O(T)$ についての和に注目し、そのオーダーの特徴を利用して $\Pi_{\mu\nu}$ を近似する。
+<strong>まとめ：</strong>Soft Momentum $Q\sim O(eT)$ の Self energy $\Pi_{\mu\nu}(Q)$ の表式に現れる Hard Momentum $K\sim O(T)$ についての和に注目し、そのオーダーの特徴を利用して $\Pi_{\mu\nu}$ を近似する。
 
 #### 次に自己エネルギー $\Pi_{\mu\nu}$ を求める
 
@@ -1224,9 +1224,9 @@ $$
 \underbrace{Df(\vec x,\vec k,t)}_{\text{{Diffusion}}}\equiv\frac{\partial f}{\partial t}+\vec v\cdot\frac{\partial f}{\partial\vec x}+\vec F\cdot\frac{\partial f}{\partial\vec k}=\underbrace{C[f]}_{\text{{Collision}}}.
 $$
 
-弱結合（weak coupling） $\Rightarrow$ 衝突は非常に弱い $\Rightarrow$
+弱結合（weak coupling） $\Rightarrow$ 衝突は非常に弱い $\Rightarrow$ **$Df(\vec x,\vec k,t)=0$**
 
-**この例では $T\gg e^2/\bar r$（$\bar r\sim1/T$ は平均粒子間距離）であり、**したがって運動エネルギー $\gg$ 相互作用エネルギーである。
+<strong>この例では $T\gg e^2/\bar r$（$\bar r\sim1/T$ は平均粒子間距離）であり、</strong>したがって運動エネルギー $\gg$ 相互作用エネルギーである。
 
 平衡に近い状態を仮定する
 
@@ -1330,7 +1330,7 @@ $$
 f^{(1)}(\vec x,\vec k,t)=-e\frac{df^{(0)}}{dk}\int_{-\infty}^tdt'\,\hat k\cdot\vec E\big(\vec x-\vec v(t-t'),t'\big)e^{\eta t'},
 $$
 
-$\eta=0^+$ $\Rightarrow$ 。
+$\eta=0^+$ $\Rightarrow$ **外場は断熱的にスイッチオンされる**。
 
 **次式より** $j^\mu_{\rm ind}(\vec x,t)=e\displaystyle\int\frac{d^3\vec k}{(2\pi)^3}v^\mu f^{(1)}(\vec x,\vec k,t)$、$\tau=t-t'$ とおくと：
 

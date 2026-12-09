@@ -260,7 +260,7 @@ $Jg_J\mu_B$：最大取向磁矩；$x$ 的分子 $Jg_J\mu_BB$：最大取向磁�
 
 3.  有外场 $\to$ 简并解除 $\to$ 统计平均。
 
-**晶场劈裂，轨道角动量猝灭：**Jahn–Teller 效应**（Jahn–Teller effect）.** 实验上 $P=2\sqrt{S(S+1)}$，轨道磁矩的贡献消失 $\to$ **轨道猝灭**（orbital quenching）现象。原因：忽略各向异性的晶场作用。
+<strong>晶场劈裂，轨道角动量猝灭：</strong>Jahn–Teller 效应<strong>（Jahn–Teller effect）.</strong> 实验上 $P=2\sqrt{S(S+1)}$，轨道磁矩的贡献消失 $\to$ **轨道猝灭**（orbital quenching）现象。原因：忽略各向异性的晶场作用。
 
 e.g. $p$ 轨道的 $m=\pm1,0$ 态，wave function
 

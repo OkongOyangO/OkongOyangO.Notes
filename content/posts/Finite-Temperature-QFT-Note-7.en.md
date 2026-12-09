@@ -1224,7 +1224,7 @@ $$
 \underbrace{Df(\vec x,\vec k,t)}_{\text{{Diffusion}}}\equiv\frac{\partial f}{\partial t}+\vec v\cdot\frac{\partial f}{\partial\vec x}+\vec F\cdot\frac{\partial f}{\partial\vec k}=\underbrace{C[f]}_{\text{{Collision}}}.
 $$
 
-weak coupling $\Rightarrow$ collisions are very weak $\Rightarrow$
+weak coupling $\Rightarrow$ collisions are very weak $\Rightarrow$ **$Df(\vec x,\vec k,t)=0$**
 
 **In this example $T\gg e^2/\bar r$, where $\bar r\sim1/T$ is the mean interparticle distance,** so kinetic energy $\gg$ interaction energy.
 
@@ -1330,7 +1330,7 @@ $$
 f^{(1)}(\vec x,\vec k,t)=-e\frac{df^{(0)}}{dk}\int_{-\infty}^tdt'\,\hat k\cdot\vec E\big(\vec x-\vec v(t-t'),t'\big)e^{\eta t'},
 $$
 
-$\eta=0^+$ $\Rightarrow$ .
+$\eta=0^+$ $\Rightarrow$ **the external field is adiabatically switched on**.
 
 **From** $j^\mu_{\rm ind}(\vec x,t)=e\displaystyle\int\frac{d^3\vec k}{(2\pi)^3}v^\mu f^{(1)}(\vec x,\vec k,t)$, with $\tau=t-t'$:
 

@@ -172,7 +172,7 @@ $$
 \end{aligned}
 $$
 
-**重要性：**RHS 为可观测量乘积的 expectation value，有限，从而 LHS 必须收敛！
+<strong>重要性：</strong>RHS 为可观测量乘积的 expectation value，有限，从而 LHS 必须收敛！
 
 $$
 \lim_{E\to\infty}G^\alpha_{AB}(E)\approx\frac\hbar E\langle [A,B]_{-\varepsilon}\rangle,

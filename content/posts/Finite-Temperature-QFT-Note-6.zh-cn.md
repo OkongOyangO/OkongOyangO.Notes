@@ -36,7 +36,7 @@ Z&=\mathcal N\int\mathcal D\phi\,e^{S[\phi]}=\mathcal N\int\mathcal D\phi\,e^{S_
 \end{aligned}
 $$
 
-**(1) $Z_I-1$ 为所有 **真空图**（vacuum diagram） 的和.**
+<strong>(1) $Z_I-1$ 为所有 </strong>真空图<strong>（vacuum diagram） 的和.</strong>
 
 $$
 \begin{gathered}
@@ -64,7 +64,7 @@ $$
 Z_0[J]=Z_0[0]\exp\Big\{\frac12\int_X\int_YJ(X)D(X-Y)J(Y)\Big\}.
 $$
 
-**(2) $\ln Z_I$ 为所有 **连通图**（connected diagram） 的和.**
+<strong>(2) $\ln Z_I$ 为所有 </strong>连通图<strong>（connected diagram） 的和.</strong>
 
 $$
 \langle A_1A_2\cdots A_n\rangle_c=\langle\tilde A_1\tilde A_2\cdots\tilde A_n\rangle,\qquad \tilde A=A-\langle A\rangle;
@@ -285,7 +285,7 @@ $$
 
 ![图 5](/posts/finite-temperature-qft-note-6/fig_5.png)
 
-**若 $\omega\in\mathbb R$ 有 $\Delta(\omega)\in\mathbb R$，**则（可在 $\omega\in\mathbb R$ 附近展开，则 $\Delta(\omega\pm i\eta)$ 应互为共轭）
+<strong>若 $\omega\in\mathbb R$ 有 $\Delta(\omega)\in\mathbb R$，</strong>则（可在 $\omega\in\mathbb R$ 附近展开，则 $\Delta(\omega\pm i\eta)$ 应互为共轭）
 
 $$
 \Delta(\omega+i\eta)-\Delta(\omega-i\eta)=\Delta(\omega+i\eta)-\Delta^*(\omega+i\eta)=2i\,\mathrm{Im}\,\Delta(\omega+i\eta).
@@ -364,7 +364,7 @@ $$
 \bar D_0(\tau,\vec k)=\int_{-\infty}^{+\infty}\frac{d\omega}{2\pi}\rho_0(\omega,\vec k)\,\underbrace{T\sum_n\frac{e^{i\omega_n\tau}}{\omega+i\omega_n}}_{\text{新的 Matsubara sum}}.
 $$
 
-**但有指数因子，应谨慎选取围道。**令 $f(k_0)=\dfrac{e^{-k_0\tau}}{\omega-k_0}$：
+<strong>但有指数因子，应谨慎选取围道。</strong>令 $f(k_0)=\dfrac{e^{-k_0\tau}}{\omega-k_0}$：
 
 $$
 \begin{aligned}
@@ -876,7 +876,7 @@ $$
 \mathcal T=\int\frac{d^3k}{(2\pi)^3}\frac1{2E_k}\big[\underline{1}+2n_B(E_k)\big].
 $$
 
-**之前的计算直接 drop vacuum term（上式中划线的 $1$）。**但
+<strong>之前的计算直接 drop vacuum term（上式中划线的 $1$）。</strong>但
 
 $$
 \begin{aligned}
@@ -1124,7 +1124,7 @@ $$
 f(T)=\underbrace{J(m,T)}_{\text{Free field 结果}}+3\lambda\underbrace{\big[I(m,T)\big]^2}_{O(\lambda)\text{ 项}}+O(\lambda^2),
 $$
 
-**$m$ 为质量，**是描述该物性质的（除 $T$ 以外唯一）参数。
+<strong>$m$ 为质量，</strong>是描述该物性质的（除 $T$ 以外唯一）参数。
 
 $$
 \begin{aligned}
@@ -1275,7 +1275,7 @@ $$
 f(T)=\phi^{(0)}(m_B^2,T)+\lambda_B\phi^{(1)}(m_B^2,T)+O(\lambda_B^2).
 $$
 
-**Summary：**经过一些 general discussion，提出 bare para.’s & RG para. 之间有一定（特别是 perturbative expansion）的关系。**$\to$ Q：具体关系？**
+<strong>Summary：</strong>经过一些 general discussion，提出 bare para.’s & RG para. 之间有一定（特别是 perturbative expansion）的关系。**$\to$ Q：具体关系？**
 
 ## 10.3　Renormalization scheme：pole mass scheme
 
@@ -1283,7 +1283,7 @@ $$
 
 > Def：full propagator $D(K)$ 在 $\vec k=0$ 的 pole $\Rightarrow m_{\rm phy}^2$。
 
-**定义 **自能**（self-energy） $\Pi(K)$**：$D^{-1}(K)=D_0^{-1}(K)+\Pi(K)$。full propagator 也可微扰展开求解：
+<strong>定义 </strong>自能<strong>（self-energy） $\Pi(K)$</strong>：$D^{-1}(K)=D_0^{-1}(K)+\Pi(K)$。full propagator 也可微扰展开求解：
 
 ![图 35](/posts/finite-temperature-qft-note-6/fig_35.png)
 
@@ -1329,7 +1329,7 @@ $$
 
 $\downarrow$ We may expect these divergence will cancel out in $f(T)$ after RG.
 
-**Summary：**利用 pole mass scheme 确定具体的 RG 关系：$m_B=m_B(m_R,\lambda_R)$。
+<strong>Summary：</strong>利用 pole mass scheme 确定具体的 RG 关系：$m_B=m_B(m_R,\lambda_R)$。
 
 ## 10.4　Review the form of $f(T)$
 

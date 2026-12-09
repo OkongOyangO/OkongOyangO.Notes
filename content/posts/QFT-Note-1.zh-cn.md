@@ -242,7 +242,7 @@ $$
 
 $\epsilon^\nu$ 可任取 $\Rightarrow$
 
-> **【**能动张量**（energy-momentum tensor）】**
+> <strong>【</strong>能动张量<strong>（energy-momentum tensor）】</strong>
 > 
 > $$\begin{gathered} (j^\mu)_\nu=\frac{\partial\mathcal L}{\partial(\partial_\mu\phi_a)}(\partial_\nu\phi_a)-\delta^\mu{}_\nu\mathcal L\equiv T^\mu{}_\nu,\qquad \\ E=\int d^3x\,T^{00}\ \ \text{（total energy）},\quad P^i=\int d^3x\,T^{0i}\ \ \text{（total momentum）}. \end{gathered}$$
 >
@@ -340,7 +340,7 @@ $\delta\psi=\alpha\psi$，$\alpha$ 为与 $x$ 无关的常数。可令 $\delta\p
 
 ## 3　Free Field Quantization
 
-****正则量子化**（canonical quantization）**：
+<strong></strong>正则量子化<strong>（canonical quantization）</strong>：
 
 $$
 [q_a,q_b]=[p^a,p^b]=0,\qquad [q_a,p^b]=i\delta_a^b
@@ -408,7 +408,7 @@ $$
 
 energy density：$\displaystyle\mathcal E_0=\frac{E_0}{V}=\int\frac{d^3p}{(2\pi)^3}\frac12\omega_{\vec p}$。 此时仍有发散，应引入 high-energy cut off，因为场论忽略了 short-distance info.
 
-****正规排序**（normal ordering）**：$:\phi_1(\vec x_1)\cdots\phi_n(\vec x_n):$ 将湮灭算符右移，产生算符左移。
+<strong></strong>正规排序<strong>（normal ordering）</strong>：$:\phi_1(\vec x_1)\cdots\phi_n(\vec x_n):$ 将湮灭算符右移，产生算符左移。
 
 ## 3.2　The Casimir Effect
 
@@ -613,7 +613,7 @@ $$
 
 （若 $x\to y$ 传播，则有相同概率幅的 $y\to x$ 传播以抵消）
 
-**causality 应由 commutator 来反映！**对于 complex field，有 $[\psi(x),\psi^\dagger(y)]=0$，$(x-y)^2<0$。
+<strong>causality 应由 commutator 来反映！</strong>对于 complex field，有 $[\psi(x),\psi^\dagger(y)]=0$，$(x-y)^2<0$。
 
 ## Lightcone View
 
@@ -806,7 +806,7 @@ $\gamma$ matrices are invariant under simultaneous rotation of their vector & sp
 > $$(i\gamma^\mu\partial_\mu-m)\psi(x)=0$$
 >
 
-**Lorentz Invariance：**用 $x$ 来表示，检验 eqn. 是否成立。
+<strong>Lorentz Invariance：</strong>用 $x$ 来表示，检验 eqn. 是否成立。
 
 $$
 (i\gamma^\mu\partial_\mu-m)\psi(x)\xrightarrow{\ \text{LT}\ }\big[i\gamma^\mu\partial_\mu'-m\big]\psi'(x')\equiv\Big[i\gamma^\mu\underbrace{(\Lambda^{-1})^\nu{}_\mu\partial_\nu}_{\partial'_\mu\text{：偏导变化}}-m\Big]\underbrace{\Lambda_{\frac12}}_{\text{spinor 变化}}\psi\underbrace{(\Lambda^{-1}x)}_{\text{active repre.}}
@@ -870,7 +870,7 @@ $$
 S^{0i}=\frac i4[\gamma^0,\gamma^i]=-\frac i2\begin{pmatrix}\sigma^i&\\&-\sigma^i\end{pmatrix},\qquad S^{ij}=\frac12\epsilon^{ijk}\begin{pmatrix}\sigma^k&\\&\sigma^k\end{pmatrix}.
 $$
 
-> **【**Weyl 旋量**（Weyl spinor）】**
+> <strong>【</strong>Weyl 旋量<strong>（Weyl spinor）】</strong>
 > 
 > $$\psi=\begin{pmatrix}\psi_L\\ \psi_R\end{pmatrix}:\qquad \psi_L\xrightarrow{\text{L.T.}}\Big(1-i\vec\theta\cdot\frac{\vec\sigma}{2}-\vec\beta\cdot\frac{\vec\sigma}{2}\Big)\psi_L,\qquad \psi_R\xrightarrow{\text{L.T.}}\Big(1-i\vec\theta\cdot\frac{\vec\sigma}{2}+\vec\beta\cdot\frac{\vec\sigma}{2}\Big)\psi_R\quad\text{（2-d repre.）}$$
 >

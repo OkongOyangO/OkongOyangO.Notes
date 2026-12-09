@@ -258,7 +258,7 @@ $\pi$ が実質的に定義されているのは次の範囲だけである
 
 ![図 2](/posts/finite-temperature-qft-note-2/fig_2.png)
 
-以上の離散的な議論によって、測度の問題を発散する $\mathcal R$（$\mathcal R\propto V^F$）に押し付けた。この $\mathcal R$ は熱力学とは無関係なので、以降は考えない**（数学的には厳密でない）**。
+以上の離散的な議論によって、測度の問題を発散する $\mathcal R$（$\mathcal R\propto V^F$）に押し付けた。この $\mathcal R$ は熱力学とは無関係なので、以降は考えない<strong>（数学的には厳密でない）</strong>。
 
 ## 相互作用のない中性スカラー場に戻る
 
@@ -697,7 +697,7 @@ $$
 
 したがって $\mathcal Z_0$ は0次近似にすぎず、どう計算してもかまわない；一方、関心のある高次の摂動は引き続き経路積分で求めるが、そこではもはや $\mathcal Z_0$ の計算に出くわすことはない。
 
-**$\blacktriangle$ **一見**無関係に見える $\pi$ 場の経路積分の部分.** $\pi(X)$ 場の経路積分は定数を与えるだけなので、$\mathcal Z_0$ を2つの部分に分けられる：
+<strong>$\blacktriangle$ </strong>一見**無関係に見える $\pi$ 場の経路積分の部分.** $\pi(X)$ 場の経路積分は定数を与えるだけなので、$\mathcal Z_0$ を2つの部分に分けられる：
 
 $$
 \mathcal Z_0=\mathcal Z_\pi\mathcal Z_\phi,\qquad \mathcal Z_\phi=\int_{\text{PBC}}\mathcal D\phi\,\exp\Big(-\int_X\mathcal L_E[\phi]\Big),

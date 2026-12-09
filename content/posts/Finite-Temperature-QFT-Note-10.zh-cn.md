@@ -795,7 +795,7 @@ Z=\int\!\mathcal D\sigma\mathcal D\vec\pi\,\exp\Big\{\frac1\hbar S_{\text{eff}}[
 S_{\text{eff}}[\sigma,\vec\pi]=-\int_X\frac{\sigma^2+\vec\pi^2}{4G}+\hbar\operatorname{Tr}\ln[G^{-1}] .
 $$
 
-**此时 $\sigma\sim\bar\psi\psi$。**我们希望 $\sigma$ 获得非零期望值 $\Rightarrow\langle\bar\psi\psi\rangle\neq0$。 这时仍类似 BCS，我们将 $\sigma$ 分为 zero mode $\varphi$ 与 quantum fluctuation $\tilde\sigma,\tilde{\vec\pi}$：
+<strong>此时 $\sigma\sim\bar\psi\psi$。</strong>我们希望 $\sigma$ 获得非零期望值 $\Rightarrow\langle\bar\psi\psi\rangle\neq0$。 这时仍类似 BCS，我们将 $\sigma$ 分为 zero mode $\varphi$ 与 quantum fluctuation $\tilde\sigma,\tilde{\vec\pi}$：
 
 $$
 \sigma(X)=\varphi+\sqrt\hbar\,\tilde\sigma(X),\qquad\vec\pi=0+\sqrt\hbar\,\tilde{\vec\pi}(X).
@@ -927,6 +927,7 @@ $$
 \Rightarrow\quad v(m)=2\Big(\frac1g-1+\frac{4\pi^2}{3}t^2\Big)m^2+O(m^4,\,m^4\ln m^2),
 $$
 
+> **【NJL 手征相变温度】**
 >
 > $$t_c=\frac{T_c}{\Lambda}=\sqrt{\frac{3}{4\pi^2}\Big(1-\frac1g\Big)}$$
 >

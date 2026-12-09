@@ -395,6 +395,8 @@ $$
 
 - **Markov approximation**: locality in the time dimension, i.e. "time" becomes a parameter, and the reduced density matrix has a semigroup structure. Under this approximation, we can ignore the effect of changes in the non-Hermitian subsystem's process on the effective non-Hermitian model Hamiltonian itself.
 
+(The environment affects the open system through "vacuum quantum fluctuations" in the perturbative sense.)
+
 ## Eigenvalue Problem of the Liouvillian Superoperator
 
 (The eigenvalue problem of $\mathcal L$ can also be studied.)

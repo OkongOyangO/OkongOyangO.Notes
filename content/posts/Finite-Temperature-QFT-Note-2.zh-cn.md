@@ -258,7 +258,7 @@ $\pi$ 的有效定义仅在
 
 ![图 2](/posts/finite-temperature-qft-note-2/fig_2.png)
 
-现在通过离散的讨论，将测度修到 divergent $\mathcal R$（$\mathcal R\propto V^F$）上，而此 $\mathcal R$ 与 thermodynamics 无关，之后不再考虑**（数学上不严格）**。
+现在通过离散的讨论，将测度修到 divergent $\mathcal R$（$\mathcal R\propto V^F$）上，而此 $\mathcal R$ 与 thermodynamics 无关，之后不再考虑<strong>（数学上不严格）</strong>。
 
 ## Back to non-interacting neutral scalar field
 
@@ -686,7 +686,7 @@ $E_{\vec k}/2$ 项：发现此项与 $T$ 无关且发散，giving a $-\infty$ co
 
 ## Remarks
 
-**$\blacktriangle$ The **Seemingly** Difficulty of Path Integral Formalism.** 对 non-interacting free scalar field 的配分函数 $\mathcal Z_0$ 的计算： path integral formalism 困难，遇到大量 divergence；**canonical operator formalism simple!**
+<strong>$\blacktriangle$ The </strong>Seemingly<strong> Difficulty of Path Integral Formalism.</strong> 对 non-interacting free scalar field 的配分函数 $\mathcal Z_0$ 的计算： path integral formalism 困难，遇到大量 divergence；**canonical operator formalism simple!**
 
 但加入 interaction 后，$S=S_{\text{non-interacting}}+S_{\text{interaction}}=S_0+S_I$，可以用 Perturbation Theory （将 interaction Action 视为微扰，作用于 Path integral 的振幅相位）：
 
@@ -697,7 +697,7 @@ $$
 
 从而 $\mathcal Z_0$ 仅为 0-th order approximation，怎么算都好；而我们关心的 higher order perturbation 仍用 Path integral 求解，而且不再 encounter $\mathcal Z_0$ 的计算。
 
-**$\blacktriangle$ The **seemingly** irrelevant part of $\pi$-field path integral.** 由于对 $\pi(X)$ 场的 Path Integral 仅贡献常数，可以把 $\mathcal Z_0$ 分为 2 部分：
+<strong>$\blacktriangle$ The </strong>seemingly<strong> irrelevant part of $\pi$-field path integral.</strong> 由于对 $\pi(X)$ 场的 Path Integral 仅贡献常数，可以把 $\mathcal Z_0$ 分为 2 部分：
 
 $$
 \mathcal Z_0=\mathcal Z_\pi\mathcal Z_\phi,\qquad \mathcal Z_\phi=\int_{\text{PBC}}\mathcal D\phi\,\exp\Big(-\int_X\mathcal L_E[\phi]\Big),

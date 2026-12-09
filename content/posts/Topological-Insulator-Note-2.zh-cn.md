@@ -216,7 +216,7 @@ $$
 \Delta P_\alpha=\int_0^Tdt\,j_\alpha\qquad\text{（polarization density 变化）}.
 $$
 
-**Polarization difference 有其拓扑含义 $\sim$ Berry phase。**绝热过程中
+<strong>Polarization difference 有其拓扑含义 $\sim$ Berry phase。</strong>绝热过程中
 
 $$
 \vec v_n(\vec q)=\frac1\hbar\nabla_qE_n(\vec q)-\Omega^n_{\vec q,t},\qquad
@@ -253,7 +253,7 @@ $$
 
 （**此处利用 $\vec r=i\nabla_k$**）。
 
-**Summary：**绝热过程（cyclic）产生的 polarization difference 可能有拓扑量子化效应（无实例计算）。
+<strong>Summary：</strong>绝热过程（cyclic）产生的 polarization difference 可能有拓扑量子化效应（无实例计算）。
 
 ## 4.4　Thouless Pump
 

@@ -929,6 +929,7 @@ $$
 \Rightarrow\quad v(m)=2\Big(\frac1g-1+\frac{4\pi^2}{3}t^2\Big)m^2+O(m^4,\,m^4\ln m^2),
 $$
 
+> **[NJL chiral transition temperature]**
 >
 > $$t_c=\frac{T_c}{\Lambda}=\sqrt{\frac{3}{4\pi^2}\Big(1-\frac1g\Big)}$$
 >

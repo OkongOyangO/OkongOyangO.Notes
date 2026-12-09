@@ -1509,7 +1509,7 @@ $$
 n(\vec r)=\langle \hat\Psi^\dagger(\vec r)\hat\Psi(\vec r)\rangle=\Big\langle\big(\Psi_1^*(\vec r)a_1^\dagger+\Psi_2^*(\vec r)a_2^\dagger\big)\big(\Psi_1(\vec r)a_1+\Psi_2(\vec r)a_2\big)\Big\rangle
 $$
 
-**Fock state なので $\langle a_1^\dagger a_2\rangle=\langle a_2^\dagger a_1\rangle=0$，**したがって
+<strong>Fock state なので $\langle a_1^\dagger a_2\rangle=\langle a_2^\dagger a_1\rangle=0$，</strong>したがって
 
 $$
 n(\vec r)=\langle a_1^\dagger a_1\rangle|\Psi_1(\vec r)|^2+\langle a_2^\dagger a_2\rangle|\Psi_2(\vec r)|^2:\qquad\text{no interference!}

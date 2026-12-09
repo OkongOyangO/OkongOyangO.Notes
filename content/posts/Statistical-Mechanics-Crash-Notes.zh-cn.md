@@ -150,7 +150,7 @@ $$
 \Lambda=|\vec{v}-\vec{v}_1|\,\frac{\mathrm{d}\Sigma}{\mathrm{d}\Omega}\qquad\text{（{微分散射截面}（differential cross section））}.
 $$
 
-**分子混沌假设：2 粒子速度独立分布，无相互关联。**若有关联：
+<strong>分子混沌假设：2 粒子速度独立分布，无相互关联。</strong>若有关联：
 
 $$
 \frac{\mathrm{d}f}{\mathrm{d}t}=\iint\mathrm{d}\Omega\,\mathrm{d}\vec{v}_1\,\big[F(\vec{r},\vec{v}',\vec{v}_1',t)-F(\vec{r},\vec{v},\vec{v}_1,t)\big]\,|\vec{v}-\vec{v}_1|\,\frac{\mathrm{d}\Sigma}{\mathrm{d}\Omega},
@@ -326,7 +326,7 @@ $$
 > $$Z=\sum_s\exp(-\beta E_s)$$
 >
 
-**对 $s$ 求和：各种微观情况汇合 $\to$ 全同性体现。**子系配分函数：
+<strong>对 $s$ 求和：各种微观情况汇合 $\to$ 全同性体现。</strong>子系配分函数：
 
 ### 正则分布的热力学公式
 
@@ -469,7 +469,7 @@ $$
 \begin{aligned} (1-x)^{-\omega}&=1+(-\omega)(-x)+\frac1{2!}(-\omega)(-\omega-1)(-x)^2+\cdots =1+\omega x+\frac1{2!}\omega(\omega+1)x^2+\cdots\\ &=\sum_{n=0}^\infty\frac{(\omega+n-1)!}{(\omega-1)!\,n!}x^n . \end{aligned}
 $$
 
-**用了此公式，为严格推导。**从而
+<strong>用了此公式，为严格推导。</strong>从而
 
 $$
 \ln\Xi_i=-g_i\ln\big(1-e^{-\alpha-\beta\varepsilon_i}\big),\qquad \bar a_i=-\frac{\partial}{\partial\alpha}\ln\Xi_i=\frac{g_ie^{-\alpha-\beta\varepsilon_i}}{1-e^{-\alpha-\beta\varepsilon_i}}=\frac{g_i}{e^{\alpha+\beta\varepsilon_i}-1}.

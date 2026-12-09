@@ -58,7 +58,7 @@ $$
 
 散乱振幅は $f=-\frac{m}{4\pi\hbar^2}T_2$。
 
-> **【**くりこみ**（renormalization）】**
+> <strong>【</strong>くりこみ<strong>（renormalization）】</strong>
 >
 > すると次が必要になる：
 > 
@@ -258,7 +258,7 @@ $$
 
 $|\vec v_i|< c$ のとき左辺は $<0$ となるので、$|\vec v_i|< c$ では上式は成り立たず、散乱は起こらない。
 
-> **【**Landau の超流動判定条件**（Landau criterion of superfluidity）】**
+> <strong>【</strong>Landau の超流動判定条件<strong>（Landau criterion of superfluidity）】</strong>
 > 
 > $$v_c=\min_q\frac{\varepsilon(q)}{q};\qquad \varepsilon(q)\propto q^2\ \to\ v_c=0 .$$
 >
@@ -419,7 +419,7 @@ $$
 \sum_{k\neq0}\langle G|\hat a_k^\dagger\hat a_k|G\rangle=\sum_{k\neq0}\langle G|(u_k\hat\alpha_k^\dagger-v_k\hat\alpha_{-k})(u_k\hat\alpha_k-v_k\hat\alpha_{-k}^\dagger)|G\rangle=\sum_{k\neq0}v_k^2 .
 $$
 
-****量子枯渇**（quantum depletion）**：摂動（相互作用）をオンにすると、粒子が $k\neq0$ の状態へ移る。
+<strong></strong>量子枯渇<strong>（quantum depletion）</strong>：摂動（相互作用）をオンにすると、粒子が $k\neq0$ の状態へ移る。
 
 Bogoliubov 理論は摂動論なので $\Rightarrow$ 自己無撞着性が要求される：
 
@@ -528,7 +528,7 @@ $$
 \frac{df_k}{dt}=\frac{2\pi}\hbar\sum|K_{kq}|^2(1+f_k)(1+f_q)f_{k+q}\,\delta(E_{k+q}-E_k-E_q).
 $$
 
-> **【**詳細つり合い条件**（detailed balance condition）】**
+> <strong>【</strong>詳細つり合い条件<strong>（detailed balance condition）】</strong>
 > 
 > $$f_kf_q(1+f_{k+q})=(1+f_k)(1+f_q)f_{k+q},\qquad f_k=f_k^0\ \text{（Bose 分布）}.$$
 >

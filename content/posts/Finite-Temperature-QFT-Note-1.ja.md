@@ -75,7 +75,7 @@ $$
 (E,\ N)\ \text{保存}\ \xrightarrow{\ \text{Relativistic QFT}\ }\ (E,\ \text{場の対称性に対応する保存荷 }\{N_i\})\ \text{保存}.
 $$
 
-**$N$ は大域的な位相 $U(1)$ 対称性に由来する；**電荷は電磁 $U(1)$ 対称性に由来する。
+<strong>$N$ は大域的な位相 $U(1)$ 対称性に由来する；</strong>電荷は電磁 $U(1)$ 対称性に由来する。
 
 ## 熱力学第一法則
 
@@ -219,7 +219,7 @@ $W$ や $\Delta$ より計算が簡単なので、ミクロカノニカルより
 
 開いた系であり、$T,V,\{\mu_i\}$ が固定されている。
 
-このときの熱力学的に完全な EoS はグランドポテンシャル**（grand potential）**である：
+このときの熱力学的に完全な EoS はグランドポテンシャル<strong>（grand potential）</strong>である：
 
 $$
 \Omega=F-\sum_iN_i\frac{\partial F}{\partial N_i}=F-\sum_i\mu_iN_i .

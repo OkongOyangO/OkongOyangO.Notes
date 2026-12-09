@@ -350,7 +350,7 @@ $$
 
 对于 $p=0$ 的动量本征态 $\psi_{p=0}=C$，then $\alpha=0$，then $\psi(L/2)=\psi(-L/2)$。
 
-**3.3.**设 $F=\sum_{m,n}C_{mn}x^mp^n$：
+<strong>3.3.</strong>设 $F=\sum_{m,n}C_{mn}x^mp^n$：
 
 $$
 \begin{aligned} [p,F]&=pF-Fp\\ &=-i\hbar\frac{\partial}{\partial x}\sum_{m,n}C_{mn}x^mp^n+i\hbar\sum_{m,n}C_{mn}x^mp^n\frac{\partial}{\partial x}\\ &=-i\hbar\frac{\partial}{\partial x}(F)-i\hbar\sum_{m,n}C_{mn}x^mp^n\frac{\partial}{\partial x}+i\hbar\sum_{m,n}C_{mn}x^mp^n\frac{\partial}{\partial x}\\ &=-i\hbar\frac{\partial}{\partial x}(F), \end{aligned}
@@ -860,9 +860,9 @@ $$
 
 > **【Summary】**
 >
-> **Schrödinger 图像：**态矢随时间变化，遵守 Schrödinger 方程 $i\hbar\frac{\partial}{\partial t}\psi(t)=H\psi(t)$；算符则不随时间变化。 故一组 CSCO 的共同本征态（作为一个表象的完整基）也不随时间变化，故任何一个力学量在此基矢间的矩阵元不变；态矢在这些基矢上的投影则会变。
+> <strong>Schrödinger 图像：</strong>态矢随时间变化，遵守 Schrödinger 方程 $i\hbar\frac{\partial}{\partial t}\psi(t)=H\psi(t)$；算符则不随时间变化。 故一组 CSCO 的共同本征态（作为一个表象的完整基）也不随时间变化，故任何一个力学量在此基矢间的矩阵元不变；态矢在这些基矢上的投影则会变。
 >
-> **Heisenberg 图像：**态矢本身不变。故一组 CSCO 的共同本征态（作为一个表象的完整基）**会随时间变化**，故任何一个力学量在此基矢间的矩阵元**会变化**。
+> <strong>Heisenberg 图像：</strong>态矢本身不变。故一组 CSCO 的共同本征态（作为一个表象的完整基）**会随时间变化**，故任何一个力学量在此基矢间的矩阵元**会变化**。
 
 用已知的用算符 $\hat A$ 表示的力学量推导 Heisenberg 图像中的 $A(t)$：$A(t)\sim\hat A,\,t$。
 

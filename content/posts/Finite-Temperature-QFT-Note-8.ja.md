@@ -513,7 +513,7 @@ $$
 D_0(k_0,\vec k)=\underbrace{\frac{i}{K^2-m^2+i\epsilon}}_{\substack{T=0\ \text{Feynman}\\ \text{（真空部分）}}}+\underbrace{2\pi n_B(|k_0|)\,\delta(K^2-m^2)}_{\text{有限温度部分}} .
 $$
 
-**Q：0 K の実時間理論から $\Rightarrow$ 有限温度へ移れるか？**次の置き換えを行う
+<strong>Q：0 K の実時間理論から $\Rightarrow$ 有限温度へ移れるか？</strong>次の置き換えを行う
 
 $$
 D_0(\omega_n,\vec k)\to D_0(k_0,\vec k),\qquad \beta\delta_{n,n'}\to2\pi\delta(k_0-k_0'),
@@ -543,7 +543,7 @@ $$
 \Pi(0)\propto\lambda^2T\int\!\frac{d^4K}{(2\pi)^4}\Big[\frac{1}{K^2-m^2+i\epsilon}+2\pi n_B(|k_0|)\,\delta(K^2-m^2)\Big]^2,
 $$
 
-**有限温度部分に $\delta^2$ が現れ、ill-defined となる。**実際の実時間形式はもっと複雑である：(1) time-path-ordered approach；(2) operator-based approach。
+<strong>有限温度部分に $\delta^2$ が現れ、ill-defined となる。</strong>実際の実時間形式はもっと複雑である：(1) time-path-ordered approach；(2) operator-based approach。
 
 ## 5.2　フェルミ粒子の場合（Fermionic Case）
 

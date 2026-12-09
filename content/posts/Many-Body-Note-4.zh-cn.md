@@ -194,7 +194,7 @@ There will always be a droplet that lowers the free energy
 
 Length of Boundary：$L$，energy cost $2JL$。
 
-**Entropy gain：**construct droplets with random walks。Each step 4 choice $\Rightarrow$ $4^L$ diff. random walks。 Another restriction：
+<strong>Entropy gain：</strong>construct droplets with random walks。Each step 4 choice $\Rightarrow$ $4^L$ diff. random walks。 Another restriction：
 
 1.  After $L$ steps，return to starting point；
 
@@ -558,7 +558,7 @@ $$
 
 注意 $\langle \psi|a_i$ 是对 $\bar\psi_i$ 求导。Goal：start with Hamiltonian in 2nd quantized form，e.g. $H_0=\sum_k\frac{\hbar^2k^2}{2m}a_k^\dagger a_k$， $H_{\text{int}}=\sum_{ij}h_{ij}a_i^\dagger a_j+\sum_{ijkl}V_{ijkl}a_i^\dagger a_j^\dagger a_ka_l$。
 
-****Partition Functions****：$Z=\operatorname{Tr}e^{-\beta(\hat H-\mu\hat N)}=\sum_{\{n\}}\langle n|e^{-\beta(\hat H-\mu\hat N)}|n\rangle$。
+<strong></strong>Partition Functions<strong></strong>：$Z=\operatorname{Tr}e^{-\beta(\hat H-\mu\hat N)}=\sum_{\{n\}}\langle n|e^{-\beta(\hat H-\mu\hat N)}|n\rangle$。
 
 $$
 \begin{aligned}

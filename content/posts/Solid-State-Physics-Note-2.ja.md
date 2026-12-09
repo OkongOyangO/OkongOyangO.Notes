@@ -51,11 +51,11 @@ $$
 
 ## 2.1　原子の電気陰性度
 
-- **2.1.1 原子の**イオン化エネルギー**（ionization energy）**：基底状態の原子が価電子を1個失うのに必要なエネルギー。
+- **2.1.1 原子の**イオン化エネルギー<strong>（ionization energy）</strong>：基底状態の原子が価電子を1個失うのに必要なエネルギー。
 
-- **2.1.2 原子の**電子親和力**（electron affinity）**：基底状態の原子が電子を1個獲得するときに放出するエネルギー。一般に非金属 $>$ 金属。
+- **2.1.2 原子の**電子親和力<strong>（electron affinity）</strong>：基底状態の原子が電子を1個獲得するときに放出するエネルギー。一般に非金属 $>$ 金属。
 
-- **2.1.3 原子の**電気陰性度**（electronegativity）**：化合物分子を構成する原子が電子を引きつける強さを表す物理量で、イオン化エネルギー、電子親和力、価数に関係する。 原子が結合して結晶になるときの、外殻価電子の再配置の傾向もおおまかに記述できる。
+- **2.1.3 原子の**電気陰性度<strong>（electronegativity）</strong>：化合物分子を構成する原子が電子を引きつける強さを表す物理量で、イオン化エネルギー、電子親和力、価数に関係する。 原子が結合して結晶になるときの、外殻価電子の再配置の傾向もおおまかに記述できる。
 
 ## 2.2　結晶結合の種類
 
@@ -322,7 +322,7 @@ Chap. 2 $\to$ 相互作用力と原子間距離（零温度）（基底状態）
 
 1907；Einstein（Planck）；量子論。
 
-1912；Debye；。
+1912；Debye；量子論による修正。
 
 1913；Born, von Kármán。
 
@@ -710,7 +710,7 @@ $\vec{q}\in$ 1BZ なので $-\frac{N_i}2< h_i\le\frac{N_i}2$、したがって $
 >
 > 独立な波数ベクトルの数は $N_1N_2N_3=N$；一つの $\vec{q}$ に $3n$ 個の $\omega_s$ が対応するので、振動モードは $3nN$ 個ある： 独立な格子波モードの数 $=$ 全自由度数 $=3nN$。
 
-**3.4.2 格子波の量子——**フォノン**（phonon）.** 一組の独立な $\vec{q}$ と $\omega_s(\vec{q})$ は、一つの基準座標 $Q_{\vec{q}}$ で記述される調和振動子と等価であり、エネルギー固有値は
+<strong>3.4.2 格子波の量子——</strong>フォノン<strong>（phonon）.</strong> 一組の独立な $\vec{q}$ と $\omega_s(\vec{q})$ は、一つの基準座標 $Q_{\vec{q}}$ で記述される調和振動子と等価であり、エネルギー固有値は
 
 $$
 \varepsilon_{\vec{q}s}=\Big(n_{\vec{q}s}+\frac12\Big)\hbar\omega_s(\vec{q}).
@@ -898,7 +898,7 @@ $\varepsilon(0)$ はすべての荷電粒子の応答であり、$\varepsilon(\i
 
 - 非イオン結晶では、格子の移動（$\vec{W}$）は変位分極（$\vec{P}$）を生まない（寄与なし）$\to$ $\omega_{LO}=\omega_{TO}$。
 
-**3.5.4 **ポラリトン**（polariton）.** 次に横光学モードと電磁波の相互作用を議論する：共鳴条件 $\to$ フォノン–光子結合 $\to$ 電磁波の伝播特性が変わる。
+<strong>3.5.4 </strong>ポラリトン<strong>（polariton）.</strong> 次に横光学モードと電磁波の相互作用を議論する：共鳴条件 $\to$ フォノン–光子結合 $\to$ 電磁波の伝播特性が変わる。
 
 ![図 17](/posts/solid-state-physics-note-2/fig_17.png)
 
@@ -1230,7 +1230,7 @@ $\omega$ を消去すると $(\lambda-1)\big[\lambda(1+\varepsilon)+(1-\varepsil
 
 ### 3.7　格子比熱
 
-**3.7.1 **フォノン状態密度**（phonon density of states）.** 一つの基準モードが一つのフォノンに対応する。
+<strong>3.7.1 </strong>フォノン状態密度<strong>（phonon density of states）.</strong> 一つの基準モードが一つのフォノンに対応する。
 
 $$
 U^V(T,V)=\sum_{\vec{q},s}\Big[n_{\vec{q}s}(T)+\frac12\Big]\hbar\omega_s(\vec{q}),\qquad n_{\vec{q}s}(T)=\big[e^{\hbar\omega_s(\vec{q})/k_BT}-1\big]^{-1}\ \text{は平均フォノン数}.

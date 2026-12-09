@@ -1183,7 +1183,7 @@ $$
 \begin{cases}\rho_{\rm tot}=\rho_{\rm ext}+\rho_{\rm ind}\\ \phi_{\rm tot}=\phi_{\rm ext}+\phi_{\rm ind}\end{cases}\qquad\text{Poisson's law}\quad\nabla^2\phi_{\cdots}=-\rho_{\cdots}/\varepsilon_0 .
 $$
 
-目標は**誘電関数（dielectric function）**を導くことである：
+目標は<strong>誘電関数（dielectric function）</strong>を導くことである：
 
 $$
 \phi_{\rm tot}(\vec r,t)=\int d\vec r_1dt_1\,\varepsilon^{-1}(\vec r,t;\vec r_1,t_1)\,\phi_{\rm ext}(\vec r_1,t_1),

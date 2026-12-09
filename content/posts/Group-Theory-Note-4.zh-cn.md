@@ -744,7 +744,7 @@ $$
 \sum_{m_1'm_2'm_1m_2}S_{j'm',m_1'm_2'}\big(D^{(j_1)}\otimes D^{(j_2)}\big)_{m_1'm_2',m_1m_2}S^*_{jm,m_1m_2}=\delta_{j'j}D^{(j)}_{m'm} ,
 $$
 
-**$\Rightarrow$ $S_{jm,m_1m_2}$ 为 $SO(3)$ 的 **CG 系数**（Clebsch–Gordan coefficients）。**
+<strong>$\Rightarrow$ $S_{jm,m_1m_2}$ 为 $SO(3)$ 的 </strong>CG 系数<strong>（Clebsch–Gordan coefficients）。</strong>
 
 从表示空间来看，$|j_1m_1\rangle\otimes|j_2m_2\rangle$ 为直积表示的基，$|jm\rangle$（$j=|j_1-j_2|,\dots,j_1+j_2$）也是：
 

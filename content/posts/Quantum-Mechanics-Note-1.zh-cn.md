@@ -442,7 +442,7 @@ $$
 
 最终结果与上面一致。
 
-**物理意义：**对于初始时刻 $t'$，粒子处于 $\vec r_0\,{}'$ 点的粒子，$\Psi(\vec r\,{}',t')=\delta(\vec r\,{}'-\vec r_0\,{}')$，
+<strong>物理意义：</strong>对于初始时刻 $t'$，粒子处于 $\vec r_0\,{}'$ 点的粒子，$\Psi(\vec r\,{}',t')=\delta(\vec r\,{}'-\vec r_0\,{}')$，
 
 $$
 \begin{aligned}
@@ -2543,6 +2543,8 @@ $$
 
 而左边 $=(\psi_m,\hat A\psi_n)=A_n(\psi_m,\psi_n)$。所以 $(A_m-A_n)(\psi_m,\psi_n)=0$，因 $A_m\ne A_n$，故 $(\psi_m,\psi_n)=0$。 $\square$
 
+**例：角动量 $z$ 分量**
+
 $\hat l_z=-i\hbar\,\partial/\partial\varphi$，本征方程
 
 $$
@@ -2571,6 +2573,8 @@ $$
 
 易证明正交归一性 $(\psi_m,\psi_n)=\delta_{mn}$。
 
+**例：平面转子：能量本征值与本征态**
+
 考虑绕 $z$ 轴旋转的平面转子，Hamilton 量为
 
 $$
@@ -2597,6 +2601,8 @@ $\hat H\psi=E\psi$ 的解也可以为 $\sin m\varphi$、$\cos m\varphi$。能量
 
 但 $\sin m\varphi$、$\cos m\varphi$ 不是 $\hat l_z$ 的本征态！$\Rightarrow$ 可以用**其他物理量**对能量本征态进行**分类**！
 
+**例：动量 $\hat p_x=-i\hbar\,\partial/\partial x$**
+
 本征方程 $\hat p_x\psi=p_x'\psi$：
 
 $$
@@ -2614,6 +2620,8 @@ $\psi=C\,e^{ip_x'x/\hbar}$ 为平面波，不能归一化。但习惯上取
 $$
 \psi_{p_x'}(x)=\frac{1}{\sqrt{2\pi\hbar}}e^{ip_x'x/\hbar},\qquad\text{s.t.}\quad \int_{-\infty}^{+\infty}\psi_{p_x'}^*\,\psi_{p_x''}\,dx=\delta(p_x'-p_x'') .
 $$
+
+**例：一维自由粒子：能量本征态**
 
 $$
 \hat H\psi=E\psi\ \Rightarrow\ -\frac{\hbar^2}{2m}\frac{\partial^2}{\partial x^2}\psi=E\psi\ \Rightarrow\ \psi_E(x)\sim e^{\pm ikx},\qquad k=\sqrt{2mE}/\hbar,
@@ -2727,6 +2735,8 @@ $$
 
 If $[\hat A,\hat B]=0$，then $\exists\,\psi$ s.t. $\Delta A=0$ & $\Delta B=0$ 同时满足，即可找到它们的**共同本征态**。
 
+**例：动量 $\hat{\vec p}(\hat p_x,\hat p_y,\hat p_z)$ 的共同本征态**
+
 $[\hat p_\alpha,\hat p_\beta]=0$，故 $(\hat p_x,\hat p_y,\hat p_z)$ 可以有共同本征态，即平面波
 
 $$
@@ -2734,6 +2744,8 @@ $$
 $$
 
 相应于本征值 $\vec p(p_x,p_y,p_z)$。
+
+**例：$\vec r(x,y,z)$ 的共同本征态**
 
 因为 $[x_\alpha,x_\beta]=0$，
 

@@ -189,7 +189,7 @@ $$
 
 2.  **Phase.** 在热力学极限 $N\to\infty$，$V\to\infty$（$n$ fixed）下讨论，只有此时出现 singularity。Defined by some “universal quantity”，e.g. order parameter，e.g. topological invariant。
 
-3.  ****量子临界点**（quantum critical point, QCP）.**
+3.  <strong></strong>量子临界点<strong>（quantum critical point, QCP）.</strong>
 
 **Q：热三律：$T=0$ K 不可达到，为何用 $T=0$ K 定义？** A：因为 $T=0$ K 才存在 QCP。
 
@@ -212,7 +212,7 @@ $$
 
 $z=2$ 时 $\Delta\sim1/\xi^2$：非相对论；$z=1$：相对论情形。
 
-**Q：为何 critical exponent 不关心细节，有 **普适性**（universality）？** $g\to g_c$ 时 $\xi\to\infty$，此时特征长度代表可观测到的“最小”范围，此时微观细节不再重要（e.g. lattice 形状）。
+<strong>Q：为何 critical exponent 不关心细节，有 </strong>普适性<strong>（universality）？</strong> $g\to g_c$ 时 $\xi\to\infty$，此时特征长度代表可观测到的“最小”范围，此时微观细节不再重要（e.g. lattice 形状）。
 
 QCP 的存在 enforce 特征长度发散。在有限温度下，可能有低能物理的普适性，且此 feature 仅由少数 parameter capture。
 

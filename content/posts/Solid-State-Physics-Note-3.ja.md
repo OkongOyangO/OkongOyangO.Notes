@@ -1777,11 +1777,11 @@ $$
 
 Note：
 
-1.  $\Delta\rho$ は常に（ ）をとり、$\mu_1=\mu_2$ のときに限り $\Delta\rho=0$；
+1.  $\Delta\rho$ は常に**正の値**をとり、$\mu_1=\mu_2$ のときに限り $\Delta\rho=0$；
 
-2.  低磁場：$\dfrac{\Delta\rho}{\rho_0}\approx\dfrac{\sigma_1\sigma_2(\mu_1-\mu_2)^2}{(\sigma_1+\sigma_2)^2}B^2$；
+2.  低磁場：$\dfrac{\Delta\rho}{\rho_0}\approx\dfrac{\sigma_1\sigma_2(\mu_1-\mu_2)^2}{(\sigma_1+\sigma_2)^2}B^2$**$\propto B^2$**；
 
-3.  高磁場：$\dfrac{\Delta\rho}{\rho_0}\approx\dfrac{\sigma_1\sigma_2(\mu_1-\mu_2)^2}{(\mu_1\sigma_1+\mu_2\sigma_2)^2}\ \to$ 。
+3.  高磁場：$\dfrac{\Delta\rho}{\rho_0}\approx\dfrac{\sigma_1\sigma_2(\mu_1-\mu_2)^2}{(\mu_1\sigma_1+\mu_2\sigma_2)^2}\ \to$ **飽和**。
 
 ![図 35](/posts/solid-state-physics-note-3/fig_35.png)
 
@@ -1863,7 +1863,7 @@ $$
 
 - 第 2 項：同じ軌道を逆向きスピンで占有するときにのみ $U$ が存在し、$E\uparrow$ となる。
 
-両者がともに働いて、電子が（ ）か（ ）かを決める。
+両者がともに働いて、電子が**局在**か**遍歴**かを決める。
 
 ![図 37](/posts/solid-state-physics-note-3/fig_37.png)
 
@@ -1925,7 +1925,7 @@ $$
 H=\sum_i\varepsilon_i|i\rangle\langle i|+\sum_{i\neq j}t_{ij}\,|i\rangle\langle j|,\qquad t_{ij}\ \text{：}i,j\ \text{サイト間の重なり積分}.
 $$
 
-最近接サイト間の距離はほぼ等しいと仮定する $\to$ $t_{ij}=\begin{cases}t,&\langle i,j\rangle\ \text{最近接}\\0\end{cases}$ とおく。これが系の（ ）を与える。 電子のエネルギー $\varepsilon_i$ は $\pm\dfrac\Delta2$ の範囲に等確率でランダムに分布するとすると、これは<u>並進対称性</u>と<u>長距離秩序</u>を壊す。
+最近接サイト間の距離はほぼ等しいと仮定する $\to$ $t_{ij}=\begin{cases}t,&\langle i,j\rangle\ \text{最近接}\\0\end{cases}$ とおく。これが系の**短距離秩序**を与える。 電子のエネルギー $\varepsilon_i$ は $\pm\dfrac\Delta2$ の範囲に等確率でランダムに分布するとすると、これは<u>並進対称性</u>と<u>長距離秩序</u>を壊す。
 
 TB 波動関数 $|\psi\rangle=\sum_ia_i|i\rangle$、$|i\rangle$ はサイト $i$ の原子波動関数である。$H|\psi\rangle=E|\psi\rangle$ から $a_i$ が満たす方程式が得られる：
 
@@ -2074,7 +2074,7 @@ $\chi_2(\mathbf r),\chi_3(\mathbf r),\chi_4(\mathbf r)$：$(x,y,z)$ の前の符
 
 *図中の表記：表面电阻 = 表面抵抗*
 
-§4.10 でも述べたように（位相が打ち消し合い、極値付近でのみ強め合う）$\to$ 観測される共鳴はほぼ極値の寄与である。
+§4.10 でも述べたように、**極値軌道だけが安定である**（位相が打ち消し合い、極値付近でのみ強め合う）$\to$ 観測される共鳴はほぼ極値の寄与である。
 
 e.g. Cu：$[100]$ では極値軌道が一つしかないので共鳴は 1 個だけ；$[111]$ には極値軌道が 2 つある；$[110]$ では「ドッグボーン」形の軌道。 $\mathbf B$ の向きを変えれば、フェルミ面のおおよその情報が得られる。
 
@@ -2181,9 +2181,9 @@ $$
 
 伝導過程：
 
-- $\to$ 純粋に力学的な過程で、<u>不可逆な要因はない</u>：電場を取り去っても、分布関数はひとりでに平衡に向かわない；
+- **外場による加速** $\to$ 純粋に力学的な過程で、<u>不可逆な要因はない</u>：電場を取り去っても、分布関数はひとりでに平衡に向かわない；
 
-- $\to$ 不可逆：エネルギーが散逸し、系は平衡に向かう。
+- **ランダムな散乱** $\to$ 不可逆：エネルギーが散逸し、系は平衡に向かう。
 
 まとめると、ドリフト $+$ 衝突 $\to$ 系を定常状態に向かわせる $\to$ 非平衡定常分布関数。
 
@@ -2211,7 +2211,7 @@ $$
 
 ② **衝突.** 衝突は不可逆過程に対応し、系を平衡へと向かわせる。フォノン or 不純物散乱 $\to$ 粒子を $\mathbf k$ 状態から $\mathbf k'$ 状態へ遷移させうる。 $\theta(\mathbf k,\mathbf k')$、$\theta(\mathbf k',\mathbf k)$ を単位時間あたりの $\mathbf k\to\mathbf k'$、$\mathbf k'\to\mathbf k$ の散乱確率とし、スピンは変わらないと仮定する。
 
-1.  単位時間に $\mathbf k$ から同じスピンのすべての $\mathbf k'$ 状態へ散乱される分、：
+1.  単位時間に $\mathbf k$ から同じスピンのすべての $\mathbf k'$ 状態へ散乱される、**正味の減少確率**：
 
 $$
 a=\frac{1}{(2\pi)^3}\int\underbrace{f(\mathbf k,\mathbf r,t)}_{\text{電子が }\mathbf k\text{ 状態にある}}\big[1-\underbrace{f(\mathbf k',\mathbf r,t)}_{\text{電子が }\mathbf k'\text{ 状態にある}}\big]\theta(\mathbf k,\mathbf k')\,d\mathbf k' ,
@@ -2317,7 +2317,7 @@ $$
 \theta(\mathbf k',\mathbf k)f_0(\mathbf k')[1-f_0(\mathbf k)]=\theta(\mathbf k,\mathbf k')f_0(\mathbf k)[1-f_0(\mathbf k')], \qquad\text{したがって}\quad \theta(\mathbf k',\mathbf k)\,e^{\frac{E(\mathbf k)-E(\mathbf k')}{k_BT}}=\theta(\mathbf k,\mathbf k').
 $$
 
-弾性散射 $E(\mathbf k)=E(\mathbf k')$ では $\theta(\mathbf k',\mathbf k)=\theta(\mathbf k,\mathbf k')$： 、QM では<u>遷移行列要素の 2 乗が等しい</u>ことに相当する。
+弾性散射 $E(\mathbf k)=E(\mathbf k')$ では $\theta(\mathbf k',\mathbf k)=\theta(\mathbf k,\mathbf k')$： **弾性散乱の場合のアンサンブルの詳細つり合いの原理**であり、QM では<u>遷移行列要素の 2 乗が等しい</u>ことに相当する。
 
 さらに格子が等方的と仮定すると、$\theta(\mathbf k',\mathbf k)$ は $\mathbf k'$、$\mathbf k$ の向きによらず、$\mathbf k'$ と $\mathbf k$ のなす角 $\eta$ だけに依存する。したがって $\theta(\mathbf k',\mathbf k)=\theta(k,k',\eta)\,\delta_{k,k'}$、
 
@@ -2383,7 +2383,7 @@ $$
 
 ただし $\tau(k_F)$ は現象論的なパラメータである。
 
-5.6 $\to$ $\dfrac{1}{\tau(\mathbf k)}=\dfrac{2\pi}{(2\pi)^3}\int\theta(k,k,\eta)(1-\cos\eta)k_F^2\sin\eta\,d\eta$：さらに微視的な機構から $\tau(\mathbf k)$ を説明する。 等方性の仮定 $\theta(\mathbf k',\mathbf k)=\theta(k',k,\eta)$ を用いて積分を計算しやすくする、：？
+5.6 $\to$ $\dfrac{1}{\tau(\mathbf k)}=\dfrac{2\pi}{(2\pi)^3}\int\theta(k,k,\eta)(1-\cos\eta)k_F^2\sin\eta\,d\eta$：さらに微視的な機構から $\tau(\mathbf k)$ を説明する。 等方性の仮定 $\theta(\mathbf k',\mathbf k)=\theta(k',k,\eta)$ を用いて積分を計算しやすくする**が、まだ $\theta$ が残っている**：**$\theta(\mathbf k',\mathbf k)$ をさらにどう解くか**？
 
 抵抗の起源 $\left\{\begin{aligned}&\text{フォノン散乱}\ \to\ \text{温度に依存}\\&\text{不純物散乱}\ \to\ \text{温度によらない残留抵抗}\end{aligned}\right.$ （Cu の室温抵抗率の外挿）
 
@@ -2475,7 +2475,7 @@ $$
 
 単純格子 $\to$ 単位胞 1 つに原子 1 個、3D $\Rightarrow$ $3N$ 個の音響フォノン（横波 2、縦波 1）。振動モードは直交するので、各振動モードの影響を別々に計算できる。
 
-：振幅 $|A_q|^2$ は温度に依存し、基準モードの平均エネルギーから見積もる：
+**任意の一つの振動モードについて**：振幅 $|A_q|^2$ は温度に依存し、基準モードの平均エネルギーから見積もる：
 
 $$
 T=\sum_l\frac12m\dot u_l^2=\sum_l\frac m2A_q^2\omega^2(q)\sin^2[\mathbf q\cdot\mathbf R_l-\omega(q)t],\qquad \langle T\rangle=\frac N4m|A_q|^2\omega^2(q)=\frac12\langle n(q)\rangle\hbar\omega(q),
@@ -2493,7 +2493,7 @@ $$
 \theta(\mathbf k,\mathbf k',\mathbf q)=\frac{\pi^2}{Nm\bar c^2}\Big|\hat{\mathbf e}\cdot\frac{\mathbf I_{\mathbf k\mathbf k'}}{|\mathbf q|}\Big|^2\langle n(q)\rangle\,\omega(q)\,\delta_{\mathbf k_F'-\mathbf k_F,\pm\mathbf q}\,\delta[E(\mathbf k')-E(\mathbf k)] .
 $$
 
-（横波 2、縦波 1 で、$\mathbf q$ 空間で積分する。各フォノンモードは一様に分布する）：
+**ここですべての格子波の振動モードを考慮に入れる**（横波 2、縦波 1 で、$\mathbf q$ 空間で積分する。各フォノンモードは一様に分布する）：
 
 $$
 \theta(\mathbf k,\mathbf k')=\frac{3}{(2\pi)^3}\frac{\pi^2}{Nm\bar c^2}\int\Big|\hat{\mathbf e}\cdot\frac{\mathbf I_{\mathbf k\mathbf k'}}{|\mathbf q|}\Big|^2\langle n(q)\rangle\,\omega(q)\,\delta_{\mathbf k_F'-\mathbf k_F,\pm\mathbf q}\,\delta[E(\mathbf k')-E(\mathbf k)]\,d^3q .
@@ -2505,7 +2505,7 @@ $$
 \begin{aligned} \frac{1}{\tau(\mathbf k)}&=\frac{1}{(2\pi)^2}\frac{3}{(2\pi)^3}\frac{\pi^2}{Nm\bar c^2}\int d\mathbf k'\int d\mathbf q\,\Big|\hat{\mathbf e}\cdot\frac{\mathbf I_{\mathbf k\mathbf k'}}{|\mathbf q|}\Big|^2\langle n(q)\rangle\,\omega(q)(1-\cos\eta)\,\delta_{\mathbf k_F'-\mathbf k_F,\pm\mathbf q}\,\delta[E(\mathbf k')-E(\mathbf k)]\\ &\overset{\text{$k'$ 積分を $E'$ 積分に置き換え}}{=}\frac{1}{(2\pi)^2}\frac{3}{(2\pi)^3}\frac{\pi^2}{Nm\bar c^2} \iiint\Big|\hat{\mathbf e}\cdot\frac{\mathbf I_{\mathbf k\mathbf k'}}{|\mathbf q|}\Big|^2\langle n(q)\rangle\,\omega(q)(1-\cos\eta)\,\delta_{\mathbf k_F'-\mathbf k_F,\pm\mathbf q}\,\delta[E'-E]\\ &\hspace{14em}\times\underbrace{2\pi\sin\eta\,k'^2\Big(\frac{dE'}{dk'}\Big)^{-1}d\eta\,dE'}\,dq\\ &=\frac{3}{(2\pi)^4}\frac{\pi^2}{Nm\bar c^2}k_F^2\Big(\frac{dE'}{dk'}\Big)^{-1}_{k_F}\int\Big|\hat{\mathbf e}\cdot\frac{\mathbf I_{\mathbf k\mathbf k'}}{|\mathbf k_F'-\mathbf k_F|}\Big|^2\langle n(\mathbf k_F'-\mathbf k_F)\rangle\,\omega(\mathbf k_F'-\mathbf k_F)(1-\cos\eta)\sin\eta\,d\eta . \end{aligned}
 $$
 
-以下、高温と低温の極限を議論する：$\mathbf I_{\mathbf k\mathbf k'}\sim\nabla U$、$|\mathbf k_F'-\mathbf k_F|\approx\dfrac1a$（$a$ は単位胞のサイズ）なので、$\dfrac{\mathbf I_{\mathbf k\mathbf k'}}{|\mathbf k_F'-\mathbf k_F|}\approx a\nabla U$ はおよそ eV のオーダーで、散乱角にはあまり依存しない。
+以下、高温と低温の極限を議論する：$\mathbf I_{\mathbf k\mathbf k'}\sim\nabla U$、$|\mathbf k_F'-\mathbf k_F|\approx\dfrac1a$（$a$ は単位胞のサイズ）なので、$\dfrac{\mathbf I_{\mathbf k\mathbf k'}}{|\mathbf k_F'-\mathbf k_F|}\approx a\nabla U$ はおよそ eV のオーダーで、**大まかには**散乱角にはあまり依存しない。
 
 ① **高温極限.** $\langle n(\mathbf k_F'-\mathbf k_F)\rangle=\dfrac{1}{e^{\hbar\omega(\mathbf k_F'-\mathbf k_F)/k_BT}-1}\approx\dfrac{k_BT}{\hbar\omega(\mathbf k_F'-\mathbf k_F)}$ を代入すると
 
@@ -2561,7 +2561,7 @@ $\dfrac1\tau\propto$ フェルミ面での有効質量 $m^*$ であることが�
 
 ### 5.8.1　プラズモン
 
-$e^-$–$e^-$ 間の相互作用 $\to$ Coulomb $\to$ 相互作用、すなわち電子は近接するものとだけ相互作用するわけではない。 巨視的なスケールでは、力の長距離性は結晶の<u>電気的中性の破れによって生じる電場</u>として現れる（結晶全体にわたって存在する）。 したがって長距離相互作用 $\to$ 近似的に<u>巨視的な方法</u>で扱う。
+$e^-$–$e^-$ 間の相互作用 $\to$ Coulomb $\to$ **長距離**相互作用、すなわち電子は近接するものとだけ相互作用するわけではない。 巨視的なスケールでは、力の長距離性は結晶の**局所的な**<u>電気的中性の破れによって生じる電場</u>として現れる（結晶全体にわたって存在する）。 したがって長距離相互作用 $\to$ 近似的に<u>巨視的な方法</u>で扱う。
 
 自由電子気体 Model：ばらばらの正イオン $\to$ 一様で動かない正電荷の背景（電気的中性により、e–e がクーロン斥力で爆発的に飛び散ることはない） $\to$ 金属の自由電子気体のジェリウム Model：<u>プラズマ</u>、すなわち 2 種類の電荷のうち少なくとも一方が移動できるもの。 正電荷密度 $=$ 平均電子電荷密度 $\rho_0=-ne$；電子は動ける $\to$ その密度を $\rho(\mathbf r,t)$ と書く。 すると局所的な電気的中性の破れによる電場 $\mathbf E$ は $\nabla\cdot\mathbf E=(\rho-\rho_0)/\varepsilon_0$ を満たす。
 
@@ -2717,9 +2717,9 @@ $$
 
 $E_g=E_--E_+$：禁制帯 $\sim1$ eV。
 
-：価電子帯が満ち、伝導帯が空のときは絶縁体 $\big(\frac{dR}{dT}<0\big)$——純粋な半導体。
+**$T=0$**：価電子帯が満ち、伝導帯が空のときは絶縁体 $\big(\frac{dR}{dT}<0\big)$——純粋な半導体。
 
-：熱励起、不純物、格子欠陥、化学組成のずれ $\to$ 価電子帯から伝導帯へ励起 $\to$ 導電する。
+**$T$ が有限**：熱励起、不純物、格子欠陥、化学組成のずれ $\to$ 価電子帯から伝導帯へ励起 $\to$ 導電する。
 
 2 種類のキャリア：電子、正孔。
 
@@ -2739,7 +2739,7 @@ $E_g=E_--E_+$：禁制帯 $\sim1$ eV。
 
 *図中の表記：导带 = 伝導帯、价带 = 価電子帯、激发更容易 = 励起がより容易*
 
-伝導帯端の近くに（余分な電子かもしれない）局在準位 $E_D$ を与えるもの：ドナー不純物； 価電子帯の頂上の近くに（電子が足りない、つまり正孔が余る）局在準位 $E_A$ を与えるもの。
+伝導帯端の近くに**電子をもつ**（余分な電子かもしれない）局在準位 $E_D$ を与えるもの：ドナー不純物； 価電子帯の頂上の近くに**正孔をもつ**（電子が足りない、つまり正孔が余る）局在準位 $E_A$ を与えるもの。
 
 ドナーのイオン化エネルギー $E_i^D=E_--E_D$、アクセプターのイオン化エネルギー $E_i^A=E_A-E_+$ はいずれも $\ll E_g$：より励起しやすい。 ドナー不純物を含む $\to$ n 型半導体：伝導帯の電子濃度 $n>$ 価電子帯の正孔濃度 $p$；アクセプター不純物を含む $\to$ p 型半導体：$n< p$。
 
@@ -2801,7 +2801,7 @@ $$
 
 *図中の表記：类氢原子能级 = 水素様原子の準位、激子能量） = 励起子エネルギー）*
 
-$n=1$ とすると、<u>伝導帯の底</u>と<u>励起子の束縛状態</u>の間（between）が得られる。 オーダーの見積もり：Si では $a_{\text{Bohr}}\gg a_{\text{Lattice}}$、$\Delta E\sim$ meV：このような励起子は多くの格子点にわたって運動しながら互いに束縛し合っているとみなせる。 束縛が弱く、光子のエネルギーを容易に吸収して自由な電子と正孔になる：**Wannier–Mott 励起子**（Wannier–Mott exciton）。
+$n=1$ とすると、<u>伝導帯の底</u>と<u>励起子の束縛状態</u>の間（between）の**最大のエネルギー差**が得られる。 オーダーの見積もり：Si では $a_{\text{Bohr}}\gg a_{\text{Lattice}}$、$\Delta E\sim$ meV：このような励起子は多くの格子点にわたって運動しながら互いに束縛し合っているとみなせる。 束縛が弱く、光子のエネルギーを容易に吸収して自由な電子と正孔になる：**Wannier–Mott 励起子**（Wannier–Mott exciton）。
 
 ![図 63](/posts/solid-state-physics-note-3/fig_63.png)
 
@@ -2831,7 +2831,7 @@ $$
 
 これが完全に解ければ、一般の方程式で余分に加わった項を摂動とみなせる；<u>$u_0^n(\mathbf r)$ の解は正規直交完全系をなす</u>。 摂動項 $\propto k$ なので、$k$ が小さいところのエネルギースペクトルを求めるのに適している。原理的には、$\mathbf k_0$ での解が完全に求まりさえすれば、$\mathbf k_0+\Delta\mathbf k$ も摂動で扱える。
 
-① **非縮退な極値点近傍の有効質量.** $\mathbf k_0=0$ が（エネルギーの 1 次の項が 0 である）非縮退な点なら、
+① **非縮退な極値点近傍の有効質量.** $\mathbf k_0=0$ が**極値点**（エネルギーの 1 次の項が 0 である）で、非縮退なら、
 
 $$
 \begin{aligned} u_{\mathbf k}^n(\mathbf r)&=u_0^n(\mathbf r)+\frac\hbar m\sum_{n'\neq n}\frac{\langle u_0^n|\mathbf k\cdot\mathbf p|u_0^{n'}\rangle}{E_n(0)-E_{n'}(0)}u_0^{n'}(\mathbf r),\\ E_n(\mathbf k)&=E_n(0)+\frac{\hbar^2k^2}{2m}+\frac{\hbar^2}{m^2}\sum_{n'\neq n}\frac{\langle u_0^n|\mathbf k\cdot\mathbf p|u_0^{n'}\rangle\langle u_0^{n'}|\mathbf k\cdot\mathbf p|u_0^n\rangle}{E_n(0)-E_{n'}(0)}\\ &=E_n(0)+\frac{\hbar^2k^2}{2m}+\frac{\hbar^2}{m^2}\sum_{n'\neq n}\sum_{\alpha,\beta}\frac{\langle u_0^n|p_\alpha|u_0^{n'}\rangle\langle u_0^{n'}|p_\beta|u_0^n\rangle}{E_n(0)-E_{n'}(0)}k_\alpha k_\beta,\qquad \alpha,\beta=x,y,z. \end{aligned}
@@ -2855,7 +2855,7 @@ $$
 > 
 > $$\frac{1}{m_\alpha^*}=\frac1m+\underbrace{\frac{2}{m^2}\sum_{n'\neq n}\frac{|\langle u_0^n|p_\alpha|u_0^{n'}\rangle|^2}{E_n(0)-E_{n'}(0)}}_{\mathbf k\cdot\mathbf p\ \text{結合項}} .$$
 >
-> これは、<u>異なるバンド</u>の電子状態どうしが $\mathbf k\cdot\mathbf p$ を介して結合することで結晶中の電子の有効質量が変わることを示している。結合の結果なのだ！
+> これは、<u>異なるバンド</u>の電子状態どうしが $\mathbf k\cdot\mathbf p$ を介して結合することで結晶中の電子の有効質量が変わることを示している。**異なるバンドどうしの**結合の結果なのだ！
 >
 
 結合項 $\dfrac{|\langle u_0^n|\mathbf k\cdot\mathbf p|u_0^{n'}\rangle|^2}{E_n(0)-E_{n'}(0)}$：分子は行列要素（ゼロでないときにのみ結合がある）、分母はエネルギー差（$\Delta E$ が大きいほど寄与は小さい $\to$ 近くのいくつかのバンドだけとればよい）。

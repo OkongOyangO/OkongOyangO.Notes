@@ -36,7 +36,7 @@ Z&=\mathcal N\int\mathcal D\phi\,e^{S[\phi]}=\mathcal N\int\mathcal D\phi\,e^{S_
 \end{aligned}
 $$
 
-**(1) $Z_I-1$ はすべての **真空図**（vacuum diagram）の和である.**
+<strong>(1) $Z_I-1$ はすべての </strong>真空図<strong>（vacuum diagram）の和である.</strong>
 
 $$
 \begin{gathered}
@@ -64,7 +64,7 @@ $$
 Z_0[J]=Z_0[0]\exp\Big\{\frac12\int_X\int_YJ(X)D(X-Y)J(Y)\Big\}.
 $$
 
-**(2) $\ln Z_I$ はすべての **連結図**（connected diagram）の和である.**
+<strong>(2) $\ln Z_I$ はすべての </strong>連結図<strong>（connected diagram）の和である.</strong>
 
 $$
 \langle A_1A_2\cdots A_n\rangle_c=\langle\tilde A_1\tilde A_2\cdots\tilde A_n\rangle,\qquad \tilde A=A-\langle A\rangle;
@@ -880,7 +880,7 @@ $$
 \mathcal T=\int\frac{d^3k}{(2\pi)^3}\frac1{2E_k}\big[\underline{1}+2n_B(E_k)\big].
 $$
 
-**これまでの計算では真空項（上式で下線を引いた $1$）を直接捨てていた（drop vacuum term）。**しかし
+<strong>これまでの計算では真空項（上式で下線を引いた $1$）を直接捨てていた（drop vacuum term）。</strong>しかし
 
 $$
 \begin{aligned}
@@ -1128,7 +1128,7 @@ $$
 f(T)=\underbrace{J(m,T)}_{\text{自由場の結果}}+3\lambda\underbrace{\big[I(m,T)\big]^2}_{O(\lambda)\text{ の項}}+O(\lambda^2),
 $$
 
-**$m$ は質量であり、**この物質の性質を記述する（$T$ 以外では唯一の）パラメータである。
+<strong>$m$ は質量であり、</strong>この物質の性質を記述する（$T$ 以外では唯一の）パラメータである。
 
 $$
 \begin{aligned}
@@ -1279,7 +1279,7 @@ $$
 f(T)=\phi^{(0)}(m_B^2,T)+\lambda_B\phi^{(1)}(m_B^2,T)+O(\lambda_B^2).
 $$
 
-**まとめ：**一般的な議論を経て、裸のパラメータとくりこみ群のパラメータ（RG para.）の間には一定の関係（特に摂動展開の形の関係）があることを提起した。**$\to$ Q：具体的な関係は？**
+<strong>まとめ：</strong>一般的な議論を経て、裸のパラメータとくりこみ群のパラメータ（RG para.）の間には一定の関係（特に摂動展開の形の関係）があることを提起した。**$\to$ Q：具体的な関係は？**
 
 ## 10.3　くりこみスキーム：極質量スキーム（pole mass scheme）
 
@@ -1335,7 +1335,7 @@ $$
 
 $\downarrow$ これらの発散はくりこみ群（RG）の後、$f(T)$ の中で打ち消し合うと期待できる。
 
-**まとめ：**極質量スキームを用いて具体的なくりこみ群の関係 $m_B=m_B(m_R,\lambda_R)$ を決定した。
+<strong>まとめ：</strong>極質量スキームを用いて具体的なくりこみ群の関係 $m_B=m_B(m_R,\lambda_R)$ を決定した。
 
 ## 10.4　$f(T)$ の形を見直す
 
