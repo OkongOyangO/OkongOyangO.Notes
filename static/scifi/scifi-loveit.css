@@ -1,0 +1,64 @@
+/* Sci-fi layer: LoveIt skin for the Hugo subsites (loaded after scifi-core.css).
+   SHARED FILE: identical copies in OkongOyangO.Notes/static/scifi/ and
+   OkongOyangO.JournalClub/static/scifi/ — edit one, copy to the other.
+   While the layer is on, scifi.js keeps LoveIt in its dark theme (<body theme="dark">),
+   so code blocks, KaTeX, tables and the TOC use the theme's own dark styles; this file
+   only swaps the backdrop and adds the glass panels. */
+
+html.scifi body, html.scifi body[theme=dark] { background-color: var(--sf-bg); color: #c9d2e3; }
+html.scifi .wrapper { position: relative; z-index: 1; background: transparent; }
+
+/* header: translucent glass, stays put during page transitions */
+html.scifi body header#header-desktop, html.scifi body header#header-mobile {
+  background-color: rgba(6, 8, 15, .72); backdrop-filter: blur(8px); -webkit-backdrop-filter: blur(8px);
+  border-bottom: 1px solid var(--sf-line); box-shadow: none;
+}
+html.scifi #header-desktop { view-transition-name: sf-mast; }
+html.scifi #header-mobile { view-transition-name: sf-mast-m; }
+html.scifi .header-title { font-family: "Chakra Petch", sans-serif; letter-spacing: .02em; }
+html.scifi #menu-mobile { background-color: #0b0f1a; }
+html.scifi .theme-switch { display: none !important; }
+
+/* glass panels: drawn on a pseudo-element so LoveIt's layout (and its TOC positioning)
+   is untouched. Corner marks are gradient strips. */
+html.scifi .page.single, html.scifi .page.archive { isolation: isolate; }
+html.scifi .page.single::before, html.scifi .page.archive::before {
+  content: ""; position: absolute; z-index: -1; pointer-events: none;
+  top: calc(var(--header-height) + .4rem); bottom: -1.2rem; left: -1.6rem; right: -1.6rem;
+  border: 1px solid var(--sf-line); border-radius: 8px;
+  background:
+    linear-gradient(var(--sf-minus), var(--sf-minus)) top left / 26px 2px no-repeat,
+    linear-gradient(var(--sf-minus), var(--sf-minus)) top left / 2px 26px no-repeat,
+    linear-gradient(var(--sf-plus), var(--sf-plus)) bottom right / 26px 2px no-repeat,
+    linear-gradient(var(--sf-plus), var(--sf-plus)) bottom right / 2px 26px no-repeat,
+    rgba(8, 11, 21, .84);
+  /* no backdrop blur here: on a long note this layer is thousands of pixels tall and would
+     re-blur the animating canvas on every frame */
+}
+html.scifi .page.single, html.scifi .page.archive { padding-top: calc(var(--header-height) + 1.4rem); }
+html.scifi .page.single { padding-bottom: 1.2rem; }
+html.scifi .home .summary, html.scifi .home-profile .upcoming-seminar {
+  background: var(--sf-panel); backdrop-filter: blur(6px); -webkit-backdrop-filter: blur(6px);
+  border: 1px solid var(--sf-line); border-radius: 8px; padding: .4rem 1.4rem 1rem; margin-bottom: 1.2rem;
+}
+html.scifi .home .summary:hover { border-color: rgba(57, 208, 255, .45); }
+html.scifi #toc-auto { background: rgba(6, 8, 15, .6); border-radius: 0 6px 6px 0; padding-top: .4rem; padding-bottom: .4rem; }
+
+/* titles */
+html.scifi .home-title.scifi-title { font-size: clamp(1.8rem, 4.5vw, 2.6rem); }
+html.scifi .page .single-title.scifi-title { line-height: 1.25; }
+html.scifi:not(.scifi-ready) .home-title, html.scifi:not(.scifi-ready) .page .single-title { opacity: 0; animation: scifi-fallback 0s 2s forwards; }
+html.scifi .content h2, html.scifi .content h3 { font-family: "Chakra Petch", "IBM Plex Sans", sans-serif; letter-spacing: .01em; }
+html.scifi body .home-avatar img { box-shadow: 0 0 0 2px rgba(57, 208, 255, .5), 0 0 24px rgba(57, 208, 255, .25); }
+
+/* keep LoveIt's back-to-top button clear of the sci-fi controls */
+.fixed-button { bottom: 4.4rem !important; }
+
+/* fallback page-leave animation for browsers without cross-document view transitions */
+html.scifi.scifi-leave .main, html.scifi.scifi-leave .footer { animation: sf-leave .22s ease-in both; }
+
+@media (max-width: 680px) {
+  html.scifi .page.single::before, html.scifi .page.archive::before { left: -.5rem; right: -.5rem; }
+  html.scifi .home .summary { padding: .3rem 1rem .8rem; }
+}
+@media (prefers-reduced-motion: reduce) { html.scifi.scifi-leave .main, html.scifi.scifi-leave .footer { animation: none; } }

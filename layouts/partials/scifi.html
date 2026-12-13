@@ -1,0 +1,42 @@
+{{- /* Sci-fi layer (particle field, typed titles, page transitions, `~` terminal).
+     Included from partials/head/link.html; a page opts out with `scifi: false` in its front
+     matter. SHARED FILE: identical in OkongOyangO.Notes and OkongOyangO.JournalClub.
+     The JS and core CSS in static/scifi/ are copies of the main site's
+     assets/js/scifi.js and assets/css/scifi-core.css (the source of truth). */ -}}
+{{- if ne .Params.scifi false -}}
+{{- $isJC := strings.Contains .Site.BaseURL "JournalClub" -}}
+{{- $links := slice -}}
+{{- range .Site.Menus.main -}}
+  {{- $links = $links | append (dict "title" .Name "url" .URL) -}}
+{{- end -}}
+{{- $links = $links | append (dict "title" "Main site" "url" "https://OkongOyangO.github.io/") -}}
+{{- if $isJC -}}
+  {{- $links = $links | append (dict "title" "Physics Notes" "url" "https://OkongOyangO.github.io/OkongOyangO.Notes/") -}}
+{{- else -}}
+  {{- $links = $links | append (dict "title" "Journal Club" "url" "https://OkongOyangO.github.io/OkongOyangO.JournalClub/") -}}
+{{- end -}}
+{{- $sel := dict
+  "title" (cond .IsHome ".home-title" ".page .single-title")
+  "block" ".page,.home-profile,#header-desktop,#header-mobile,.footer,#toc-auto,.fixed-button,.search-dropdown,#menu-mobile" -}}
+{{- $data := dict
+  "home" false
+  "name" (.Site.Params.author.name | default "Yiyang Jiang")
+  "bio" "Ph.D. in Condensed Matter Theory"
+  "employer" "Pennsylvania State University"
+  "scholar" "https://scholar.google.com/citations?user=Rpw33YEAAAAJ"
+  "github" "OkongOyangO"
+  "links" $links
+  "homeUrl" .Site.Home.RelPermalink
+  "homeTitle" .Site.Title
+  "prompt" (cond $isJC "yiyang@journal-club:~" "yiyang@notes:~")
+  "loveit" true
+  "selectors" $sel -}}
+<script>(function(){try{if(localStorage.getItem('yj-scifi')==='off')return}catch(e){}var d=document.documentElement;d.classList.add('scifi');if(!matchMedia('(prefers-reduced-motion: reduce)').matches){var s=document.createElement('style');s.id='scifi-vt';s.textContent='@view-transition{navigation:auto}';document.head.appendChild(s)}var mo=new MutationObserver(function(){var b=document.body;if(!b)return;mo.disconnect();var f=function(){if(d.classList.contains('scifi')&&b.getAttribute('theme')!=='dark')b.setAttribute('theme','dark')};f();b.__scifiTheme=true;new MutationObserver(f).observe(b,{attributes:true,attributeFilter:['theme']})});mo.observe(d,{childList:true})})();</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@500;600;700&family=JetBrains+Mono:wght@400;500&display=swap">
+<link rel="stylesheet" href="{{ "scifi/scifi-core.css" | relURL }}">
+<link rel="stylesheet" href="{{ "scifi/scifi-loveit.css" | relURL }}">
+<script type="application/json" id="scifi-data">{{ $data | jsonify | safeJS }}</script>
+<script defer src="{{ "scifi/scifi.js" | relURL }}"></script>
+{{- end -}}
