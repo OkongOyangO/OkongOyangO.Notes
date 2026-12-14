@@ -46,13 +46,6 @@ html.scifi .scifi-title.glitch::after { animation: scifi-gl2 .7s steps(2) 1; }
 /* glass panel with corner marks (skins apply .scifi-panel styling to their own selectors) */
 @keyframes sf-leave { from { opacity: 1; transform: none; filter: none; } to { opacity: 0; transform: translateY(-10px) scale(.99); filter: blur(3px); } }
 
-/* cursor read-out and legend */
-#scifi-hud, #scifi-legend { display: none; }
-html.scifi #scifi-hud { display: block; position: fixed; z-index: 1000; pointer-events: none; font: 12.5px/1.5 "JetBrains Mono", monospace; color: var(--sf-ink); background: rgba(6, 8, 15, .8); border: 1px solid var(--sf-line); border-left: 2px solid var(--sf-chi); padding: 6px 9px; border-radius: 4px; opacity: 0; transition: opacity .2s; white-space: pre; }
-html.scifi #scifi-legend { display: block; position: fixed; left: max(2vw, 12px); bottom: 14px; z-index: 990; font: 12.5px/1.5 "JetBrains Mono", monospace; color: var(--sf-mut); background: rgba(6, 8, 15, .78); border: 1px solid var(--sf-line); border-radius: 6px; padding: 7px 11px; max-width: calc(100vw - 190px); }
-#scifi-legend b { color: var(--sf-chi); font-weight: 500; }
-#scifi-legend kbd { font: inherit; color: var(--sf-ink); background: none; border: 1px solid var(--sf-line); border-radius: 3px; padding: 0 4px; box-shadow: none; }
-
 /* floating controls */
 #scifi-ctl { position: fixed; right: max(2vw, 12px); bottom: 14px; z-index: 991; display: flex; gap: 8px; }
 .scifi-btn { font: 500 13.5px "JetBrains Mono", Monaco, monospace; color: #222831; background: rgba(255, 255, 255, .9); border: 1px solid #d5dbe3; border-radius: 6px; min-height: 38px; padding: 0 12px; cursor: pointer; line-height: 1; }
@@ -75,9 +68,7 @@ html.scifi .scifi-btn .dot { background: var(--sf-minus); box-shadow: 0 0 8px va
 #scifi-tform label { color: #39d0ff; margin: 0; }
 #scifi-tin { flex: 1; background: transparent; border: 0; outline: 0; box-shadow: none; color: #dfe7f5; font: 16px "JetBrains Mono", Monaco, monospace; padding: 0; margin: 0; }
 
-@media (max-width: 900px) { #scifi-legend .hint { display: none; } }
-@media (max-width: 600px) { html.scifi #scifi-legend { display: none; } #scifi-ctl { gap: 6px; } .scifi-btn { min-height: 34px; padding: 0 10px; font-size: 12.5px; } }
-@media (hover: none) { html.scifi #scifi-hud { display: none; } }
+@media (max-width: 600px) { #scifi-ctl { gap: 6px; } .scifi-btn { min-height: 34px; padding: 0 10px; font-size: 12.5px; } }
 
 /* ---------- page transitions ----------
    Cross-document view transitions (the head script adds @view-transition while the layer

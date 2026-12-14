@@ -27,8 +27,6 @@
     const wrap = document.createElement('div');
     wrap.innerHTML =
       '<canvas id="scifi-field" aria-hidden="true"></canvas>' +
-      '<div id="scifi-hud" aria-hidden="true"></div>' +
-      '<div id="scifi-legend">χ = <b id="scifi-chi">+1</b><span class="hint"> · cursor is a Weyl point · click empty space or <kbd>C</kbd> to flip</span> · <kbd>~</kbd> terminal</div>' +
       '<div id="scifi-ctl"><button type="button" class="scifi-btn" id="scifi-open-term" aria-label="Open terminal" title="Terminal (~)">&gt;_</button>' +
       '<button type="button" class="scifi-btn" id="scifi-mode" aria-pressed="true" title="Toggle the sci-fi layer"><span class="dot"></span>Sci-Fi</button></div>' +
       '<section id="scifi-term" role="dialog" aria-label="Terminal" aria-hidden="true"><header><span class="scifi-prompt"></span>' +
@@ -120,26 +118,17 @@
     return chi;
   }
   function showChi() {
-    $('#scifi-chi').textContent = chi > 0 ? '+1' : '−1';
     root.style.setProperty('--sf-chi', chi > 0 ? 'var(--sf-plus)' : 'var(--sf-minus)');
   }
   showChi();
 
-  /* ---------- cursor read-out ---------- */
-  const hud = $('#scifi-hud');
-  const BLOCK = SEL.block + ',#scifi-term,#scifi-ctl,#scifi-legend';
-  const fmt = v => (v < 0 ? '−' : '+') + Math.abs(v).toFixed(2);
+  /* ---------- the cursor drives the Weyl point ---------- */
+  const BLOCK = SEL.block + ',#scifi-term,#scifi-ctl';
   addEventListener('pointermove', e => {
     if (!scifi) return;
     mouse.x = e.clientX; mouse.y = e.clientY; mouse.on = true;
-    if (e.pointerType !== 'mouse') return;
-    const f = field(e.clientX, e.clientY);
-    hud.textContent = `k = (${fmt((e.clientX - W / 2) / S / Math.PI)}π, ${fmt(-(e.clientY - H / 2) / S / Math.PI)}π)\nΩ = ${fmt(f[2])}   χ = ${chi > 0 ? '+1' : '−1'}`;
-    hud.style.left = Math.min(e.clientX + 18, W - 230) + 'px';
-    hud.style.top = Math.min(e.clientY + 18, H - 60) + 'px';
-    hud.style.opacity = e.target.closest && e.target.closest(BLOCK) ? 0 : 1;
   });
-  document.addEventListener('pointerleave', () => { mouse.on = false; hud.style.opacity = 0; });
+  document.addEventListener('pointerleave', () => { mouse.on = false; });
   addEventListener('blur', () => { mouse.on = false; });
   addEventListener('pointerdown', e => {
     if (!scifi || (e.target.closest && e.target.closest('a,button,input,label,' + BLOCK))) return;
@@ -312,7 +301,7 @@
     if (on) {
       resize(); mountName();
       if (RM) { still(); reveal(); } else { start(); typeName(); }
-    } else { stop(); unmountName(); hud.style.opacity = 0; }
+    } else { stop(); unmountName(); }
   }
   modeBtn.addEventListener('click', () => setMode(!scifi));
   document.addEventListener('visibilitychange', () => document.hidden ? stop() : start());
